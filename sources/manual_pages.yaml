@@ -11,7 +11,8 @@
   region: Andalucía
   homepage: https://www.uco.es
   job_pages: []
-  why_manual: robots.txt disallows automated access to the whole site (Oct 2026)
+  why_manual: robots.txt disallows automated access to the whole site (Oct 2026); no public staff-vacancy page found from homepage (checked 2026-12-04)
+  last_checked: 2026-12-04
 - id: ujaen
   name: University of Jaén
   country: ES
@@ -20,7 +21,8 @@
   region: Andalucía
   homepage: https://www.ujaen.es
   job_pages: []
-  why_manual: no collectable job page found by the collector
+  why_manual: no collectable job page found by the collector; only an HRS4R strategy page found from homepage, no vacancy list (checked 2026-12-04)
+  last_checked: 2026-12-04
 - id: uniovi
   name: University of Oviedo
   country: ES
@@ -28,8 +30,10 @@
   city: Oviedo
   region: Asturias
   homepage: https://www.uniovi.es
-  job_pages: []
+  job_pages:
+  - https://www.uniovi.es/conocenos/rrhh/convocatorias
   why_manual: no collectable job page found by the collector
+  last_checked: 2026-12-04
 - id: uib
   name: University of the Balearic Islands
   country: ES
@@ -37,8 +41,11 @@
   city: Palma
   region: Illes Balears
   homepage: https://www.uib.es
-  job_pages: []
+  job_pages:
+  - https://investigacio.uib.cat/Contractacio/Convocatories-vigents/
+  - https://rrhh.uib.cat/arees/pdi/convocatories
   why_manual: no collectable job page found by the collector
+  last_checked: 2026-12-04
 - id: ull
   name: University of La Laguna
   country: ES
@@ -46,8 +53,10 @@
   city: San Cristóbal de La Laguna
   region: Canarias
   homepage: https://www.ull.es
-  job_pages: []
+  job_pages:
+  - https://www.ull.es/convocatorias
   why_manual: no collectable job page found by the collector
+  last_checked: 2026-12-04
 - id: ulpgc
   name: University of Las Palmas de Gran Canaria
   country: ES
@@ -55,8 +64,10 @@
   city: Las Palmas de Gran Canaria
   region: Canarias
   homepage: https://www.ulpgc.es
-  job_pages: []
+  job_pages:
+  - https://www.ulpgc.es/vinvestigacion/rrhh_investigacion
   why_manual: robots.txt disallows automated access to the whole site (Oct 2026)
+  last_checked: 2026-12-04
 - id: unican
   name: University of Cantabria
   country: ES
@@ -65,7 +76,8 @@
   region: Cantabria
   homepage: https://web.unican.es
   job_pages: []
-  why_manual: no collectable job page found by the collector
+  why_manual: no collectable job page found by the collector; homepage links only to a researcher portal without vacancy list (checked 2026-12-04)
+  last_checked: 2026-12-04
 - id: uclm
   name: University of Castilla-La Mancha
   country: ES
@@ -73,8 +85,10 @@
   city: Ciudad Real
   region: Castilla-La Mancha
   homepage: https://www.uclm.es
-  job_pages: []
+  job_pages:
+  - https://www.uclm.es/es/Misiones/LaUCLM/areas-gestion/area-rrhhyadministracion
   why_manual: robots.txt disallows automated access to the whole site (Oct 2026)
+  last_checked: 2026-12-04
 - id: unileon
   name: University of León
   country: ES
@@ -82,8 +96,10 @@
   city: León
   region: Castilla y León
   homepage: https://www.unileon.es
-  job_pages: []
+  job_pages:
+  - https://www.unileon.es/convocatorias-ptgas-pdi
   why_manual: no collectable job page found by the collector
+  last_checked: 2026-12-04
 - id: uva
   name: University of Valladolid
   country: ES
@@ -92,7 +108,8 @@
   region: Castilla y León
   homepage: https://www.uva.es
   job_pages: []
-  why_manual: no collectable job page found by the collector
+  why_manual: no collectable job page found by the collector; homepage links only to the PDI intranet area (checked 2026-12-04)
+  last_checked: 2026-12-04
 - id: uab
   name: Autonomous University of Barcelona
   country: ES
@@ -101,7 +118,8 @@
   region: Catalunya
   homepage: https://www.uab.cat
   job_pages: []
-  why_manual: seleccio.uab.cat requires login and no public listing was found; UAB posts research offers on EURAXESS
+  why_manual: seleccio.uab.cat requires login and no public listing was found; UAB posts research offers on EURAXESS; no staff-vacancy page linked from homepage (checked 2026-12-04)
+  last_checked: 2026-12-04
 - id: uv
   name: University of Valencia
   country: ES
@@ -109,8 +127,10 @@
   city: Valencia
   region: Comunitat Valenciana
   homepage: https://www.uv.es
-  job_pages: []
+  job_pages:
+  - https://www.uv.es/pdi
   why_manual: research contract calls are published in DOGV; uv.es/pasinvest returns 403 to bots
+  last_checked: 2026-12-04
 - id: unex
   name: University of Extremadura
   country: ES
@@ -119,7 +139,8 @@
   region: Extremadura
   homepage: https://www.unex.es
   job_pages: []
-  why_manual: robots.txt disallows automated access to the whole site (Oct 2026)
+  why_manual: robots.txt disallows automated access to the whole site (Oct 2026); homepage links only to research-funding calls (checked 2026-12-04)
+  last_checked: 2026-12-04
 - id: usc
   name: University of Santiago de Compostela
   country: ES
@@ -127,8 +148,10 @@
   city: Santiago de Compostela
   region: Galicia
   homepage: https://www.usc.gal
-  job_pages: []
+  job_pages:
+  - https://www.usc.gal/gl/emprego
   why_manual: no collectable job page found by the collector
+  last_checked: 2026-12-04
 - id: udc
   name: University of A Coruña
   country: ES
@@ -137,7 +160,8 @@
   region: Galicia
   homepage: https://www.udc.es
   job_pages: []
-  why_manual: no collectable job page found by the collector
+  why_manual: no collectable job page found by the collector; homepage links only to a PDI information page (checked 2026-12-04)
+  last_checked: 2026-12-04
 - id: uah
   name: University of Alcalá
   country: ES
@@ -146,7 +170,8 @@
   region: Madrid
   homepage: https://www.uah.es
   job_pages: []
-  why_manual: no collectable job page found by the collector
+  why_manual: no collectable job page found by the collector; no vacancy link found on homepage (JavaScript menu) (checked 2026-12-04)
+  last_checked: 2026-12-04
 - id: upct
   name: Polytechnic University of Cartagena
   country: ES
@@ -155,7 +180,8 @@
   region: Murcia
   homepage: https://www.upct.es
   job_pages: []
-  why_manual: no collectable job page found by the collector
+  why_manual: no collectable job page found by the collector; homepage links only to student job/internship offers (checked 2026-12-04)
+  last_checked: 2026-12-04
 - id: unirioja
   name: University of La Rioja
   country: ES
@@ -164,7 +190,8 @@
   region: La Rioja
   homepage: https://www.unirioja.es
   job_pages: []
-  why_manual: no collectable job page found by the collector
+  why_manual: no collectable job page found by the collector; vacancy link could not be read from homepage (checked 2026-12-04)
+  last_checked: 2026-12-04
 - id: unia
   name: International University of Andalusia
   country: ES

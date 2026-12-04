@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-04",
  "items": [
   {
    "title": "Research Scientist – Hyperspectral Remote Sensing (EnMAP)",
@@ -235,27 +235,6 @@
    "first_seen": "2026-11-07"
   },
   {
-   "title": "Research Scientist (f/m/x) - Radar Remote Sensing of Mining-Induced Deformation and Landslide Hazards",
-   "title_en": "Research scientist – radar remote sensing of mining-induced deformation and landslide hazards",
-   "institution": "GFZ Helmholtz Centre for Geosciences",
-   "city": "Potsdam",
-   "region": "Brandenburg",
-   "country": "DE",
-   "level": "research",
-   "note": "via EURAXESS (also on LinkedIn); R2–R3; strongly InSAR/remote-sensing technical",
-   "topics": [
-    "GIS, remote sensing & spatial analysis"
-   ],
-   "match": {
-    "A": 50,
-    "B": 12
-   },
-   "deadline": "2026-12-01",
-   "url": "https://euraxess.ec.europa.eu/jobs/478240",
-   "li_kind": "job",
-   "first_seen": "2026-11-07"
-  },
-  {
    "title": "Técnico/a Junior GIS",
    "title_en": "Junior GIS specialist (earth observation, smart cities, urban planning)",
    "institution": "COTESA (Centro de Observación y Teledetección Espacial)",
@@ -387,27 +366,6 @@
    "first_seen": "2026-11-09"
   },
   {
-   "title": "Wissenschaftliche:r Mitarbeiter:in – Wissenstransfer zur Fernerkundung / Geoinformatik",
-   "title_en": "Research associate – knowledge transfer in remote sensing / geoinformatics (FERN.Lab)",
-   "institution": "GFZ Helmholtz Centre for Geosciences",
-   "city": "Potsdam",
-   "region": "Brandenburg",
-   "country": "DE",
-   "level": "research",
-   "note": "Master-level; mostly transfer/communication work",
-   "topics": [
-    "GIS, remote sensing & spatial analysis"
-   ],
-   "match": {
-    "A": 50,
-    "B": 12
-   },
-   "deadline": "2026-11-29",
-   "url": "https://www.linkedin.com/jobs/view/4489109552/",
-   "li_kind": "job",
-   "first_seen": "2026-11-09"
-  },
-  {
    "title": "Postdoctoral Researcher (f/m/d) – CoReS project, Institute of Geography",
    "title_en": "Postdoc – compound climate risk & community resilience (CoReS, participatory narrative methods)",
    "institution": "Heidelberg University",
@@ -427,29 +385,6 @@
    },
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4488268137/",
-   "li_kind": "job",
-   "first_seen": "2026-11-17"
-  },
-  {
-   "title": "Wissenschaftliche/r Mitarbeiter/in – Siedlungsgestaltung und ländliche Bauwerke",
-   "title_en": "Research associate (postdoc) – settlement design & rural buildings, landscape planning",
-   "institution": "Universität Rostock",
-   "city": "Rostock",
-   "region": "Mecklenburg-Western Pomerania",
-   "country": "DE",
-   "level": "postdoc",
-   "note": "Requires PhD (≤5 yrs) in landscape architecture/planning; teaching",
-   "topics": [
-    "Citizen participation & co-design",
-    "Landscape & landscape planning",
-    "Climate adaptation & resilience"
-   ],
-   "match": {
-    "A": 100,
-    "B": 100
-   },
-   "deadline": "2026-12-01",
-   "url": "https://www.linkedin.com/jobs/view/4491581465/",
    "li_kind": "job",
    "first_seen": "2026-11-17"
   },
@@ -562,28 +497,6 @@
    },
    "deadline": "2026-12-15",
    "url": "https://www.linkedin.com/jobs/view/4489794122/",
-   "li_kind": "job",
-   "first_seen": "2026-11-17"
-  },
-  {
-   "title": "Wissenschaftliche*r Mitarbeiter*in – Projekt LENKER (Radverkehr)",
-   "title_en": "Research associate – cycling motivation project LENKER",
-   "institution": "Ostfalia University of Applied Sciences",
-   "city": "Salzgitter",
-   "region": "Lower Saxony",
-   "country": "DE",
-   "level": "research",
-   "note": "Master's level; 29.85 h/week; cycling management",
-   "topics": [
-    "Citizen participation & co-design",
-    "Surveys & mixed methods"
-   ],
-   "match": {
-    "A": 55,
-    "B": 56
-   },
-   "deadline": "2026-11-30",
-   "url": "https://www.linkedin.com/jobs/view/4487865411/",
    "li_kind": "job",
    "first_seen": "2026-11-17"
   },
@@ -871,29 +784,6 @@
    "first_seen": "2026-11-19"
   },
   {
-   "title": "Junior Researcher – PathAble project (TURBA Lab)",
-   "title_en": "Junior researcher – PathAble project, urban accessibility & participation (TURBA Lab)",
-   "institution": "Universitat Oberta de Catalunya (UOC)",
-   "city": "Barcelona",
-   "region": "Catalonia",
-   "country": "ES",
-   "level": "research",
-   "note": "via EURAXESS; fixed-term junior researcher post, check PhD requirement",
-   "topics": [
-    "Citizen participation & co-design",
-    "Ecosystem services & nature-based solutions",
-    "GIS, remote sensing & spatial analysis"
-   ],
-   "match": {
-    "A": 100,
-    "B": 100
-   },
-   "deadline": "2026-12-03",
-   "url": "https://euraxess.ec.europa.eu/jobs/481978",
-   "li_kind": "job",
-   "first_seen": "2026-11-28"
-  },
-  {
    "title": "JUNIOR LEADER GROUP RESEARCHER (GLJun_WEG)",
    "title_en": "Junior group-leader researcher – water governance & participation",
    "institution": "Catalan Institute for Water Research (ICRA)",
@@ -935,28 +825,6 @@
    },
    "deadline": "2026-12-15",
    "url": "https://euraxess.ec.europa.eu/jobs/482638",
-   "li_kind": "job",
-   "first_seen": "2026-11-28"
-  },
-  {
-   "title": "Ordinary researcher (2026DILIFRUA126)",
-   "title_en": "Postdoctoral researcher – ecology / quantitative spatial analysis",
-   "institution": "Universitat Autònoma de Barcelona (UAB)",
-   "city": "Cerdanyola del Vallès",
-   "region": "Catalonia",
-   "country": "ES",
-   "level": "postdoc",
-   "note": "via EURAXESS; ecology and statistical programming focus, match driven by GIS terms",
-   "topics": [
-    "GIS, remote sensing & spatial analysis",
-    "Surveys & mixed methods"
-   ],
-   "match": {
-    "A": 69,
-    "B": 44
-   },
-   "deadline": "2026-12-03",
-   "url": "https://euraxess.ec.europa.eu/jobs/483208",
    "li_kind": "job",
    "first_seen": "2026-11-28"
   },
@@ -1025,6 +893,494 @@
    "url": "https://euraxess.ec.europa.eu/jobs/483562",
    "li_kind": "job",
    "first_seen": "2026-11-28"
+  },
+  {
+   "title": "Consultor/a junior de desenvolupament econòmic local",
+   "title_en": "Junior consultant – local economic development",
+   "institution": "Daleph",
+   "city": "Barcelona",
+   "region": "Catalonia",
+   "country": "ES",
+   "level": "professional",
+   "note": "",
+   "topics": [
+    "GIS, remote sensing & spatial analysis",
+    "Housing & housing policy",
+    "Tourism & heritage"
+   ],
+   "match": {
+    "A": 94,
+    "B": 100
+   },
+   "deadline": null,
+   "url": "https://www.linkedin.com/jobs/view/4497619860/",
+   "li_kind": "job",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Senior Urban Designer",
+   "title_en": "Senior urban designer",
+   "institution": "Arup",
+   "city": "Madrid",
+   "region": "Community of Madrid",
+   "country": "ES",
+   "level": "professional",
+   "note": "Senior level",
+   "topics": [
+    "Urban green space, health & wellbeing",
+    "GIS, remote sensing & spatial analysis",
+    "Urban & spatial planning"
+   ],
+   "match": {
+    "A": 100,
+    "B": 56
+   },
+   "deadline": null,
+   "url": "https://www.linkedin.com/jobs/view/4495553483/",
+   "li_kind": "job",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Programme Coordination and Engagement Specialist",
+   "title_en": "Programme coordination & engagement specialist (UNDP)",
+   "institution": "UNDP",
+   "city": "Madrid",
+   "region": "Community of Madrid",
+   "country": "ES",
+   "level": "professional",
+   "note": "International development; check contract type",
+   "topics": [
+    "Citizen participation & co-design",
+    "Climate adaptation & resilience",
+    "Urban governance & policy"
+   ],
+   "match": {
+    "A": 55,
+    "B": 100
+   },
+   "deadline": null,
+   "url": "https://www.linkedin.com/jobs/view/4498182485/",
+   "li_kind": "job",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Coordinator - Gender Equality Seal for Private Sector",
+   "title_en": "Coordinator – Gender Equality Seal for the private sector (UNDP)",
+   "institution": "UNDP",
+   "city": "Madrid",
+   "region": "Community of Madrid",
+   "country": "ES",
+   "level": "professional",
+   "note": "Gender-equality programme, not planning-specific",
+   "topics": [
+    "Citizen participation & co-design",
+    "Climate adaptation & resilience",
+    "Urban governance & policy"
+   ],
+   "match": {
+    "A": 55,
+    "B": 100
+   },
+   "deadline": null,
+   "url": "https://www.linkedin.com/jobs/view/4496370445/",
+   "li_kind": "job",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Arquitecto/a de infraestructuras y edificación",
+   "title_en": "Architect – infrastructure and buildings",
+   "institution": "TYPSA",
+   "city": "Barcelona",
+   "region": "Catalonia",
+   "country": "ES",
+   "level": "professional",
+   "note": "Architecture/engineering consultancy role",
+   "topics": [
+    "Citizen participation & co-design",
+    "Landscape & landscape planning",
+    "Urban & spatial planning"
+   ],
+   "match": {
+    "A": 100,
+    "B": 75
+   },
+   "deadline": null,
+   "url": "https://www.linkedin.com/jobs/view/4497141270/",
+   "li_kind": "job",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Land Development Manager (Spain)",
+   "title_en": "Land development manager (site acquisition & permitting)",
+   "institution": "Rivan Industries",
+   "city": "Spain",
+   "region": "Spain",
+   "country": "ES",
+   "level": "professional",
+   "note": "Industrial (synthetic-fuel) sites; location not specified",
+   "topics": [
+    "Citizen participation & co-design",
+    "GIS, remote sensing & spatial analysis"
+   ],
+   "match": {
+    "A": 75,
+    "B": 69
+   },
+   "deadline": null,
+   "url": "https://www.linkedin.com/jobs/view/4496346878/",
+   "li_kind": "job",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Real Estate & Land Development Specialist (h/m)",
+   "title_en": "Real estate & land development specialist",
+   "institution": "Michael Page (recruiter)",
+   "city": "Madrid",
+   "region": "Community of Madrid",
+   "country": "ES",
+   "level": "professional",
+   "note": "Recruiter ad; real-estate land management",
+   "topics": [
+    "Citizen participation & co-design",
+    "Urban & spatial planning"
+   ],
+   "match": {
+    "A": 55,
+    "B": 81
+   },
+   "deadline": null,
+   "url": "https://www.linkedin.com/jobs/view/4496103814/",
+   "li_kind": "job",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Arquitecto/a GIS Senior",
+   "title_en": "Senior GIS architect",
+   "institution": "Hays (recruiter)",
+   "city": "Spain",
+   "region": "Spain",
+   "country": "ES",
+   "level": "professional",
+   "note": "GIS systems role (technical/IT side)",
+   "topics": [
+    "Citizen participation & co-design",
+    "GIS, remote sensing & spatial analysis"
+   ],
+   "match": {
+    "A": 62,
+    "B": 69
+   },
+   "deadline": null,
+   "url": "https://www.linkedin.com/jobs/view/4497195702/",
+   "li_kind": "job",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Técnico/a GIS",
+   "title_en": "GIS specialist",
+   "institution": "Veolia España",
+   "city": "Mataró",
+   "region": "Catalonia",
+   "country": "ES",
+   "level": "professional",
+   "note": "",
+   "topics": [
+    "GIS, remote sensing & spatial analysis"
+   ],
+   "match": {
+    "A": 69,
+    "B": 44
+   },
+   "deadline": null,
+   "url": "https://www.linkedin.com/jobs/view/4497000276/",
+   "li_kind": "job",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Consultor/a Senior GIS – REMOTO",
+   "title_en": "Senior GIS consultant (remote)",
+   "institution": "AD4 Octógono",
+   "city": "Madrid",
+   "region": "Community of Madrid",
+   "country": "ES",
+   "level": "professional",
+   "note": "Remote",
+   "topics": [
+    "Citizen participation & co-design",
+    "GIS, remote sensing & spatial analysis"
+   ],
+   "match": {
+    "A": 62,
+    "B": 50
+   },
+   "deadline": null,
+   "url": "https://www.linkedin.com/jobs/view/4495049881/",
+   "li_kind": "job",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Arquitecto paisajista senior",
+   "title_en": "Senior landscape architect",
+   "institution": "Vestige EDM",
+   "city": "Madrid",
+   "region": "Community of Madrid",
+   "country": "ES",
+   "level": "professional",
+   "note": "Senior level",
+   "topics": [
+    "Citizen participation & co-design",
+    "Landscape & landscape planning"
+   ],
+   "match": {
+    "A": 62,
+    "B": 38
+   },
+   "deadline": null,
+   "url": "https://www.linkedin.com/jobs/view/4497625333/",
+   "li_kind": "job",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Especialista de Datos – Spatial Data & GIS",
+   "title_en": "Data specialist – spatial data & GIS",
+   "institution": "Neotalent Conclusion",
+   "city": "Spain",
+   "region": "Spain",
+   "country": "ES",
+   "level": "professional",
+   "note": "",
+   "topics": [
+    "GIS, remote sensing & spatial analysis",
+    "Geography"
+   ],
+   "match": {
+    "A": 75,
+    "B": 12
+   },
+   "deadline": null,
+   "url": "https://www.linkedin.com/jobs/view/4497684305/",
+   "li_kind": "job",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "InSAR Processing Expert F/M",
+   "title_en": "InSAR processing expert (ground-deformation monitoring)",
+   "institution": "Soletanche Freyssinet",
+   "city": "Barcelona",
+   "region": "Catalonia",
+   "country": "ES",
+   "level": "professional",
+   "note": "Specialist radar skills; also posted as VIE and by VINCI",
+   "topics": [
+    "Climate adaptation & resilience",
+    "GIS, remote sensing & spatial analysis"
+   ],
+   "match": {
+    "A": 69,
+    "B": 25
+   },
+   "deadline": null,
+   "url": "https://www.linkedin.com/jobs/view/4495817254/",
+   "li_kind": "job",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Consultor Ambiental GIS - 100% remoto",
+   "title_en": "Environmental GIS consultant (remote)",
+   "institution": "Neotalent Conclusion",
+   "city": "Spain",
+   "region": "Spain",
+   "country": "ES",
+   "level": "professional",
+   "note": "Remote",
+   "topics": [
+    "GIS, remote sensing & spatial analysis"
+   ],
+   "match": {
+    "A": 50,
+    "B": 31
+   },
+   "deadline": null,
+   "url": "https://www.linkedin.com/jobs/view/4497199687/",
+   "li_kind": "job",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Responsable de gestión de recursos hídricos e inundaciones",
+   "title_en": "Head of water resources & flood management",
+   "institution": "Eptisa",
+   "city": "Madrid",
+   "region": "Community of Madrid",
+   "country": "ES",
+   "level": "professional",
+   "note": "Engineering consultancy",
+   "topics": [
+    "Flood risk & urban water"
+   ],
+   "match": {
+    "A": 56,
+    "B": 6
+   },
+   "deadline": null,
+   "url": "https://www.linkedin.com/jobs/view/4497050870/",
+   "li_kind": "job",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Climate Application Scientist",
+   "title_en": "Climate application scientist",
+   "institution": "ECMWF – European Centre for Medium-Range Weather Forecasts",
+   "city": "Bonn",
+   "region": "North Rhine-Westphalia",
+   "country": "DE",
+   "level": "research",
+   "note": "Weather/climate services focus",
+   "topics": [
+    "GIS, remote sensing & spatial analysis",
+    "Digital planning tools & AI"
+   ],
+   "match": {
+    "A": 88,
+    "B": 50
+   },
+   "deadline": null,
+   "url": "https://www.linkedin.com/jobs/view/4493855235/",
+   "li_kind": "job",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Wissenschaftliche*r Mitarbeiter*in (Wirtschaftsgeographie)",
+   "title_en": "Research associate – economic geography & location research",
+   "institution": "Philipps-Universität Marburg",
+   "city": "Marburg",
+   "region": "Hesse",
+   "country": "DE",
+   "level": "research",
+   "note": "50% part-time, fixed term to Dec 2027",
+   "topics": [
+    "Urban green space, health & wellbeing",
+    "Geography"
+   ],
+   "match": {
+    "A": 62,
+    "B": 0
+   },
+   "deadline": "2026-12-16",
+   "url": "https://www.linkedin.com/jobs/view/4498169925/",
+   "li_kind": "job",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Assistant Professor (Adiunkt) in the Department of Hydrology and Hydrodynamics",
+   "title_en": "Assistant professor – hydrology & hydrodynamics",
+   "institution": "Institute of Geophysics, Polish Academy of Sciences",
+   "city": "Warsaw",
+   "region": "Masovia",
+   "country": "PL",
+   "level": "research",
+   "note": "via EURAXESS; Assistant-professor-level post (PhD required)",
+   "topics": [
+    "GIS, remote sensing & spatial analysis",
+    "Digital planning tools & AI",
+    "Surveys & mixed methods"
+   ],
+   "match": {
+    "A": 62,
+    "B": 50
+   },
+   "deadline": "2026-12-29",
+   "url": "https://euraxess.ec.europa.eu/jobs/483954",
+   "li_kind": "job",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Post Doc Assistant Professor – Institute of Geodesy and Geoinformatics",
+   "title_en": "Postdoc assistant professor – geodesy & geoinformatics",
+   "institution": "Wrocław University of Environmental and Life Sciences",
+   "city": "Wrocław",
+   "region": "Lower Silesia",
+   "country": "PL",
+   "level": "postdoc",
+   "note": "via EURAXESS; Assistant-professor-level post (PhD required)",
+   "topics": [
+    "GIS, remote sensing & spatial analysis",
+    "Digital planning tools & AI",
+    "Surveys & mixed methods"
+   ],
+   "match": {
+    "A": 62,
+    "B": 50
+   },
+   "deadline": "2027-01-03",
+   "url": "https://euraxess.ec.europa.eu/jobs/485281",
+   "li_kind": "job",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Researcher for study on systemic climate risk assessment (Ref. 30277510004)",
+   "title_en": "Researcher – systemic climate-risk assessment (floods, ground movement, transport infrastructure)",
+   "institution": "Universitat Politècnica de Catalunya (DECA)",
+   "city": "Barcelona",
+   "region": "Catalonia",
+   "country": "ES",
+   "level": "postdoc",
+   "note": "via EURAXESS",
+   "topics": [
+    "Flood risk & urban water",
+    "GIS, remote sensing & spatial analysis",
+    "Surveys & mixed methods"
+   ],
+   "match": {
+    "A": 100,
+    "B": 25
+   },
+   "deadline": null,
+   "url": "https://euraxess.ec.europa.eu/jobs/485334",
+   "li_kind": "job",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Assistant Professor (0.75 FTE) – Department of Population Studies and Environmental Health",
+   "title_en": "Assistant professor (0.75 FTE) – population studies & environmental health",
+   "institution": "Medical University of Warsaw",
+   "city": "Warsaw",
+   "region": "Masovia",
+   "country": "PL",
+   "level": "research",
+   "note": "via EURAXESS; Assistant-professor-level post (PhD required)",
+   "topics": [
+    "Urban green space, health & wellbeing",
+    "Sustainable mobility & accessibility"
+   ],
+   "match": {
+    "A": 55,
+    "B": 6
+   },
+   "deadline": "2026-12-30",
+   "url": "https://euraxess.ec.europa.eu/jobs/483891",
+   "li_kind": "job",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Postdoc: organización colectiva de las trabajadoras del Servicio de Ayuda a Domicilio (POST190003122026)",
+   "title_en": "Postdoc – collective organisation of home-care workers",
+   "institution": "Universitat de Barcelona",
+   "city": "Barcelona",
+   "region": "Catalonia",
+   "country": "ES",
+   "level": "postdoc",
+   "note": "via EURAXESS",
+   "topics": [
+    "Surveys & mixed methods"
+   ],
+   "match": {
+    "A": 25,
+    "B": 50
+   },
+   "deadline": "2026-12-18",
+   "url": "https://euraxess.ec.europa.eu/jobs/484263",
+   "li_kind": "job",
+   "first_seen": "2026-12-04"
   }
  ]
 }
