@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "items": [
   {
    "title": "Research Scientist – Hyperspectral Remote Sensing (EnMAP)",
@@ -1381,6 +1381,28 @@
    "url": "https://euraxess.ec.europa.eu/jobs/484263",
    "li_kind": "job",
    "first_seen": "2026-12-04"
+  },
+  {
+   "title": "Professorat lector – Geografia física (URV-LE-262-020)",
+   "title_en": "Assistant professor – Physical Geography",
+   "institution": "Universitat Rovira i Virgili",
+   "city": "Tarragona",
+   "region": "Catalonia",
+   "country": "ES",
+   "level": "research",
+   "note": "Assistant professor via Faculty Radar",
+   "topics": [
+    "Geography",
+    "Tourism & heritage"
+   ],
+   "match": {
+    "A": 50,
+    "B": 12
+   },
+   "deadline": "2027-01-18",
+   "url": "https://facultyradar.eu/position/universitat-rovira-i-virgili-professorat-lector-serra-hunter-geografia-fisica-urv-le-262-020/#URV-LE-262-020",
+   "li_kind": "job",
+   "first_seen": "2026-12-05"
   }
  ]
 }
