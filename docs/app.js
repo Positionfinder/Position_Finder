@@ -51,7 +51,6 @@
     const en = it.title_en || it.title;
     const orig = en !== it.title ? `<p class="orig">${esc(it.title)}</p>` : "";
     const isNew = it.first_seen && daysTo(it.first_seen) >= -7;
-    const kicker = `<span class="badge level">${it.kind === "call" ? "Fellowship call" : levelLabel(it.level)}</span>${isNew ? '<span class="badge new">New</span>' : ""}<span class="badge src">${it.source === "linkedin" ? "LinkedIn" : "Employer site"}</span>`;
     let dl = '<div class="dl">Deadline<strong>Not stated</strong></div>';
     if (it.deadline) {
       const d = daysTo(it.deadline);
@@ -59,26 +58,44 @@
       dl = `<div class="dl${d <= 7 ? " soon" : ""}"${it.deadline_estimated ? ' title="Estimated from the call text. Check the announcement."' : ""}>Deadline<strong>${it.deadline_estimated ? "≈ " : ""}${fmt(it.deadline)}</strong>${left}</div>`;
     }
     const loc = [it.city, it.region].filter(Boolean).filter((v, i, a) => a.indexOf(v) === i).join(", ");
-    const topics = (it.topics || []).map((t) => `<span>${esc(t)}</span>`).join("");
+    const sub = [it.kind === "call" ? "Fellowship call, all fields" : levelLabel(it.level), it.source === "linkedin" ? "via LinkedIn" : "employer site", ...(it.topics || [])].map(esc).join(" · ");
     const on = isApplied(it);
-    const strong = best(it) >= DATA.threshold;
-    return `<article class="job${on ? " applied" : ""}${strong ? " strong" : ""}">
+    return `<article class="job${on ? " applied" : ""}">
       <div class="job-main">
-        <div class="job-kicker">${kicker}</div>
-        <h3><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(en)}</a></h3>${orig}
-        <p class="job-meta"><span class="inst">${esc(it.institution)}</span><span>${esc(loc)}</span><span class="cc" title="${esc(COUNTRY[CC(it.country)])}">${esc(CC(it.country))}</span></p>
-        ${topics ? `<div class="job-topics">${topics}</div>` : ""}
-        ${it.note ? `<p class="job-note">${esc(it.note)}</p>` : ""}
+        <h3><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(en)}</a>${isNew ? '<span class="new">New</span>' : ""}</h3>${orig}
+        <p class="meta">${esc(it.institution)}${loc ? " · " + esc(loc) : ""}<span class="cc" title="${esc(COUNTRY[CC(it.country)])}">${esc(CC(it.country))}</span></p>
+        <p class="sub">${sub}</p>
+        ${it.note ? `<p class="note">${esc(it.note)}</p>` : ""}
       </div>
-      <div class="job-side">
-        <div class="scores">${DATA.profiles.map((p) => scoreRow(it, p)).join("")}</div>
-        ${dl}
-        <div class="actions">
-          <label class="applbox" title="${on ? "Untick to show it in the list again" : "Tick when you have applied; the position moves to your applied list"}"><input type="checkbox" data-url="${esc(it.url)}"${on ? " checked" : ""}><span>${on ? "Applied " + esc(applied[it.url] || "") : "Applied"}</span></label>
-          <a class="btn" href="${esc(it.url)}" target="_blank" rel="noopener">View posting <span aria-hidden="true">→</span></a>
-        </div>
+      <div class="scores">${DATA.profiles.map((p) => scoreRow(it, p)).join("")}</div>
+      ${dl}
+      <div class="actions">
+        <a class="btn" href="${esc(it.url)}" target="_blank" rel="noopener">View posting</a>
+        <label class="applbox" title="${on ? "Untick to show it in the list again" : "Tick when you have applied; it moves to your applied list"}"><input type="checkbox" data-url="${esc(it.url)}"${on ? " checked" : ""}><span>${on ? "Applied " + esc(applied[it.url] || "") : "I applied"}</span></label>
       </div>
     </article>`;
+  }
+
+  // Map: counts of positions that pass every filter except country; click a country to filter.
+  const PTS = {"PL":[330,110],"RO":[394,204],"DE":[242,124],"TR":[507,291],"ES":[64,264],"CZ":[291,147]};
+  function setCountry(c) {
+    state.country = state.country === c ? "all" : c;
+    document.querySelectorAll("#country button").forEach((x) => x.classList.toggle("on", x.dataset.v === state.country));
+    render();
+  }
+  function drawMap() {
+    const pins = document.getElementById("pins"); if (!pins) return;
+    const keep = state.country; state.country = "all";
+    const n = {}; DATA.items.filter(matches).forEach((i) => { const c = CC(i.country); n[c] = (n[c] || 0) + 1; });
+    state.country = keep;
+    document.querySelectorAll(".map .c").forEach((p) => {
+      const c = p.dataset.c;
+      p.classList.toggle("has", !!n[c]); p.classList.toggle("sel", keep === c); p.classList.toggle("dim", keep !== "all" && keep !== c && !!n[c]);
+    });
+    pins.innerHTML = Object.entries(PTS).map(([c, [x, y]]) => {
+      const v = n[c] || 0, r = v > 99 ? 17 : v > 9 ? 14 : 12;
+      return `<g class="pin${v ? "" : " zero"}" data-c="${c}" role="button" tabindex="0" aria-label="${COUNTRY[c]}: ${v} positions"><circle cx="${x}" cy="${y}" r="${r}"/><text x="${x}" y="${y}">${v}</text><title>${COUNTRY[c]}: ${v} open positions</title></g>`;
+    }).join("");
   }
 
   function render() {
@@ -91,8 +108,9 @@
     DATA.profiles.forEach((p) => { by["p:" + p.id] = (a, b) => (m(b, p.id) ?? -1) - (m(a, p.id) ?? -1); });
     items.sort(by[state.sort] || by.match);
     $("#rows").innerHTML = items.length ? items.map(card).join("")
-      : `<div class="empty">${state.showApplied ? "<strong>No applications yet</strong>Tick “Applied” on a position and it will be listed here." : "<strong>No positions match these filters</strong>Try “All positions” under Match, clear a topic, or check back tomorrow."}</div>`;
+      : `<div class="empty">${state.showApplied ? "<strong>No applications yet</strong>Tick “I applied” on a position and it will be listed here." : "<strong>No positions match these filters</strong>Set Score to “Any score”, clear a topic, or check back tomorrow."}</div>`;
     const total = DATA.items.filter((i) => i.kind !== "call").length;
+    drawMap();
     $("#summary").innerHTML = state.showApplied ? `<b>${items.length}</b> positions you applied for` : `Showing <b>${items.length}</b> of ${total} open positions`;
   }
 
@@ -106,9 +124,9 @@
   function setup() {
     const P = DATA.profiles, T = DATA.threshold;
     $("#profiles").innerHTML = P.map((p) => `<div class="profile"><span class="pid">${esc(p.id)}</span><span>${esc(p.label)}</span></div>`).join("");
-    $("#matchf").innerHTML = [`<option value="any">≥${T}% for A or B</option>`,
-      ...P.map((p) => `<option value="p:${p.id}">≥${T}% for ${p.id} · ${esc(p.short)}</option>`),
-      `<option value="all">All positions</option>`].join("");
+    $("#matchf").innerHTML = [`<option value="any">Strong match (${T}%+) for A or B</option>`,
+      ...P.map((p) => `<option value="p:${p.id}">Strong match for ${p.id}</option>`),
+      `<option value="all">Any score</option>`].join("");
     $("#sort").innerHTML = [`<option value="match">Best match first</option>`,
       ...P.map((p) => `<option value="p:${p.id}">Match ${p.id} first</option>`),
       `<option value="deadline">Deadline soonest</option>`, `<option value="new">Newest first</option>`].join("");
@@ -149,7 +167,12 @@
       e.currentTarget.textContent = state.showApplied ? "Back to open positions" : "Show applied";
       render();
     });
-    if (window.matchMedia("(max-width: 980px)").matches) $("#filters").removeAttribute("open");
+    const mapEl = document.querySelector(".map");
+    if (mapEl) {
+      mapEl.addEventListener("click", (e) => { const t = e.target.closest("[data-c]"); if (t) setCountry(t.dataset.c); });
+      mapEl.addEventListener("keydown", (e) => { const t = e.target.closest(".pin"); if (t && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); setCountry(t.dataset.c); } });
+    }
+    if (window.matchMedia("(max-width: 960px)").matches) $("#filters").removeAttribute("open");
 
     $("#updated").textContent = DATA.generated ? new Date(DATA.generated).toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short" }) : "–";
     $("#srcs").innerHTML = (DATA.sources || []).map((s) => `<tr><td>${esc(s.institution)}</td>
