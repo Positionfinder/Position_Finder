@@ -63,6 +63,9 @@ jobs:
         continue-on-error: true
         run: python collector/translate.py
       # Short summaries (tasks, requirements, contact, application link) for the detail panel
+      - name: Export topic patterns for the website
+        continue-on-error: true
+        run: python tools/export_topics.py
       - name: Summarize positions
         continue-on-error: true
         run: python collector/summarize.py
@@ -73,7 +76,7 @@ jobs:
           git add docs/data/jobs.json docs/data/linkedin.json data/detail_cache.json data/seen.json
           git add data/external_candidates.json data/external_seen.json 2>/dev/null || true
           git add data/translations.json 2>/dev/null || true
-          git add data/summaries.json docs/data/summaries.json 2>/dev/null || true
+          git add data/summaries.json docs/data/summaries.json docs/data/topics.json 2>/dev/null || true
           if [ "$GITHUB_REF" = "refs/heads/main" ]; then TZ=Europe/Madrid date +%F > data/last_run.txt; git add data/last_run.txt; fi
           if [ "$GITHUB_REF" != "refs/heads/main" ]; then git add -f debug; fi
           git commit -m "Update positions $(date -u +%F) [skip ci]" || exit 0

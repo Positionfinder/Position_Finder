@@ -658,6 +658,7 @@ def collect_source(inst: dict, page: str, cache: dict, boiler: dict) -> tuple[li
             "country": inst.get("country", "ES"),
             "match": None if is_call else {pid: pct for pid, (pct, _) in matches.items()},
             "topics": [] if is_call else matcher.main_topics(strength),
+            "strength": {} if is_call else {t: v for t, v in strength.items()},
             "inst_type": inst.get("type"), "sector": "professional" if lvl == "professional" else "academic", "level": lvl, "fields": flds, "deadline": dl,
             "deadline_estimated": estimated,
             "kind": "call" if is_call else "position",
