@@ -430,5 +430,37 @@
 "Previous experience in project management.",
 "Motivated researcher capable of setting and meeting deadlines and delivering research outputs to the required standard"
 ]
+},
+"https://eud.is.cvut.cz/pub/deska/36000002/ifis/5741?nazev=&cislo_jednaci=&datum_od=&datum_do=&text=&pozice=0&pocet=25&trideni=": {
+"tasks": [
+"conducting BLD studio teaching for the Landscape Architecture programme,",
+"carrying out duties of Assistant Professor in accordance with CTU´s internal regulations,",
+"collaboration with the Head of Studio on the development of more detailed assignments",
+"and course content,"
+],
+"requirements": [
+"Master´s degree and at least 3 years of professional experience in the field of landscape",
+"architecture, alternatively architecture and urbanism",
+"successfully proven and demonstrated abilities and experience in the field of landscape-",
+"architectural design, along with knowledge of the principles and methods of"
+],
+"contact": "",
+"email": "petra.prusova@fa.cvut.cz",
+"apply_url": "https://eud.is.cvut.cz/pub/deska/36000002/ifis/5741/03/Vzor přihlášky do výběrového řízení.pdf",
+"fetched": "2026-12-18",
+"status": "ok",
+"lang": "en",
+"tasks_en": [
+"conducting BLD studio teaching for the Landscape Architecture programme,",
+"carrying out duties of Assistant Professor in accordance with CTU´s internal regulations,",
+"collaboration with the Head of Studio on the development of more detailed assignments",
+"and course content,"
+],
+"requirements_en": [
+"Master´s degree and at least 3 years of professional experience in the field of landscape",
+"architecture, alternatively architecture and urbanism",
+"successfully proven and demonstrated abilities and experience in the field of landscape-",
+"architectural design, along with knowledge of the principles and methods of"
+]
 }
 }
