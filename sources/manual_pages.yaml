@@ -33,7 +33,7 @@
   job_pages:
   - https://www.uniovi.es/conocenos/rrhh/convocatorias
   why_manual: no collectable job page found by the collector
-  last_checked: 2026-12-04
+  last_checked: 2026-12-18
 - id: uib
   name: University of the Balearic Islands
   country: ES
@@ -45,7 +45,7 @@
   - https://investigacio.uib.cat/Contractacio/Convocatories-vigents/
   - https://rrhh.uib.cat/arees/pdi/convocatories
   why_manual: no collectable job page found by the collector
-  last_checked: 2026-12-04
+  last_checked: 2026-12-18
 - id: ull
   name: University of La Laguna
   country: ES
@@ -56,7 +56,7 @@
   job_pages:
   - https://www.ull.es/convocatorias
   why_manual: no collectable job page found by the collector
-  last_checked: 2026-12-04
+  last_checked: 2026-12-18
 - id: ulpgc
   name: University of Las Palmas de Gran Canaria
   country: ES
@@ -66,8 +66,9 @@
   homepage: https://www.ulpgc.es
   job_pages:
   - https://www.ulpgc.es/vinvestigacion/rrhh_investigacion
+  - https://www.ulpgc.es/bolsa-empleo/contratos_investigadores
   why_manual: robots.txt disallows automated access to the whole site (Oct 2026)
-  last_checked: 2026-12-04
+  last_checked: 2026-12-18
 - id: unican
   name: University of Cantabria
   country: ES
@@ -87,8 +88,9 @@
   homepage: https://www.uclm.es
   job_pages:
   - https://www.uclm.es/es/Misiones/LaUCLM/areas-gestion/area-rrhhyadministracion
+  - https://convocatorias.rrhh.uclm.es/
   why_manual: robots.txt disallows automated access to the whole site (Oct 2026)
-  last_checked: 2026-12-04
+  last_checked: 2026-12-18
 - id: unileon
   name: University of León
   country: ES
@@ -99,7 +101,7 @@
   job_pages:
   - https://www.unileon.es/convocatorias-ptgas-pdi
   why_manual: no collectable job page found by the collector
-  last_checked: 2026-12-04
+  last_checked: 2026-12-18
 - id: uva
   name: University of Valladolid
   country: ES
@@ -130,7 +132,7 @@
   job_pages:
   - https://www.uv.es/pdi
   why_manual: research contract calls are published in DOGV; uv.es/pasinvest returns 403 to bots
-  last_checked: 2026-12-04
+  last_checked: 2026-12-18
 - id: unex
   name: University of Extremadura
   country: ES
@@ -151,7 +153,7 @@
   job_pages:
   - https://www.usc.gal/gl/emprego
   why_manual: no collectable job page found by the collector
-  last_checked: 2026-12-04
+  last_checked: 2026-12-18
 - id: udc
   name: University of A Coruña
   country: ES
@@ -200,7 +202,8 @@
   region: Andalucía
   homepage: https://www.unia.es
   job_pages: []
-  why_manual: no collectable job page found by the collector
+  why_manual: "postgraduate-only university; no research/teaching vacancy list from homepage, only the PTGAS public-employment page https://www.unia.es/transparencia/recursos-humanos/oferta-publica-de-empleo (checked 2026-12-18)"
+  last_checked: 2026-12-18
 - id: uimp
   name: Menéndez Pelayo International University
   country: ES
@@ -220,6 +223,7 @@
   job_pages:
   - https://selection.uoc.edu/web/offersjob/offers.aspx?y=PP
   why_manual: offers list is loaded by JavaScript; needs a dedicated adapter
+  last_checked: 2026-12-18
 - id: url
   name: Ramon Llull University
   country: ES
@@ -254,8 +258,10 @@
   city: Bilbao
   region: País Vasco
   homepage: https://www.deusto.es
-  job_pages: []
+  job_pages:
+  - https://www.deusto.es/es/inicio/somos-deusto/equipo/trabaja-deusto
   why_manual: robots.txt disallows automated access to the whole site (Oct 2026)
+  last_checked: 2026-12-18
 - id: ceu
   name: CEU San Pablo University
   country: ES
@@ -372,7 +378,8 @@
   region: Spain
   homepage: https://www.csic.es
   job_pages: []
-  why_manual: no collectable job page found by the collector
+  why_manual: "CSIC job board is in the electronic office (sede.csic.gob.es/tramites/bolsa-de-trabajo) and needs registration to see offers; CSIC offers also appear on EURAXESS (checked 2026-12-18)"
+  last_checked: 2026-12-18
 - id: cchs
   name: CSIC Centre for Human and Social Sciences
   country: ES
@@ -380,8 +387,10 @@
   city: Madrid
   region: Madrid
   homepage: https://cchs.csic.es
-  job_pages: []
+  job_pages:
+  - https://cchs.csic.es/es/job-offers
   why_manual: no collectable job page found by the collector
+  last_checked: 2026-12-18
 - id: ietcc
   name: Eduardo Torroja Institute for Construction Sciences (CSIC)
   country: ES
@@ -909,6 +918,7 @@
   - https://cuni.cz/UKEN-318.html
   why_manual: postdoc fellowship list (JUNIOR fund) is one long page with sections,
     not separate offer links (Nov 2026)
+  last_checked: 2026-12-18
 - id: tr-bilkent
   name: Bilkent University
   country: TR
@@ -920,3 +930,4 @@
   - https://w3.bilkent.edu.tr/tr/akademik-is/
   why_manual: academic jobs page lists departments; open posts are inside each department
     page (Nov 2026)
+  last_checked: 2026-12-18
