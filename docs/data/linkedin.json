@@ -176,7 +176,7 @@
    "region": "Catalonia",
    "country": "ES",
    "level": "research",
-   "note": "via EURAXESS; R3 junior-leader post, up to 3 years",
+   "note": "R3 junior-leader post, up to 3 years",
    "topics": [
     "Citizen participation & co-design",
     "Ecosystem services & nature-based solutions",
@@ -211,7 +211,7 @@
    "region": "Lublin",
    "country": "PL",
    "level": "research",
-   "note": "via EURAXESS; Assistant-professor-level post (PhD required); doctorate in sociology required",
+   "note": "Assistant-professor-level post (PhD required); doctorate in sociology required",
    "topics": [
     "Landscape & landscape planning",
     "Surveys & mixed methods"
@@ -245,7 +245,7 @@
    "region": "Greater Poland",
    "country": "PL",
    "level": "research",
-   "note": "via EURAXESS; Assistant-professor-level post (PhD required); philosophy-based policy centre, weak topical fit",
+   "note": "Assistant-professor-level post (PhD required); philosophy-based policy centre, weak topical fit",
    "topics": [
     "Urban governance & policy",
     "Surveys & mixed methods"
@@ -338,37 +338,6 @@
    },
    "stage": null,
    "apply_url": "https://jobs.arup.com/jobs/senior-urban-designer-37613"
-  },
-  {
-   "title": "Programme Coordination and Engagement Specialist",
-   "title_en": "Programme coordination & engagement specialist (UNDP)",
-   "institution": "UNDP",
-   "city": "Madrid",
-   "region": "Community of Madrid",
-   "country": "ES",
-   "level": "professional",
-   "note": "International development; check contract type",
-   "topics": [
-    "Citizen participation & co-design",
-    "Climate adaptation & resilience",
-    "Urban governance & policy"
-   ],
-   "match": {
-    "A": 55,
-    "B": 100
-   },
-   "deadline": null,
-   "url": "https://www.linkedin.com/jobs/view/4498182485/",
-   "li_kind": "job",
-   "first_seen": "2026-12-04",
-   "summary": {
-    "tasks": [
-     "Programme coordination and engagement for UNDP (see the announcement for the full role)"
-    ],
-    "apply_url": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/job/38419/"
-   },
-   "stage": null,
-   "apply_url": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/job/38419/"
   },
   {
    "title": "Coordinator - Gender Equality Seal for Private Sector",
@@ -612,7 +581,7 @@
    "region": "Masovia",
    "country": "PL",
    "level": "research",
-   "note": "via EURAXESS; Assistant-professor-level post (PhD required)",
+   "note": "Assistant-professor-level post (PhD required)",
    "topics": [
     "GIS, remote sensing & spatial analysis",
     "Digital planning tools & AI",
@@ -645,7 +614,7 @@
    "region": "Lower Silesia",
    "country": "PL",
    "level": "postdoc",
-   "note": "via EURAXESS; Assistant-professor-level post (PhD required)",
+   "note": "Assistant-professor-level post (PhD required)",
    "topics": [
     "GIS, remote sensing & spatial analysis",
     "Digital planning tools & AI",
@@ -674,12 +643,12 @@
   {
    "title": "Researcher for study on systemic climate risk assessment (Ref. 30277510004)",
    "title_en": "Researcher – systemic climate-risk assessment (floods, ground movement, transport infrastructure)",
-   "institution": "Universitat Politècnica de Catalunya (DECA)",
+   "institution": "Polytechnic University of Catalonia (UPC), DECA",
    "city": "Barcelona",
    "region": "Catalonia",
    "country": "ES",
    "level": "postdoc",
-   "note": "via EURAXESS",
+   "note": null,
    "topics": [
     "Flood risk & urban water",
     "GIS, remote sensing & spatial analysis",
@@ -716,7 +685,7 @@
    "region": "Masovia",
    "country": "PL",
    "level": "research",
-   "note": "via EURAXESS; Assistant-professor-level post (PhD required)",
+   "note": "Assistant-professor-level post (PhD required)",
    "topics": [
     "Urban green space, health & wellbeing",
     "Sustainable mobility & accessibility"
@@ -744,12 +713,12 @@
   {
    "title": "Postdoc: organización colectiva de las trabajadoras del Servicio de Ayuda a Domicilio (POST190003122026)",
    "title_en": "Postdoc – collective organisation of home-care workers",
-   "institution": "Universitat de Barcelona",
+   "institution": "University of Barcelona",
    "city": "Barcelona",
    "region": "Catalonia",
    "country": "ES",
    "level": "postdoc",
-   "note": "via EURAXESS",
+   "note": null,
    "topics": [
     "Surveys & mixed methods"
    ],
@@ -808,7 +777,7 @@
    "region": "North Rhine-Westphalia",
    "country": "DE",
    "level": "research",
-   "note": "Fixed term 3 years; Master/Diplom required, no PhD stated",
+   "note": "Fixed term 3 years; Master's/Diploma required, no PhD stated",
    "topics": [
     "Climate adaptation & resilience",
     "Geography"
@@ -839,7 +808,7 @@
   {
    "title": "Postdoctoral Researcher (f/m/d) – TIPSY project, Sedimentary Systems",
    "title_en": "Postdoctoral Researcher – TIPSY project (Sedimentary Systems)",
-   "institution": "Freie Universität Berlin",
+   "institution": "Free University of Berlin",
    "city": "Berlin",
    "region": "Berlin",
    "country": "DE",
@@ -1772,7 +1741,7 @@
    "region": "Lublin Voivodeship",
    "country": "PL",
    "level": "research",
-   "note": "via EURAXESS; Assistant-professor-level post (PhD required)",
+   "note": "Assistant-professor-level post (PhD required)",
    "topics": [
     "GIS, remote sensing & spatial analysis",
     "Geography"

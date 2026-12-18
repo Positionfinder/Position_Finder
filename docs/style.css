@@ -85,6 +85,10 @@ select { width: 100%; background: var(--surface); border: 1px solid var(--line-2
 .seg button:hover { border-color: var(--ink); }
 .seg button.on { background: var(--btn); border-color: var(--btn); color: var(--btn-ink); }
 .chips { display: flex; flex-wrap: wrap; gap: 5px; }
+#topics { display: grid; gap: 10px; }
+.tgroup { display: flex; flex-wrap: wrap; gap: 5px; }
+.tgroup[hidden] { display: none; }
+.tg { flex-basis: 100%; font-size: 11.5px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--ink-2); }
 .chip { border: 1px solid var(--line); background: transparent; color: var(--ink-2); border-radius: 6px; padding: 3px 8px; font-size: 12.5px; cursor: pointer; text-align: left; }
 .chip:hover { border-color: var(--ink); }
 .chip.on { background: var(--coral-soft); border-color: var(--coral); color: var(--coral-ink); font-weight: 600; }
@@ -123,10 +127,6 @@ select { width: 100%; background: var(--surface); border: 1px solid var(--line-2
 .actions { display: flex; flex-direction: column; align-items: stretch; gap: 8px; }
 .btn { text-align: center; background: var(--btn); color: var(--btn-ink); text-decoration: none; font-weight: 600; font-size: 13.5px; padding: 8px 12px; border-radius: 8px; }
 .btn:hover { opacity: .88; }
-.applbox { display: inline-flex; align-items: center; justify-content: center; gap: 6px; font-size: 12.5px; color: var(--muted); cursor: pointer; user-select: none; }
-.applbox input { width: 16px; height: 16px; margin: 0; accent-color: var(--ink); cursor: pointer; }
-.job.applied { background: var(--bg); }
-.job.applied .applbox span { color: var(--ink); font-weight: 600; }
 .job.leaving { opacity: .2; }
 .empty { padding: 48px 24px; text-align: center; color: var(--muted); border: 1px dashed var(--line-2); border-radius: var(--radius); background: var(--surface); }
 .empty strong { display: block; color: var(--ink); font-family: var(--head); font-size: 20px; margin-bottom: 6px; }

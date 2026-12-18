@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ApplyMundo · Research and planning jobs in Spain and Germany</title>
-<meta name="description" content="PhD, postdoc, researcher and planning jobs in Spain and Germany, checked every morning at universities, research institutes, EURAXESS and LinkedIn.">
+<meta name="description" content="Research and professional jobs in urbanism, architecture and geography in Spain and Germany, with links to the official applications.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="ApplyMundo · Research and planning jobs in Spain and Germany">
 <meta property="og:description" content="PhD, postdoc, researcher and planning jobs in Spain and Germany, checked every morning.">
@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261218j">
+<link rel="stylesheet" href="style.css?v=20261218k">
 </head>
 <body>
 <div class="band">
@@ -58,6 +58,10 @@
     </section>
     <details class="filters" id="filters" open>
       <summary>Filters</summary>
+      <div class="fgroup">
+        <span class="flabel">Field</span>
+        <div class="seg" role="group" aria-label="Field" id="field"></div>
+      </div>
       <div class="fgroup">
         <span class="flabel">Country</span>
         <div class="seg" role="group" aria-label="Country" id="country">
@@ -102,7 +106,6 @@
     <div class="resbar">
       <p id="summary" class="summary" aria-live="polite">Loading positions…</p>
       <div class="resbar-right">
-        <button type="button" id="showApplied" class="ghost">Show applied</button>
         <label class="sr" for="sort">Sort</label>
         <select id="sort"></select>
       </div>
@@ -129,6 +132,6 @@
 <dialog id="detail" class="detail" aria-labelledby="dTitle">
   <div class="d-in" id="dBody"></div>
 </dialog>
-<script src="app.js?v=20261218j"></script>
+<script src="app.js?v=20261218k"></script>
 </body>
 </html>

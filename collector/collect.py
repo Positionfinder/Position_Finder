@@ -641,10 +641,8 @@ def collect_source(inst: dict, page: str, cache: dict, boiler: dict) -> tuple[li
             reason = "no deadline and not marked open (can't confirm it is still open)"
         elif not dl and max([y for y in (max_year(f"{title} {it['context']}"), det.get("max_year")) if y] or [today.year]) < today.year:
             reason = "old (latest year mentioned is in the past)"
-        elif not prog and not classify.relevant(flds) and best < 40:
-            reason = "field not relevant"
-        elif not prog and not classify.relevant(title_flds) and len(det.get("fields") or []) < 2 and best < SHOW_THRESHOLD:
-            reason = "field only mentioned in passing in the offer text"
+        elif not prog and not matcher.in_scope(title, strength):
+            reason = "not urbanism, architecture or geography (or only mentioned in passing)"
         if is_call:
             title = f"{prog} call"
         rec = {
@@ -655,6 +653,7 @@ def collect_source(inst: dict, page: str, cache: dict, boiler: dict) -> tuple[li
             "country": inst.get("country", "ES"),
             "match": None if is_call else {pid: pct for pid, (pct, _) in matches.items()},
             "topics": [] if is_call else matcher.main_topics(strength),
+            "field": [] if is_call else matcher.fields_of(strength),
             "strength": {} if is_call else {t: v for t, v in strength.items()},
             "stage": None if is_call else classify.stage(lvl, title, " ".join(det.get("segments") or [])[:4000] if isinstance(det.get("segments"), list) else "", inst.get("country", "ES")),
             "inst_type": inst.get("type"), "sector": "professional" if lvl == "professional" else "academic", "level": lvl, "fields": flds, "deadline": dl,

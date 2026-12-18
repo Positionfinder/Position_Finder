@@ -53,7 +53,7 @@ TOPICS: dict[str, tuple[str, list[str]]] = {
         r"stadtgr[uü]n", r"gr[uü]nfl[aä]che", r"gr[uü]ne infrastruktur", r"mental health", r"well-?being", r"healthy cit",
         r"salud mental", r"salut mental", r"gesundheit", r"nature access", r"public health"]),
     "landscape": ("Landscape & landscape planning", [
-        r"landscape", r"paisaj", r"paisatg", r"landschaft"]),
+        r"landscape", r"paisaj", r"paisatg", r"landschaft", r"freiraumplanung", r"garden design", r"jardiner[ií]a"]),
     "resilience": ("Climate adaptation & resilience", [
         r"resilien", r"climate (change )?adaptation", r"adaptaci[oó]n al cambio clim", r"adaptaci[oó] al canvi clim",
         r"klima(wandel)?anpassung", r"urban heat", r"heat (stress|island)", r"hitze", r"isla de calor", r"disaster risk",
@@ -107,12 +107,71 @@ TOPICS: dict[str, tuple[str, list[str]]] = {
         r"public transport", r"transporte p[uú]blico", r"mobility (burden|justice|poverty)", r"verkehrswende", r"mobilit[aä]tswende"]),
     "geography": ("Geography", [
         r"geograf", r"geograph", r"humangeograph", r"territorial (analysis|studies)", r"an[aà]lisi territorial"]),
-    "tourism": ("Tourism & heritage", [
+    "tourism": ("Tourism & cultural heritage", [
         r"touris", r"turism", r"turisme", r"cultural heritage", r"patrimonio cultural", r"patrimoni cultural"]),
+    "urban_design": ("Urban design & public space", [
+        r"urban design", r"dise[nñ]o urbano", r"disseny urb[aà]", r"st[aä]dtebaulich\w* entwurf", r"stadtgestalt",
+        r"public space", r"espacios? p[uú]blicos?", r"espais? p[uú]blics?", r"[oö]ffentliche[nr]? raum", r"masterplan",
+        r"plan maestro", r"placemaking", r"urban (morpholog|form|landscape)", r"morfolog[ií]a urbana", r"streetscape"]),
+    "architecture": ("Architecture & architectural design", [
+        r"(?<!software )(?<!solution )(?<!solutions )(?<!data )(?<!cloud )(?<!system )(?<!systems )(?<!enterprise )(?<!it )(?<!gis )(?<!level )(?<!platform )\barchitect(ure|ural|s)?\b(?![- ]level)(?! of (the )?(corporate |gis|esri|it\b|software|data|system|platform|solution))",
+        r"arquitect(o|a|ura|e|ònic|ónic)(?![\w/]*\s+(de\s+)?(soluciones|solucions|software|sistemas|sistemes|datos|dades|cloud|it\b|gis\b|sig\b|tecnol))", r"\barchitektur\b(?! ?(der|von) (software|it|daten))", r"\barchitekt(in|en|\*in)?\b",
+        r"building design", r"design studio", r"entwerfen", r"baukonstruktion", r"geb[aä]udelehre",
+        r"proyectos? arquitect[oó]nic", r"projectes? arquitect[oò]nic", r"CS:\bBIM\b", r"building information model"]),
+    "sustainable_building": ("Sustainable building & construction", [
+        r"sustainable (building|construction|architecture)", r"energy[- ]efficien\w* building", r"building (energy|physics|performance|retrofit|stock)",
+        r"\bretrofit", r"bauphysik", r"nachhaltig\w* bauen", r"geb[aä]udeenergie", r"edificaci[oó]n sostenible",
+        r"construcci[oó]n sostenible", r"construcci[oó] sostenible", r"rehabilitaci[oó] energ[eè]tica", r"rehabilitaci[oó]n energ[eé]tica",
+        r"passive ?house", r"passivhaus", r"holzbau", r"timber (construction|building|architecture)", r"circular (construction|building)",
+        r"zirkul[aä]r\w* bauen", r"low-?carbon (building|construction)", r"life[- ]cycle assessment"]),
+    "heritage": ("Architectural heritage & conservation", [
+        r"(architectural|built|urban) heritage", r"heritage conservation", r"conservation of (monuments|historic|buildings)",
+        r"denkmalpflege", r"denkmalschutz", r"bauforschung", r"baugeschichte", r"architectural history", r"history of architecture",
+        r"historia de la arquitectura", r"hist[oò]ria de l'arquitectura", r"patrimonio (arquitect[oó]nico|construido|edificado)",
+        r"patrimoni arquitect[oò]nic", r"restauraci[oó]n? (arquitect|de edificios|monumental)", r"historic (buildings|cities|centres?)"]),
+    "physical_geo": ("Physical geography, climate & cartography", [
+        r"geomorpholog", r"geomorfolog", r"climatolog", r"klimatolog", r"biogeograph", r"biogeograf", r"physical geograph",
+        r"physische geograph", r"geograf[ií]a f[ií]sica", r"hydrogeograph", r"cartograph", r"cartograf", r"kartograph",
+        r"\bclimate change\b", r"cambio clim[aá]tico", r"canvi clim[aà]tic", r"klimawandel", r"land (cover|degradation)"]),
+    "population": ("Population, migration & human geography", [
+        r"demograph", r"demograf", r"population (geograph|studies|dynamics|change)", r"migration (studies|research|geograph|flows)",
+        r"bev[oö]lkerung", r"poblaci[oó]n", r"despoblaci[oó]n", r"despoblament", r"shrinking (cities|regions)", r"schrumpfende",
+        r"human geograph", r"humangeograph", r"geograf[ií]a humana", r"social geograph", r"economic geograph", r"wirtschaftsgeograph",
+        r"rural (development|studies|areas)", r"desarrollo rural", r"l[aä]ndliche[nr]? r[aä]um"]),
     "global_south": ("Global South & comparative studies", [
         r"global south", r"developing countr", r"\bafrica", r"latin america", r"middle east", r"\biran\b", r"colombia",
         r"comparative (case|stud|urban)", r"international development"]),
 }
+
+
+# The site's three fields. Every topic belongs to one; WEAK topics (methods, context) never make a
+# position relevant on their own: a position needs a field topic in its title or clearly in its text.
+FIELDS: dict[str, tuple[str, list[str]]] = {
+    "urbanism": ("Urbanism", ["urban_planning", "urban_design", "housing", "informal", "governance", "mobility",
+                              "participation", "spatial_justice", "urban_growth", "green_health", "digital_ai", "sdg"]),
+    "architecture": ("Architecture", ["architecture", "sustainable_building", "heritage"]),
+    "geography": ("Geography", ["geography", "landscape", "gis_rs", "ppgis", "physical_geo", "population", "flood", "resilience",
+                                "risk_perception", "tech_risk", "ecosystem_services", "tourism", "global_south", "mcda",
+                                "survey_methods"]),
+}
+WEAK = {"green_health", "digital_ai", "sdg", "survey_methods", "mcda", "global_south", "tourism", "tech_risk"}
+FIELD_OF = {t: f for f, (_, ts) in FIELDS.items() for t in ts}
+OFF_FIELD = re.compile(
+    r"psycholog|psychotherap|epidemiolog|medicin|clinical|nursing|pharma|chemi(stry|e)\b|physics\b|philolog|marine ecosystem|"
+    r"aerosol|\bfog\b|meteorolog|crop science|plant breeding|agronom|intercropping|\bsoy\b|logistics|transport law|home-care|"
+    r"care workers|gender equality|migrant health|computer vision|greenhouse-gas|computational statistics|global health|infectious",
+    re.I)
+
+
+def in_scope(title: str, strength: dict[str, float]) -> bool:
+    """True when a position belongs to urbanism, architecture or geography (see FIELDS)."""
+    if OFF_FIELD.search(title):
+        return False
+    return any(strength.get(t, 0) >= 1 and t not in WEAK for t in FIELD_OF)
+
+
+def fields_of(strength: dict[str, float]) -> list[str]:
+    return [f for f, (_, ts) in FIELDS.items() if any(strength.get(t, 0) >= 1 and t not in WEAK for t in ts)]
 
 # Polish, Czech, Romanian and Turkish vocabulary for the same topics (added Nov 2026 with PL/CZ/RO/TR).
 _EXTRA: dict[str, list[str]] = {

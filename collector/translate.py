@@ -40,7 +40,28 @@ def language(title: str, country: str) -> str:
     return "ca" if ca > es else "es"
 
 
+def _allow_full_torch_load() -> None:
+    """PyTorch >= 2.6 loads checkpoints with weights_only=True, and Stanza passes it explicitly, so the
+    TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD variable is not enough. The tokenizer models that Argos Translate
+    downloads (a trusted source) are old-format pickles: load them fully."""
+    try:
+        import torch
+    except ImportError:
+        return
+    if getattr(torch.load, "_full_load", False):
+        return
+    orig = torch.load
+
+    def load(*args, **kwargs):
+        kwargs["weights_only"] = False
+        return orig(*args, **kwargs)
+
+    load._full_load = True
+    torch.load = load
+
+
 def load_translators(langs: set[str]):
+    _allow_full_torch_load()
     try:
         import argostranslate.package
         import argostranslate.translate

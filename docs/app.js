@@ -1,10 +1,12 @@
 (() => {
   const $ = (s) => document.querySelector(s);
   const COUNTRY = { ES: "Spain", DE: "Germany", PL: "Poland", CZ: "Czech Republic", RO: "Romania", TR: "Turkey" };
-  const state = { showApplied: false, country: "all", level: "all", source: "all", topics: new Set(), q: "", region: "", sort: "new", matchf: "all", calls: false };
+  const state = { field: "all", country: "all", level: "all", source: "all", topics: new Set(), q: "", region: "", sort: "new", matchf: "all", calls: false };
   let DATA = { items: [] };
   let SUM = {};
-  let TOPICS = {};          // id -> {name, re: [RegExp]}
+  let TOPICS = {};          // id -> {name, field, weak, re: [RegExp]}
+  let FIELDS = {};          // urbanism | architecture | geography -> {name, topics: [id]}
+  let OFF_FIELD = null;     // titles outside the three fields (medicine, chemistry, logistics…)
   const NAME2ID = {};       // topic display name -> id
   const STRONG = 60;
 
@@ -12,11 +14,6 @@
   const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k) || "null") ?? d; } catch (e) { return d; } };
   const save = (k, v) => { try { v === null ? localStorage.removeItem(k) : localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
 
-  // "Applied" ticks are kept in this browser only (key pf_applied: {url: "YYYY-MM-DD"}).
-  // The scheduled search reads them from his Chrome and marks the rows "Applied" in D:\Positions.xlsx.
-  const AKEY = "pf_applied";
-  let applied = load(AKEY, {}) || {};
-  const isApplied = (it) => Object.prototype.hasOwnProperty.call(applied, it.url);
 
   // CV profile: only topic weights are stored (key pf_cv: {name, date, w: {topicId: 1|2|3}}); never the CV text.
   const CVKEY = "pf_cv";
@@ -149,23 +146,39 @@
       <p class="cvsmall">Topics found in your CV. Click a topic to change its weight; “Minor” → removed.</p>
       <div class="cvtopics">${ws.map(([id, w]) => `<button type="button" class="cvt w${w}" data-tid="${id}" title="Weight: ${WLABEL[w]}. Click to change."><span>${esc(TOPICS[id] ? TOPICS[id].name : id)}</span><em>${WLABEL[w]}</em></button>`).join("")}</div>
       <div class="cvact"><button type="button" class="ghost" data-cv-upload>Replace CV</button><button type="button" class="ghost" id="cvRemove">Remove CV</button></div>`;
-    const n = DATA.items.filter((i) => i.kind !== "call" && !(i.match && Math.max(...Object.values(i.match)) < 50) && (scoreFor(i) ?? 0) >= STRONG).length;
+    const n = DATA.items.filter((i) => i.kind !== "call" && inScope(i) && (scoreFor(i) ?? 0) >= STRONG).length;
     $("#statStrong").textContent = n;
   }
 
   // ---------- filtering and list ----------
+  // Scope: urbanism, architecture and geography only (fields and keywords in data/topics.json).
+  // A position needs a field topic in its title or clearly in its text (methods and context topics
+  // don't count on their own), and its title must not belong to another discipline.
+  const fieldTopic = (id) => TOPICS[id] && !TOPICS[id].weak;
+  function inScope(it) {
+    if (it._in !== undefined) return it._in;
+    if (it.kind === "call") return (it._in = true);
+    const title = `${it.title} ${it.title_en || ""}`;
+    if (OFF_FIELD && OFF_FIELD.test(title)) return (it._in = false);
+    return (it._in = Object.keys(strengthOf(it)).some((id) => fieldTopic(id) && strengthOf(it)[id] >= 1));
+  }
+  // The fields a position belongs to, from its strong (title or repeated) field topics.
+  function fieldsOf(it) {
+    if (it._f) return it._f;
+    const st = strengthOf(it);
+    return (it._f = Object.keys(FIELDS).filter((f) => FIELDS[f].topics.some((id) => fieldTopic(id) && st[id] >= 1)));
+  }
+
   function matches(it) {
-    if (state.showApplied) return isApplied(it);
-    if (isApplied(it)) return false;
     if (it.kind === "call" && !state.calls) return false;
-    // scope: positions the collector rated as relevant to the site's fields (planning, geography, landscape, climate, housing)
-    if (it.kind !== "call" && it.match && Math.max(...Object.values(it.match)) < 50) return false;
+    if (!inScope(it)) return false;
     if (CV && state.matchf !== "all" && it.kind !== "call" && (scoreFor(it) ?? 0) < +state.matchf) return false;
     if (state.country !== "all" && CC(it.country) !== state.country) return false;
     if (state.level !== "all" && it.kind !== "call" && (state.level === "professional" ? it.level !== "professional" : stageOf(it) !== state.level)) return false;
     if (state.source !== "all" && (it.source === "linkedin" ? "linkedin" : "web") !== state.source) return false;
     if (state.region && it.region !== state.region) return false;
-    if (state.topics.size && !(it.topics || []).some((t) => state.topics.has(t))) return false;
+    if (state.field !== "all" && it.kind !== "call" && !fieldsOf(it).includes(state.field)) return false;
+    if (state.topics.size && ![...state.topics].some((id) => (strengthOf(it)[id] || 0) >= 1)) return false;
     if (state.q) {
       const hay = `${it.title_en || ""} ${it.title} ${it.institution} ${it.city || ""} ${it.region} ${(it.topics || []).join(" ")}`.toLowerCase();
       if (!state.q.split(/\s+/).every((w) => hay.includes(w))) return false;
@@ -191,7 +204,7 @@
     [/\bcontrato predoctoral\b/gi, "Predoctoral contract"], [/\binvestigador\/?a? (posdoctoral|postdoctoral)\b/gi, "Postdoctoral researcher"],
     [/\bt[eé]cnico\/?a? de\b/gi, "Technician in"],
   ];
-  const enTitle = (it) => { let t = it.title_en || it.title; if (t === it.title && CC(it.country) !== "ES" || /mitarbeiter|doktorand|\bim\b|\bfür\b/i.test(t)) EN_FIX.forEach(([r, s]) => { t = t.replace(r, s); }); return t.replace(/\s{2,}/g, " ").trim(); };
+  const enTitle = (it) => { let t = it.title_en || it.title; if (t === it.title && CC(it.country) !== "ES" || /mitarbeiter|doktorand|\bim\b|\bfür\b/i.test(t)) EN_FIX.forEach(([r, s]) => { t = t.replace(r, s); }); return t.replace(/^[A-Z][a-z]{2}\.? \d{1,2}, \d{4}\s+/, "").replace(/\s+(Application Deadline\b.*|Read more)$/i, "").replace(/\s{2,}/g, " ").trim(); };
 
   function card(it) {
     const en = enTitle(it);
@@ -204,9 +217,8 @@
       dl = `<div class="dl${d <= 7 ? " soon" : ""}"${it.deadline_estimated ? ' title="Estimated from the call text. Check the announcement."' : ""}>Deadline<strong>${it.deadline_estimated ? "≈ " : ""}${fmt(it.deadline)}</strong>${left}</div>`;
     }
     const loc = [it.city, it.region].filter(Boolean).filter((v, i, a) => a.indexOf(v) === i).join(", ");
-    const sub = [levelLabel(it), it.source === "linkedin" ? "via LinkedIn" : "employer site", ...(it.topics || [])].map(esc).join(" · ");
-    const on = isApplied(it);
-    return `<article class="job${on ? " applied" : ""}">
+    const sub = [...new Set([levelLabel(it), ...fieldsOf(it).map((f) => FIELDS[f].name), ...(it.topics || []).slice(0, 2)])].map(esc).join(" · ");
+    return `<article class="job">
       <div class="job-main">
         <h3><a href="${esc(applyUrl(it))}" data-open="${esc(it.url)}">${esc(en)}</a>${isNew ? '<span class="new">New</span>' : ""}</h3>${orig}
         <p class="meta">${esc(it.institution)}${loc ? " · " + esc(loc) : ""}<span class="cc" title="${esc(COUNTRY[CC(it.country)])}">${esc(CC(it.country))}</span></p>
@@ -217,7 +229,6 @@
       ${dl}
       <div class="actions">
         <button type="button" class="btn" data-open="${esc(it.url)}">View posting</button>
-        <label class="applbox" title="${on ? "Untick to show it in the list again" : "Tick when you have applied; it moves to your applied list"}"><input type="checkbox" data-url="${esc(it.url)}"${on ? " checked" : ""}><span>${on ? "Applied " + esc(applied[it.url] || "") : "I applied"}</span></label>
       </div>
     </article>`;
   }
@@ -292,10 +303,10 @@
     };
     items.sort(by[CV ? state.sort : state.sort === "match" ? "new" : state.sort] || by.new);
     $("#rows").innerHTML = items.length ? items.map(card).join("")
-      : `<div class="empty">${state.showApplied ? "<strong>No applications yet</strong>Tick “I applied” on a position and it will be listed here." : "<strong>No positions match these filters</strong>Set “Match with your CV” to “Any match”, clear a topic, or check back tomorrow."}</div>`;
-    const total = DATA.items.filter((i) => i.kind !== "call" && !(i.match && Math.max(...Object.values(i.match)) < 50)).length;
+      : `<div class="empty"><strong>No positions match these filters</strong>Choose another field, clear a topic, set “Match with your CV” to “Any match”, or check back tomorrow.</div>`;
+    const total = DATA.items.filter((i) => i.kind !== "call" && inScope(i)).length;
     drawMap();
-    $("#summary").innerHTML = state.showApplied ? `<b>${items.length}</b> positions you applied for` : `Showing <b>${items.length}</b> of ${total} open positions${CV ? " · ranked by your CV" : ""}`;
+    $("#summary").innerHTML = `Showing <b>${items.length}</b> of ${total} open positions${CV ? " · ranked by your CV" : ""}`;
   }
 
   function syncControls() {
@@ -320,14 +331,24 @@
     DATA.items.forEach((i) => { if (i.region) (groups[CC(i.country)] ||= new Set()).add(i.region); });
     $("#region").insertAdjacentHTML("beforeend", Object.keys(groups).sort().reverse().map((c) =>
       `<optgroup label="${COUNTRY[c]}">${[...groups[c]].sort().map((r) => `<option>${esc(r)}</option>`).join("")}</optgroup>`).join(""));
-    const topics = [...new Set(DATA.items.flatMap((i) => i.topics || []))].sort();
-    $("#topics").innerHTML = topics.map((t) => `<button class="chip" data-t="${esc(t)}">${esc(t)}</button>`).join("");
+    // Fields and their topics (only topics that occur in today's positions)
+    const inUse = new Set(DATA.items.filter(inScope).flatMap((i) => Object.keys(strengthOf(i)).filter((id) => strengthOf(i)[id] >= 1)));
+    $("#field").innerHTML = `<button data-v="all" class="on">All</button>` +
+      Object.entries(FIELDS).map(([f, x]) => `<button data-v="${f}">${esc(x.name)}</button>`).join("");
+    $("#topics").innerHTML = Object.entries(FIELDS).map(([f, x]) => {
+      const ids = x.topics.filter((id) => TOPICS[id] && inUse.has(id));
+      return ids.length ? `<div class="tgroup" data-f="${f}"><span class="tg">${esc(x.name)}</span>${ids.map((id) =>
+        `<button class="chip" data-t="${id}">${esc(TOPICS[id].name)}</button>`).join("")}</div>` : "";
+    }).join("");
     $("#topics").addEventListener("click", (e) => {
       const b = e.target.closest(".chip"); if (!b) return;
       const t = b.dataset.t; state.topics.has(t) ? state.topics.delete(t) : state.topics.add(t);
       b.classList.toggle("on"); render();
     });
-    seg("country", "country"); seg("level", "level"); seg("source", "source");
+    $("#field").addEventListener("click", () => {
+      document.querySelectorAll("#topics .tgroup").forEach((g) => { g.hidden = state.field !== "all" && g.dataset.f !== state.field; });
+    });
+    seg("field", "field"); seg("country", "country"); seg("level", "level"); seg("source", "source");
     $("#q").addEventListener("input", (e) => { state.q = e.target.value.trim().toLowerCase(); render(); });
     $("#region").addEventListener("change", (e) => { state.region = e.target.value; render(); });
     $("#sort").addEventListener("change", (e) => { state.sort = e.target.value; render(); });
@@ -340,14 +361,6 @@
     });
     const dlg = $("#detail");
     dlg.addEventListener("click", (e) => { if (e.target === dlg || e.target.closest(".d-close")) dlg.close(); });
-    $("#rows").addEventListener("change", (e) => {
-      const cb = e.target.closest("input[data-url]"); if (!cb) return;
-      const url = cb.dataset.url;
-      if (cb.checked) applied[url] = new Date().toISOString().slice(0, 10); else delete applied[url];
-      save(AKEY, applied);
-      const c = cb.closest(".job"); if (c) c.classList.add("leaving");
-      setTimeout(render, 350);
-    });
 
     // CV: any [data-cv-upload] button opens the file picker
     document.addEventListener("click", (e) => {
@@ -367,15 +380,9 @@
     });
     $("#cvTextGo").addEventListener("click", () => useText($("#cvText").value, "Pasted text"));
 
-    const open = DATA.items.filter((i) => i.kind !== "call" && !(i.match && Math.max(...Object.values(i.match)) < 50));
+    const open = DATA.items.filter((i) => i.kind !== "call" && inScope(i));
     $("#statOpen").textContent = open.length;
     $("#statNew").textContent = open.filter((i) => i.first_seen && daysTo(i.first_seen) >= -7).length;
-    $("#showApplied").addEventListener("click", (e) => {
-      state.showApplied = !state.showApplied;
-      e.currentTarget.classList.toggle("on", state.showApplied);
-      e.currentTarget.textContent = state.showApplied ? "Back to open positions" : "Show applied";
-      render();
-    });
     const mapEl = document.querySelector(".map");
     if (mapEl) {
       mapEl.addEventListener("click", (e) => { const t = e.target.closest("[data-c]"); if (t && SHOW_COUNTRIES.has(t.dataset.c)) setCountry(t.dataset.c); });
@@ -399,12 +406,14 @@
     fetch("data/jobs.json", { cache: "no-cache" }).then((r) => r.json()),
     getJSON("data/linkedin.json", { items: [] }),
     getJSON("data/summaries.json", { items: {} }),
-    getJSON("data/topics.json", {}),
+    getJSON("data/topics.json", { topics: {}, fields: {} }),
   ])
     .then(([d, li, sm, tp]) => {
       SUM = sm.items || {};
-      for (const [id, t] of Object.entries(tp)) {
-        try { TOPICS[id] = { name: t.name, re: t.p.map(([p, f]) => new RegExp(p, f)) }; NAME2ID[t.name] = id; } catch (e) { /* skip a pattern the browser can't read */ }
+      FIELDS = tp.fields || {};
+      try { OFF_FIELD = tp.off_field ? new RegExp(tp.off_field, "i") : null; } catch (e) { OFF_FIELD = null; }
+      for (const [id, t] of Object.entries(tp.topics || {})) {
+        try { TOPICS[id] = { name: t.name, field: t.field, weak: t.weak, re: t.p.map(([p, f]) => new RegExp(p, f)) }; NAME2ID[t.name] = id; } catch (e) { /* skip a pattern the browser can't read */ }
       }
       if (CV) for (const id of Object.keys(CV.w)) if (!TOPICS[id]) delete CV.w[id];
       const urls = new Set(d.items.map((i) => i.url));
