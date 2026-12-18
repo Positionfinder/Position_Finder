@@ -26,7 +26,21 @@
   const today = new Date(); today.setHours(0, 0, 0, 0);
   const daysTo = (iso) => Math.round((new Date(iso + "T00:00:00") - today) / 86400000);
   const fmt = (iso) => new Date(iso + "T00:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
-  const levelLabel = (l) => ({ postdoc: "Postdoc", research: "Researcher", professional: "Professional" }[l] || "Postdoc");
+  const STAGE = { R1: "PhD & master's", R2: "Postdoc / recognised researcher", R3: "Established researcher", R4: "Leading researcher" };
+  const SHOW_COUNTRIES = new Set(["ES", "DE"]); // the site covers Spain and Germany for now
+  // Career stage (EU researcher profiles R1–R4); the collector sends it as "stage", this is the fallback.
+  function stageOf(it) {
+    if (it.stage !== undefined && it.stage !== null) return it.stage;
+    if (it.level === "professional") return null;
+    if (it.level === "phd") return "R1";
+    const t = `${it.title} ${it.title_en || ""}`;
+    if (/\b(full|associate) professor|catedr[aà]tic|\bW[23]\b|director|leading researcher|\bR4\b|icrea|principal investigator/i.test(t)) return "R4";
+    if (/established researcher|\bR3\b|senior (researcher|scientist)|junior[- ](research[- ])?group[- ]leader|tenure[- ]track|ram[oó]n y cajal|lecturer|habilitation/i.test(t)) return "R3";
+    if (it.level === "postdoc") return "R2";
+    if (/\bR1\b|ph\.?\s?d\.? (student|candidate)|doctorand|doktorand|predoc/i.test(t)) return "R1";
+    return "R2";
+  }
+  const levelLabel = (it) => it.kind === "call" ? "Fellowship call, all fields" : it.level === "professional" ? "Professional" : (s => s ? `${s} · ${STAGE[s]}` : "Researcher")(stageOf(it));
   const CC = (c) => c || "ES";
 
   // ---------- topic detection (same patterns as the collector, collector/match.py) ----------
@@ -142,7 +156,7 @@
     if (it.kind !== "call" && it.match && Math.max(...Object.values(it.match)) < 50) return false;
     if (CV && state.matchf !== "all" && it.kind !== "call" && (scoreFor(it) ?? 0) < +state.matchf) return false;
     if (state.country !== "all" && CC(it.country) !== state.country) return false;
-    if (state.level !== "all" && it.kind !== "call" && it.level !== state.level) return false;
+    if (state.level !== "all" && it.kind !== "call" && (state.level === "professional" ? it.level !== "professional" : stageOf(it) !== state.level)) return false;
     if (state.source !== "all" && (it.source === "linkedin" ? "linkedin" : "web") !== state.source) return false;
     if (state.region && it.region !== state.region) return false;
     if (state.topics.size && !(it.topics || []).some((t) => state.topics.has(t))) return false;
@@ -171,7 +185,7 @@
       dl = `<div class="dl${d <= 7 ? " soon" : ""}"${it.deadline_estimated ? ' title="Estimated from the call text. Check the announcement."' : ""}>Deadline<strong>${it.deadline_estimated ? "≈ " : ""}${fmt(it.deadline)}</strong>${left}</div>`;
     }
     const loc = [it.city, it.region].filter(Boolean).filter((v, i, a) => a.indexOf(v) === i).join(", ");
-    const sub = [it.kind === "call" ? "Fellowship call, all fields" : levelLabel(it.level), it.source === "linkedin" ? "via LinkedIn" : "employer site", ...(it.topics || [])].map(esc).join(" · ");
+    const sub = [levelLabel(it), it.source === "linkedin" ? "via LinkedIn" : "employer site", ...(it.topics || [])].map(esc).join(" · ");
     const on = isApplied(it);
     return `<article class="job${on ? " applied" : ""}">
       <div class="job-main">
@@ -190,7 +204,7 @@
   }
 
   // Map: counts of positions that pass every filter except country; click a country to filter.
-  const PTS = { PL: [330, 110], RO: [394, 204], DE: [242, 124], TR: [507, 291], ES: [64, 264], CZ: [291, 147] };
+  const PTS = { DE: [242, 124], ES: [64, 264] };
   function setCountry(c) {
     state.country = state.country === c ? "all" : c;
     document.querySelectorAll("#country button").forEach((x) => x.classList.toggle("on", x.dataset.v === state.country));
@@ -203,6 +217,7 @@
     state.country = keep;
     document.querySelectorAll(".map .c").forEach((p) => {
       const c = p.dataset.c;
+      if (!SHOW_COUNTRIES.has(c)) { p.classList.add("off"); return; }
       p.classList.toggle("has", !!n[c]); p.classList.toggle("sel", keep === c); p.classList.toggle("dim", keep !== "all" && keep !== c && !!n[c]);
     });
     pins.innerHTML = Object.entries(PTS).map(([c, [x, y]]) => {
@@ -227,7 +242,7 @@
     const has = (s.tasks && s.tasks.length) || (s.requirements && s.requirements.length);
     const apply = s.apply_url || it.url;
     $("#dBody").innerHTML = `
-      <div class="d-top"><span class="d-kind">${it.kind === "call" ? "Fellowship call" : levelLabel(it.level)} · ${it.source === "linkedin" ? "via LinkedIn" : "employer site"}</span><button type="button" class="d-close" aria-label="Close">×</button></div>
+      <div class="d-top"><span class="d-kind">${esc(levelLabel(it))} · ${it.source === "linkedin" ? "via LinkedIn" : "employer site"}</span><button type="button" class="d-close" aria-label="Close">×</button></div>
       <h2 id="dTitle">${esc(en)}</h2>${en !== it.title ? `<p class="d-orig">${esc(it.title)}</p>` : ""}
       <dl class="d-facts">
         <dt>Institution</dt><dd>${esc(it.institution)}</dd>
@@ -345,7 +360,7 @@
     });
     const mapEl = document.querySelector(".map");
     if (mapEl) {
-      mapEl.addEventListener("click", (e) => { const t = e.target.closest("[data-c]"); if (t) setCountry(t.dataset.c); });
+      mapEl.addEventListener("click", (e) => { const t = e.target.closest("[data-c]"); if (t && SHOW_COUNTRIES.has(t.dataset.c)) setCountry(t.dataset.c); });
       mapEl.addEventListener("keydown", (e) => { const t = e.target.closest(".pin"); if (t && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); setCountry(t.dataset.c); } });
     }
     if (window.matchMedia("(max-width: 960px)").matches) $("#filters").removeAttribute("open");
@@ -376,7 +391,7 @@
       if (CV) for (const id of Object.keys(CV.w)) if (!TOPICS[id]) delete CV.w[id];
       const urls = new Set(d.items.map((i) => i.url));
       const extra = (li.items || []).filter((i) => liFresh(i) && !urls.has(i.url)).map((i) => ({ ...i, source: "linkedin", kind: "position" }));
-      DATA = { ...d, items: [...d.items, ...extra] };
+      DATA = { ...d, items: [...d.items, ...extra].filter((i) => SHOW_COUNTRIES.has(CC(i.country))) };
       setup(); render();
     })
     .catch(() => { $("#summary").textContent = "Couldn't load positions. Please try again later."; });

@@ -518,9 +518,6 @@ def collect_source(inst: dict, page: str, cache: dict, boiler: dict) -> tuple[li
             if it.get("published") and it["published"] < (today - timedelta(days=FEED_MAX_AGE_DAYS)).isoformat():
                 it["skip"] = f"feed item published over {FEED_MAX_AGE_DAYS} days ago"
                 continue
-            if classify.level(it["title"]) == "phd":
-                it["skip"] = "PhD / assistant post (title)"
-                continue
         det = cache.get(it["url"])
         if not (det and det.get("fetched", "") >= cutoff and det.get("v") == CACHE_VERSION):
             to_read.append(it)
@@ -632,8 +629,8 @@ def collect_source(inst: dict, page: str, cache: dict, boiler: dict) -> tuple[li
             reason = "PhD programme call (excluded)"
         elif not lvl:
             reason = "not a postdoc / researcher position"
-        elif lvl not in ("postdoc", "research", "professional"):
-            reason = "PhD position (excluded)"
+        elif lvl not in ("phd", "postdoc", "research", "professional"):
+            reason = "level not recognised"
         elif lvl == "professional" and PRO_EXCLUDE.search(title):
             reason = "technical / support / non-planning job"
         elif lvl != "professional" and TECH_STAFF.search(title) and not classify.level(title):
@@ -659,6 +656,7 @@ def collect_source(inst: dict, page: str, cache: dict, boiler: dict) -> tuple[li
             "match": None if is_call else {pid: pct for pid, (pct, _) in matches.items()},
             "topics": [] if is_call else matcher.main_topics(strength),
             "strength": {} if is_call else {t: v for t, v in strength.items()},
+            "stage": None if is_call else classify.stage(lvl, title, " ".join(det.get("segments") or [])[:4000] if isinstance(det.get("segments"), list) else "", inst.get("country", "ES")),
             "inst_type": inst.get("type"), "sector": "professional" if lvl == "professional" else "academic", "level": lvl, "fields": flds, "deadline": dl,
             "deadline_estimated": estimated,
             "kind": "call" if is_call else "position",

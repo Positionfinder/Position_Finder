@@ -60,6 +60,7 @@ h1 { font-family: var(--head); font-weight: 700; font-size: clamp(32px, 4.2vw, 5
 .map .c.has { fill: var(--coral); }
 .map .c.has:hover { fill: #ff8a63; }
 .map .c.dim { fill: #8a4a36; }
+.map .c.off { fill: var(--land); cursor: default; pointer-events: none; }
 .map .c.sel { fill: var(--coral); stroke: #fff; stroke-width: 1.6; }
 .pin { cursor: pointer; }
 .pin circle { fill: #0f1b2d; stroke: #fff; stroke-width: 1.5; }
@@ -239,3 +240,8 @@ button.btn { border: 0; cursor: pointer; font: inherit; font-weight: 600; font-s
 .linkish { border: 0; background: none; padding: 0; color: var(--coral-ink); font: inherit; font-weight: 600; cursor: pointer; text-decoration: underline; }
 select:disabled { opacity: .55; }
 
+
+.seg.stages button b { font: 600 11.5px var(--mono); margin-right: 3px; }
+.stagelist { margin: 0 0 12px; padding-left: 18px; color: var(--ink-2); font-size: 14.5px; }
+.stagelist li { margin-bottom: 6px; }
+.badge-r { font: 600 11px var(--mono); border: 1px solid var(--line-2); border-radius: 4px; padding: 0 4px; margin-right: 2px; color: var(--ink-2); }

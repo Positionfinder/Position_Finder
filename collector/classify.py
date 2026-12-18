@@ -363,3 +363,36 @@ def page_status(text: str) -> str | None:
     if not m:
         return None
     return "open" if re.match(r"obert|oberta|abierta|open", m[2], re.I) else "closed"
+
+
+# EU researcher profiles (R1–R4), as used by EURAXESS. Used for the website's "career stage" filter.
+R4 = re.compile(r"\b(full|associate) professor|(?<!assistant )(?<!assistant-)\bprofessor(in)?\b(?!.{0,15}assistant)|catedr[aà]tic|"
+                r"\bW[23]\b|head of (the )?(group|department|unit|lab)|director|leading researcher|\bR4\b|\bicrea\b|"
+                r"principal investigator|(?<!junior )group leader|research professor|profesor de investigaci", re.I)
+R3 = re.compile(r"established researcher|\bR3\b|senior (researcher|scientist|research)|junior (group|research group) leader|"
+                r"junior[- ](research[- ])?group[- ]leader|tenure[- ]track|ram[oó]n y cajal|beatriz galindo|miguel servet|lecturer|independent researcher|"
+                r"habilitation|nachwuchsgruppenleit|investigador[a]? distinguid|\bCS ?II\b", re.I)
+R1 = re.compile(r"\bR1\b|first[- ]stage researcher|ph\.?\s?d\.? (student|candidate|position)|doctorand|doktorand|predoc|"
+                r"pre-doc|investigador[a]? predoctoral|master('s)? (student|thesis)|research assistant|asistent de cercetare", re.I)
+NEEDS_PHD = re.compile(r"ph\.?\s?d|doctora(te|l degree|do)|promotion|promoviert|doktor|doctor(/a)?\b", re.I)
+
+
+def stage(lvl: str | None, title: str, text: str = "", country: str = "ES") -> str | None:
+    """R1 (PhD / master's level), R2 (postdoc, recognised), R3 (established), R4 (leading); None for professional jobs."""
+    if lvl == "professional" or lvl is None:
+        return None
+    if lvl == "phd":
+        return "R1"
+    if R4.search(title):
+        return "R4"
+    if R3.search(title):
+        return "R3"
+    if lvl == "postdoc":
+        return "R2"
+    if R1.search(title):
+        return "R1"
+    if re.search(r"scientist|researcher\b|wissenschaftler(in|:in|\*in)?\b(?!.{0,6}mitarbeit)", title, re.I):
+        return "R2"
+    if country == "DE" and not NEEDS_PHD.search(f"{title} {text[:4000]}"):
+        return "R1"  # wissenschaftliche Mitarbeiter posts asking for a master's degree
+    return "R2"

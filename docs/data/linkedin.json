@@ -27,7 +27,8 @@
      "Develop the EnMAP acquisition strategy and prepare future missions such as CHIME",
      "Support operational mission activities, including acquisition planning"
     ]
-   }
+   },
+   "stage": "R2"
   },
   {
    "title": "2 postdoc positions at TU Berlin in hydrology / water engineering",
@@ -59,7 +60,8 @@
     ],
     "contact": "Prof. Eva Nora Paton",
     "email": "eva.paton@tu-berlin.de"
-   }
+   },
+   "stage": "R2"
   },
   {
    "title": "Research associate at the Institute of Transport Planning and Logistics",
@@ -92,7 +94,8 @@
      "Advantageous: Python or R programming, GIS and geodata skills, knowledge of urban logistics and sustainability"
     ],
     "email": "flaemig@tuhh.de"
-   }
+   },
+   "stage": "R1"
   },
   {
    "title": "Research associate: future of work, AI and regional transformation",
@@ -125,7 +128,8 @@
      "Interest in the future of work, digital transformation and AI"
     ],
     "email": "christian.kurrat@fernuni-hagen.de"
-   }
+   },
+   "stage": "R1"
   },
   {
    "title": "Two research associates – SuCCeCS: sustainable carbon certificates for carpooling",
@@ -156,7 +160,8 @@
      "Solid understanding of sustainability transitions linking mobility, climate, resources and regional development",
      "Analysis of spatial structures and mobility patterns; environmental and sustainability indicators"
     ]
-   }
+   },
+   "stage": "R1"
   },
   {
    "title": "Técnico/a Medioambiente",
@@ -185,7 +190,8 @@
      "Prepare landscape-integration studies and urban planning documents",
      "Environmental supervision of works; fire-prevention plans; GIS data management"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "ESG-DD Senior Consultant / Principal Consultant",
@@ -214,7 +220,8 @@
      "Site visits and stakeholder engagement",
      "Analyse environmental, social and governance risks, including climate impacts and labour practices"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "Arquitecto/a - Ingeniero/a Urbanista",
@@ -243,7 +250,8 @@
      "Plan and track the schedules of planning procedures and projects",
      "Follow up urbanisation works for the developer, including costs, contracts, agreements and permits"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "Technical Assistance Officer",
@@ -273,7 +281,8 @@
      "Support peer learning and international exchange between metropolitan governments"
     ],
     "apply_url": "https://jobs.metropolis.org"
-   }
+   },
+   "stage": null
   },
   {
    "title": "Arquitecto/a Urbanista",
@@ -307,7 +316,8 @@
      "English at C1 level",
      "Strong AutoCAD and Adobe (Photoshop, Illustrator) skills"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "Wissenschaftliche:r Mitarbeiter:in im Fachbereich Bauwesen Geoinformation Gesundheitstechnologie (Campus Oldenburg)",
@@ -336,7 +346,8 @@
      "Material-flow and potential analyses; analysis of technical, legal and market conditions",
      "Laboratory tests and life-cycle assessments (e.g. LCA for Experts/GaBi)"
     ]
-   }
+   },
+   "stage": "R1"
   },
   {
    "title": "Técnico/a Junior GIS",
@@ -370,7 +381,8 @@
      "Experience in digitisation or data management is useful",
      "Good command of office tools and data handling (Excel, databases)"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "Environmental Consultant – EIA",
@@ -405,7 +417,8 @@
      "Solid knowledge of Spanish environmental law; advanced GIS",
      "English at B2 level or above"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "Incorporamos perfil técnico de urbanismo",
@@ -440,7 +453,8 @@
      "Rigorous, independent technical judgement; able to work with legal profiles"
     ],
     "email": "administracion@ploturban.com"
-   }
+   },
+   "stage": null
   },
   {
    "title": "Arquitecto/a Urbanismo",
@@ -474,7 +488,8 @@
      "Degree in Architecture",
      "Good technical knowledge of urban planning"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "Técnico/a de Medioambiente",
@@ -504,7 +519,8 @@
      "Produce maps with GIS, mainly QGIS",
      "Take part in site visits and technical meetings"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "Técnico de Consultoría en Paisajismo y Medio Ambiente",
@@ -533,7 +549,8 @@
      "Environmental monitoring plans and cycle and pedestrian paths"
     ],
     "email": "rrhh@projargroup.com"
-   }
+   },
+   "stage": null
   },
   {
    "title": "Postdoctoral Researcher (f/m/d) – CoReS project, Institute of Geography",
@@ -569,7 +586,8 @@
      "Expertise in qualitative, participatory or co-production research methods",
      "Experience with systematic coding and comparative analysis of qualitative data"
     ]
-   }
+   },
+   "stage": "R2"
   },
   {
    "title": "Research Fellow Inclusive Cities and Communities (FLEXIBUILD)",
@@ -601,7 +619,8 @@
     "requirements": [
      "High-level English"
     ]
-   }
+   },
+   "stage": "R2"
   },
   {
    "title": "Postdoctoral Researcher For Climate Services - Climate Projections (R2)",
@@ -632,7 +651,8 @@
     "requirements": [
      "PhD"
     ]
-   }
+   },
+   "stage": "R2"
   },
   {
    "title": "Tècnic/a d’Anàlisi Urbanística i GIS – Landbank",
@@ -661,7 +681,8 @@
      "Work on the Landbank project: identify and transform residential and business land in Catalonia",
      "Urban-planning analysis with GIS for land transformation"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "GIS Specialist - European Agency",
@@ -693,7 +714,8 @@
      "Strong background in environmental data analysis, biodiversity, spatial modelling and advanced statistics",
      "GIS core tools"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "Environmental Risk Consultant",
@@ -722,7 +744,8 @@
      "Conduct environmental risk assessments, including conceptual site models and fate-and-transport modelling",
      "Identify initiating events and safety hazards"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "Técnico medioambiental (Senior)",
@@ -756,7 +779,8 @@
      "Experience with AAI procedures and environmental assessments; solid knowledge of Spanish environmental law",
      "GIS and English at B2 level"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "Técnico/a GIS - Galerías de Servicio",
@@ -784,7 +808,8 @@
      "Collect field data in the tunnels and digitise it into the GIS layers",
      "Check data quality and consistency"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "Team leader (Senior Key Expert) - Freelance",
@@ -820,7 +845,8 @@
      "At least 3 years drafting reports and policy papers",
      "English at C1 level"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "Wissenschaftliche/r Mitarbeiter/in (w/m/d) – Sicherheitsrelevante Erdbeobachtung",
@@ -851,7 +877,8 @@
     "requirements": [
      "Must be eligible for German security clearance"
     ]
-   }
+   },
+   "stage": "R2"
   },
   {
    "title": "Senior Landscape Architect",
@@ -885,7 +912,8 @@
      "10–15 years in landscape architecture, urban design or large developments",
      "Proven client-management and business-development record, including winning tenders"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "Técnico/a GIS de Desarrollo y Automatización",
@@ -917,7 +945,8 @@
     "requirements": [
      "Strong GIS and geospatial development skills (Esri)"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "Innovation Consultant in Automated Mobility",
@@ -949,7 +978,8 @@
      "About three years of relevant experience",
      "Understanding of how European projects work and how to coordinate partners"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "Assurance Climate Risk Consultant",
@@ -981,7 +1011,8 @@
     "requirements": [
      "Experienced assurance professional linking climate risk with financial and regulatory requirements"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "JUNIOR LEADER GROUP RESEARCHER (GLJun_WEG)",
@@ -1014,7 +1045,8 @@
      "PhD or equivalent"
     ],
     "apply_url": "https://icra.cat/en/oferta-treball/junior-leader-group-researcher-gljun_weg/"
-   }
+   },
+   "stage": "R3"
   },
   {
    "title": "Assistant Professor (Faculty of Economics, Sociology, and Landscape Architecture)",
@@ -1047,7 +1079,8 @@
      "Experience securing research funding or running research grants"
     ],
     "email": "wesiak@kul.pl"
-   }
+   },
+   "stage": "R2"
   },
   {
    "title": "Assistant Professor (Research-Only Position)",
@@ -1079,7 +1112,8 @@
      "At least 12 months of international research experience"
     ],
     "email": "filozof@amu.edu.pl"
-   }
+   },
+   "stage": "R2"
   },
   {
    "title": "Consultor/a junior de desenvolupament econòmic local",
@@ -1108,7 +1142,8 @@
      "Junior consultant in local and territorial economic development at a public-policy consultancy",
      "Turn data and knowledge into strategies, projects and public-policy designs"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "Senior Urban Designer",
@@ -1144,7 +1179,8 @@
      "CAD and ArcGIS; Adobe Illustrator, InDesign, Photoshop",
      "Native-level Spanish and English at C1"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "Programme Coordination and Engagement Specialist",
@@ -1172,7 +1208,8 @@
     "tasks": [
      "Programme coordination and engagement for UNDP (see the announcement for the full role)"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "Coordinator - Gender Equality Seal for Private Sector",
@@ -1201,7 +1238,8 @@
      "Coordinate UNDP's Gender Equality Seal for the private sector within the Bureau for Policy and Programme Support",
      "Provide technical advice to country offices and engage with public–private dialogues"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "Arquitecto/a de infraestructuras y edificación",
@@ -1235,7 +1273,8 @@
      "Degree in Architecture",
      "Around 5 years of experience, including infrastructure and urban development projects"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "Land Development Manager (Spain)",
@@ -1264,7 +1303,8 @@
      "Meet landowners and negotiate land access, landowner and option agreements",
      "Work with colleagues in the UK and Portugal on the origination strategy"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "Real Estate & Land Development Specialist (h/m)",
@@ -1293,7 +1333,8 @@
      "Follow urban management systems: compensation boards, expropriation, urbanisation projects and planning charges",
      "Value assets and advise institutional investors on real-estate and land projects"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "Arquitecto/a GIS Senior",
@@ -1325,7 +1366,8 @@
     "requirements": [
      "Broad experience with enterprise GIS architectures (Esri)"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "Técnico/a GIS",
@@ -1358,7 +1400,8 @@
      "ArcGIS Pro and QGIS; satellite imagery, LiDAR and aerial photo interpretation",
      "Cartographic fundamentals (coordinate reference systems)"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "Consultor/a Senior GIS – REMOTO",
@@ -1391,7 +1434,8 @@
      "At least 5 years working with Esri technologies",
      "Senior, architecture-level view of GIS ecosystems"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "Arquitecto paisajista senior",
@@ -1423,7 +1467,8 @@
      "Established track record in landscape projects",
      "Solid botanical, technical and construction knowledge"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "Especialista de Datos – Spatial Data & GIS",
@@ -1454,7 +1499,8 @@
     "requirements": [
      "At least 3 years of experience normalising spatial variables"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "InSAR Processing Expert F/M",
@@ -1483,7 +1529,8 @@
      "Deliver monitoring products that help clients keep infrastructure safe"
     ],
     "email": "satellite@sixense-group.com"
-   }
+   },
+   "stage": null
   },
   {
    "title": "Consultor Ambiental GIS - 100% remoto",
@@ -1513,7 +1560,8 @@
     "requirements": [
      "Degree in engineering, IT, telecommunications, sciences or similar"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "Responsable de gestión de recursos hídricos e inundaciones",
@@ -1544,7 +1592,8 @@
      "At least 7 years of experience in water-resources and flood-risk plans and studies",
      "Master's in Civil (Caminos), Forestry or Agricultural Engineering or equivalent"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "Climate Application Scientist",
@@ -1574,7 +1623,8 @@
      "Co-develop climate data, scenarios and tools for different decision contexts"
     ],
     "email": "jobs@ecmwf.int"
-   }
+   },
+   "stage": "R2"
   },
   {
    "title": "Assistant Professor (Adiunkt) in the Department of Hydrology and Hydrodynamics",
@@ -1606,7 +1656,8 @@
      "PhD or equivalent in Earth and environmental sciences"
     ],
     "email": "kariera@igf.edu.pl"
-   }
+   },
+   "stage": "R2"
   },
   {
    "title": "Post Doc Assistant Professor – Institute of Geodesy and Geoinformatics",
@@ -1639,7 +1690,8 @@
      "PhD or equivalent"
     ],
     "email": "hr@upwr.edu.pl"
-   }
+   },
+   "stage": "R2"
   },
   {
    "title": "Researcher for study on systemic climate risk assessment (Ref. 30277510004)",
@@ -1673,7 +1725,8 @@
      "Multi-risk and systemic risk assessment methods",
      "Geographic information systems (GIS)"
     ]
-   }
+   },
+   "stage": "R2"
   },
   {
    "title": "Assistant Professor (0.75 FTE) – Department of Population Studies and Environmental Health",
@@ -1705,7 +1758,8 @@
      "At least one year of university teaching experience"
     ],
     "email": "konkursy@wum.edu.pl"
-   }
+   },
+   "stage": "R2"
   },
   {
    "title": "Postdoc: organización colectiva de las trabajadoras del Servicio de Ayuda a Domicilio (POST190003122026)",
@@ -1739,7 +1793,8 @@
      "University degree in Social Work"
     ],
     "apply_url": "http://www.ub.edu/caiac/solBeca?idConvocatoria=50649"
-   }
+   },
+   "stage": "R2"
   },
   {
    "title": "Professorat lector – Geografia física (URV-LE-262-020)",
@@ -1761,7 +1816,8 @@
    "deadline": "2027-01-18",
    "url": "https://facultyradar.eu/position/universitat-rovira-i-virgili-professorat-lector-serra-hunter-geografia-fisica-urv-le-262-020/#URV-LE-262-020",
    "li_kind": "job",
-   "first_seen": "2026-12-05"
+   "first_seen": "2026-12-05",
+   "stage": "R2"
   },
   {
    "title": "Wissenschaftliche*r Mitarbeiter*in (m/w/d) der Geografie, der Geowissenschaften, oder des Bauingenieurwesens",
@@ -1794,7 +1850,8 @@
      "Desirable: GIS, project management, knowledge of climate change and climate impacts",
      "English B2 and German C1; willing to travel for several days"
     ]
-   }
+   },
+   "stage": "R2"
   },
   {
    "title": "Postdoctoral Researcher (f/m/d) – TIPSY project, Sedimentary Systems",
@@ -1823,7 +1880,8 @@
      "Monitor topographic change and sediment transport through river systems"
     ],
     "contact": "Prof. Anne Bernhardt"
-   }
+   },
+   "stage": "R2"
   },
   {
    "title": "Consultor/a Junior - Sostenibilidad Ambiental",
@@ -1852,7 +1910,8 @@
      "Integrate environmental and nature-related risks into decisions, reporting and strategy",
      "Assess nature-related dependencies, impacts, risks and opportunities (LEAP, TNFD); water footprint analysis"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "Senior Project Manager (Urban Development / Landscape Architecture / Megaprojects)",
@@ -1886,7 +1945,8 @@
      "About 15 years in large civil projects, at least 5 leading urban, masterplanning or landscape projects",
      "3–5 years managing international projects and teams"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "Analista - GIS",
@@ -1918,7 +1978,8 @@
      "At least 5 years with Esri technologies",
      "Advanced ArcGIS Enterprise (Portal, Server, Data Store); ArcGIS Pro and geodatabases"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "Urban Planner",
@@ -1946,7 +2007,8 @@
      "Technical feasibility studies for city and public-infrastructure projects",
      "Take part in tenders and business development (City and Territory area, Barcelona)"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "Responsable de Gestión Urbanística",
@@ -1978,7 +2040,8 @@
     "requirements": [
      "Knowledge or experience in urban planning, spatial planning, urbanisation or building"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "Wissenschaftliche/r Mitarbeiter/in (w/m/d) in Teilzeit (bis 50%) – Stadtgesundheit",
@@ -2013,7 +2076,8 @@
      "Statistical and spatial tools (RStudio, QGIS), e.g. multi-criteria analysis",
      "Very good written German and English"
     ]
-   }
+   },
+   "stage": "R1"
   },
   {
    "title": "Wissenschaftliche/-r Mitarbeiter/-in (m/w/d) – Projekt AERO-BAY",
@@ -2047,7 +2111,8 @@
      "Solid machine-learning or deep-learning knowledge; interest in remote sensing and image analysis"
     ],
     "email": "h.meisser@oth-aw.de"
-   }
+   },
+   "stage": "R1"
   },
   {
    "title": "Akademische Mitarbeiterin / Akademischer Mitarbeiter (w/m/d) – Aerosol- und Nebel-Strahlungseffekte (Namibia)",
@@ -2081,7 +2146,8 @@
      "Very good English"
     ],
     "email": "hendrik.andersen@kit.edu"
-   }
+   },
+   "stage": "R1"
   },
   {
    "title": "Akademische Mitarbeiterin / Akademischer Mitarbeiter (w/m/d) – Nebeltrends über Europa",
@@ -2115,7 +2181,8 @@
      "Very good English"
     ],
     "email": "hendrik.andersen@kit.edu"
-   }
+   },
+   "stage": "R1"
   },
   {
    "title": "Wissenschaftliche:r Mitarbeiter:in – Projekt S3L2OGR (Last-mile Logistic Governance)",
@@ -2150,7 +2217,8 @@
      "Knowledge of transport law and of regulation and governance instruments",
      "Good English and very good German"
     ]
-   }
+   },
+   "stage": "R1"
   },
   {
    "title": "Scientist – Evaluation of Global Greenhouse Gas Products",
@@ -2180,7 +2248,8 @@
      "Quantify contributions of surface fluxes and transport to GHG concentrations"
     ],
     "email": "jobs@ecmwf.int"
-   }
+   },
+   "stage": "R2"
   },
   {
    "title": "Wissenschaftler:in (PostDoc) (w/m/d) – Neue Wege im Sojaanbau",
@@ -2214,7 +2283,8 @@
      "Digital phenotyping, remote sensing or image analysis; Python and AI a plus",
      "Very good German and English; driving licence"
     ]
-   }
+   },
+   "stage": "R2"
   },
   {
    "title": "Wissenschaftliche*r Mitarbeiter*in (m/w/d) im Forschungsprojekt RelTra",
@@ -2247,7 +2317,8 @@
      "Academic writing; familiar with participatory or co-creative methods",
      "First experience with funding applications"
     ]
-   }
+   },
+   "stage": "R1"
   },
   {
    "title": "Transport Planning Consultant",
@@ -2277,7 +2348,8 @@
      "Data analysis, technical assessments, stakeholder coordination and reporting",
      "Prepare client deliverables with senior team members"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "CONSULTOR Movilidad",
@@ -2311,7 +2383,8 @@
      "Valued: Master's or PhD in territorial planning, mobility or environmental management; GIS (ArcGIS, QGIS)",
      "Catalan and Spanish at advanced level; functional English"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "Innovation Consultant – Nature & Agriculture",
@@ -2339,7 +2412,8 @@
      "Run and manage innovation-consultancy assignments with partners across Europe (Nature & Agriculture team)",
      "Advance solutions for sustainable management of land and seascapes that benefit nature, people and economies"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "Territorial Development Experts – Senior and Junior",
@@ -2373,7 +2447,8 @@
      "At least 12 years of experience (senior) or up to 6 years (junior)",
      "Good understanding of EU Cohesion Policy and territorial development instruments"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "Climate Adaptation and Resilience Experts – Senior and Junior",
@@ -2407,7 +2482,8 @@
      "At least 12 years of experience (senior) or up to 6 years (junior)",
      "Good understanding of EU adaptation policy, the Green Deal and Cohesion Policy"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "Geospatial Solution Operator",
@@ -2438,7 +2514,8 @@
     "requirements": [
      "Written Portuguese, Spanish and English"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "Earth Observation Solutions Analyst",
@@ -2467,7 +2544,8 @@
      "Onboard partners and demo the DataCosmos platform (satellite tasking)",
      "Create product material and map Earth-observation partners and resellers"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "Ingeniera/o especialista en sistemas de alerta temprana e hidrología",
@@ -2496,7 +2574,8 @@
      "Integrate meteorological and hydrological models daily on the cloud platform (e.g. AEMET Harmonie)",
      "Anticipate and reduce flood and runoff risks from extreme events"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "Especialista Senior en Sistemas de Información Geográfica (SIG)",
@@ -2528,7 +2607,8 @@
     "requirements": [
      "Senior GIS experience; PostGIS or similar"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "Técnico/a GIS",
@@ -2561,7 +2641,8 @@
      "ArcGIS Pro and QGIS/gvSIG; satellite imagery, LiDAR and aerial photo interpretation",
      "Cartographic fundamentals (coordinate reference systems)"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "Técnico/a Senior de Medioambiente",
@@ -2595,7 +2676,8 @@
      "Experience with AAI procedures and environmental assessments; solid knowledge of Spanish environmental law",
      "GIS and English at B2 level"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "Arquitecto/a GIS",
@@ -2627,7 +2709,8 @@
     "requirements": [
      "Broad experience with enterprise GIS architectures (Esri)"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "PM y Arquitecto Soluciones GIS Senior",
@@ -2658,7 +2741,8 @@
     "requirements": [
      "Senior project-management experience combined with GIS solution architecture"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "Senior Funding Expert – Customer Excellence Southern Europe",
@@ -2690,7 +2774,8 @@
     "requirements": [
      "Public-funding expertise with a commercial mindset"
     ]
-   }
+   },
+   "stage": null
   },
   {
    "title": "Senior Project Manager – Sector Público e Innovación",
@@ -2723,7 +2808,8 @@
      "At least 5 years leading or coordinating projects in public management, governance, social innovation or territorial development"
     ],
     "email": "ramiro.garcia.ferrero@winning-consulting.com"
-   }
+   },
+   "stage": null
   },
   {
    "title": "adiunkt – Katedra Hydrologii i Klimatologii, Instytut Nauk o Ziemi i Środowisku",
@@ -2755,7 +2841,8 @@
      "Scientific achievements after the PhD"
     ],
     "email": "magdalena.mazurek-dziak@mail.umc.pl"
-   }
+   },
+   "stage": "R2"
   }
  ]
 }
