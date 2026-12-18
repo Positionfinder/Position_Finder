@@ -71,6 +71,7 @@ TOPICS: dict[str, tuple[str, list[str]]] = {
         r"earth observation", r"satellite (data|imag)", r"\blandsat", r"\bsentinel-?\d", r"geospatial", r"geoespacial",
         r"spatial (analysis|data|model)", r"an[aá]lisis espacial", r"geodaten", r"geoinformati", r"\bqgis\b", r"\barcgis\b"]),
     "urban_planning": ("Urban & spatial planning", [
+        r"urban planner", r"\bplanners?\b", r"urbanista", r"urbanist\b", r"transport planning", r"mobility planning", r"land[- ]use planning",
         r"urban planning", r"spatial planning", r"regional planning", r"town planning", r"city planning", r"urbanism",
         r"planificaci[oó]n (urbana|territorial)", r"planificaci[oó] (urbana|territorial)", r"ordenaci[oó]n? del territori",
         r"stadtplanung", r"raumplanung", r"regionalplanung", r"st[aä]dtebau", r"stadtentwicklung", r"raumentwicklung",
@@ -159,15 +160,43 @@ FIELD_OF = {t: f for f, (_, ts) in FIELDS.items() for t in ts}
 OFF_FIELD = re.compile(
     r"psycholog|psychotherap|epidemiolog|medicin|clinical|nursing|pharma|chemi(stry|e)\b|physics\b|philolog|marine ecosystem|"
     r"aerosol|\bfog\b|meteorolog|crop science|plant breeding|agronom|intercropping|\bsoy\b|logistics|transport law|home-care|"
-    r"care workers|gender equality|migrant health|computer vision|greenhouse-gas|computational statistics|global health|infectious",
+    r"care workers|gender equality|migrant health|computer vision|greenhouse-gas|computational statistics|global health|infectious|"
+    r"medical|m[eè]dic|medizin|cl[ií]nic|hospital|biomedic|biolog|bioqu[ií]m|biochem|farmac|pharmac|enfermer|nursing|"
+    r"odontolog|dental|psiquiatr|psychiatr|veterin|anatom|physiolog|fisiolog|oncolog|neuro|immunolog|genetic|gen[eè]tic|"
+    r"mathematic|matem[aà]tic|mathematik|filolog|philolog|linguistic|ling[uü][ií]stic|derecho|dret\b|law\b|jura\b|"
+    r"teolog|theolog|history of|historia de|filosof|philosoph|econom[ií]a|economics|wirtschaft|contabilidad|accounting|"
+    r"educaci[oó]n|education\b|didactic|did[aà]ctic|fisioterap|physiotherap|sports|deporte|esport",
+    re.I)
+# Teaching / faculty posts (professor, titular, agregat, lector ...) list many department boilerplate terms,
+# so for these the field topic has to be in the title itself.
+TEACHING = re.compile(
+    r"cossos docents|cuerpos docentes|titulars?\b|titular de universidad|catedr[aà]|professorat|profesorado|professur|"
+    r"\bprofessor\b|professors\b|lector\b|agregat|agregado|contratado doctor|ayudante doctor|juniorprofessur|"
+    r"plaza de profesor|pla[cç]a de professor|concurs? (p[uú]blic|de m[eè]rits)|oposici",
     re.I)
 
 
+# Topics that name a discipline. The others (participation, mobility, governance, resilience ...) are common
+# words in any ad, so they alone never make a position relevant when they are not in the title.
+SPECIFIC = {"urban_planning", "urban_design", "housing", "informal", "spatial_justice", "architecture", "sustainable_building",
+            "heritage", "landscape", "geography", "gis_rs", "ppgis", "physical_geo", "flood", "ecosystem_services", "risk_perception"}
+VAGUE = re.compile(r"^(open application|jobs? (for|at|in)\b|job offers?|vacancies|stellenangebote|stellenausschreibung|"
+                   r"academic (staff|jobs)|careers?\b)|^research associate( / [\w ]+)*\s*(\([^)]*\)|[-–]\s*\d+ ?%[\w ]*)*\s*$", re.I)
+
+
 def in_scope(title: str, strength: dict[str, float]) -> bool:
-    """True when a position belongs to urbanism, architecture or geography (see FIELDS)."""
-    if OFF_FIELD.search(title):
+    """True when a position belongs to urbanism, architecture or geography (see FIELDS).
+
+    The field topic must be in the title, or the ad text must show at least two different field topics,
+    one of them naming a discipline (SPECIFIC). Faculty posts need it in the title."""
+    if OFF_FIELD.search(title) or VAGUE.search(title.strip()):
         return False
-    return any(strength.get(t, 0) >= 1 and t not in WEAK for t in FIELD_OF)
+    if any(t not in WEAK for t in topic_counts(title)):
+        return True
+    if TEACHING.search(title):
+        return False
+    strong = [t for t, v in strength.items() if v >= 1 and t not in WEAK]
+    return len(strong) >= 2 and any(t in SPECIFIC for t in strong)
 
 
 def fields_of(strength: dict[str, float]) -> list[str]:

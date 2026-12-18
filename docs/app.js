@@ -6,6 +6,8 @@
   let SUM = {};
   let TOPICS = {};          // id -> {name, field, weak, re: [RegExp]}
   let FIELDS = {};          // urbanism | architecture | geography -> {name, topics: [id]}
+  let VAGUE = null, SPECIFIC = new Set();
+  let TEACHING = null;      // faculty / teaching posts: the field topic must be in the title
   let OFF_FIELD = null;     // titles outside the three fields (medicine, chemistry, logistics…)
   const NAME2ID = {};       // topic display name -> id
   const STRONG = 60;
@@ -159,8 +161,12 @@
     if (it._in !== undefined) return it._in;
     if (it.kind === "call") return (it._in = true);
     const title = `${it.title} ${it.title_en || ""}`;
-    if (OFF_FIELD && OFF_FIELD.test(title)) return (it._in = false);
-    return (it._in = Object.keys(strengthOf(it)).some((id) => fieldTopic(id) && strengthOf(it)[id] >= 1));
+    if ((OFF_FIELD && OFF_FIELD.test(title)) || (VAGUE && VAGUE.test(it.title_en ? enTitle(it).trim() : title.trim()))) return (it._in = false);
+    if (Object.keys(counts(title)).some(fieldTopic)) return (it._in = true);
+    if (TEACHING && TEACHING.test(title)) return (it._in = false);
+    const st = strengthOf(it);
+    const strong = Object.keys(st).filter((id) => fieldTopic(id) && st[id] >= 1);
+    return (it._in = strong.length >= 2 && strong.some((id) => SPECIFIC.has(id)));
   }
   // The fields a position belongs to, from its strong (title or repeated) field topics.
   function fieldsOf(it) {
@@ -411,6 +417,9 @@
     .then(([d, li, sm, tp]) => {
       SUM = sm.items || {};
       FIELDS = tp.fields || {};
+      SPECIFIC = new Set(tp.specific || []);
+      try { VAGUE = tp.vague ? new RegExp(tp.vague, "i") : null; } catch (e) { VAGUE = null; }
+      try { TEACHING = tp.teaching ? new RegExp(tp.teaching, "i") : null; } catch (e) { TEACHING = null; }
       try { OFF_FIELD = tp.off_field ? new RegExp(tp.off_field, "i") : null; } catch (e) { OFF_FIELD = null; }
       for (const [id, t] of Object.entries(tp.topics || {})) {
         try { TOPICS[id] = { name: t.name, field: t.field, weak: t.weak, re: t.p.map(([p, f]) => new RegExp(p, f)) }; NAME2ID[t.name] = id; } catch (e) { /* skip a pattern the browser can't read */ }
