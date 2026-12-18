@@ -1,11 +1,41 @@
 {
  "generated": "2026-12-18",
  "items": {
+  "https://www.fh-erfurt.de/stellenangebote/wissenschaftliche-r-mitarbeiter-in-im-forschungsprojekt-dritte-orte-isp-job-id-27-2026-bite-7322042723d0": {
+   "apply_url": "https://jobs.fh-erfurt.de/de/jobposting/7322042723d0d4167827f72ffcef883d160478030/apply"
+  },
   "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1407/": {
    "email": "wnozigp@umk.pl"
   },
-  "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1526/": {
-   "email": "praca.w1@pwr.edu.pl"
+  "https://jobs.rptu.de/jobposting/de8b3b6d39e5ef87e96482e4f669c82a6f6fb3f50": {
+   "contact": "Prof. Dr. Seth Flaxman",
+   "email": "seth.flaxman@rptu.de"
+  },
+  "https://www.jobs.tu-berlin.de/en/job-postings/208916": {
+   "contact": "Prof. Dr. Berganski Bewerben",
+   "email": "ifa-gd@architektur.tu-berlin.de"
+  },
+  "https://www.uni-augsburg.de/en/jobs-und-karriere/stellenangebote/2026/12/09/scientific-researcher-mfd-faculty-of-applied-computer-science/": {
+   "contact": "Dr. Andreas Benz",
+   "email": "schmidt@geo.uni-augsburg.de"
+  },
+  "https://www.uni-trier.de/fileadmin/organisation/ABT3/Stellen_WissMitarbeiter/a58_26_WissMA_FB_VI_Geographie.pdf": {
+   "contact": "Prof. Dr. Alexander Follmann",
+   "email": "governance@uni-trier.de"
+  },
+  "https://www.bc3research.org/en/job_offer/postdoctoral-researcher-for-afri-can-project/": {
+   "tasks": [
+    "The Postdoctoral Researcher will play a key supporting role to the coordination and technical supervision of the project, working under the supervision of the Principal Investigator Prof. Unai Pascual and Ferdinando Vill…"
+   ],
+   "contact": "Prof. Unai Pascual",
+   "email": "unai.pascual@bc3research.org"
+  },
+  "https://www.arl-net.de/de/content/job-boerse/wissenschaftlicher-mitarbeiterin-urban-data-analyst-hcu-hamburg": {
+   "email": "HCU-bewerbung@vw.hcu-hamburg.de"
+  },
+  "https://www.uni-trier.de/fileadmin/organisation/ABT3/Stellen_WissMitarbeiter/a65_66_26_Psych_Psychotherapeuten_als_WissMA_FB_I_Prof._Meinlschmidt.pdf": {
+   "contact": "Prof. Dr. Gunther Meinlschmidt Tel",
+   "email": "sekr-kppmv@uni-trier.de"
   },
   "https://jobs.uni-jena.de/jobposting/1fea34cfb26373b5eba73bdf1ecab17f29e061be0": {
    "tasks": [
@@ -24,37 +54,8 @@
    "email": "alexander.brenning@uni-jena.de",
    "apply_url": "https://jobs.uni-jena.de/en/jobposting/1fea34cfb26373b5eba73bdf1ecab17f29e061be0/apply"
   },
-  "https://jobs.rptu.de/jobposting/de8b3b6d39e5ef87e96482e4f669c82a6f6fb3f50": {
-   "contact": "Prof. Dr. Seth Flaxman",
-   "email": "seth.flaxman@rptu.de"
-  },
-  "https://www.fh-erfurt.de/stellenangebote/wissenschaftliche-r-mitarbeiter-in-im-forschungsprojekt-dritte-orte-isp-job-id-27-2026-bite-7322042723d0": {
-   "apply_url": "https://jobs.fh-erfurt.de/de/jobposting/7322042723d0d4167827f72ffcef883d160478030/apply"
-  },
-  "https://www.arl-net.de/de/content/job-boerse/wissenschaftlicher-mitarbeiterin-finanzwissenschaften-vwl-mit-quantitativ": {
-   "contact": "Dr. Henrik Scheller"
-  },
-  "https://www.arl-net.de/de/content/job-boerse/wissenschaftlicher-mitarbeiterin-urban-data-analyst-hcu-hamburg": {
-   "email": "HCU-bewerbung@vw.hcu-hamburg.de"
-  },
-  "https://www.uni-augsburg.de/en/jobs-und-karriere/stellenangebote/2026/12/09/scientific-researcher-mfd-faculty-of-applied-computer-science/": {
-   "contact": "Dr. Andreas Benz",
-   "email": "schmidt@geo.uni-augsburg.de"
-  },
-  "https://www.uni-trier.de/fileadmin/organisation/ABT3/Stellen_WissMitarbeiter/a65_66_26_Psych_Psychotherapeuten_als_WissMA_FB_I_Prof._Meinlschmidt.pdf": {
-   "contact": "Prof. Dr. Gunther Meinlschmidt Tel",
-   "email": "sekr-kppmv@uni-trier.de"
-  },
-  "https://www.uni-trier.de/fileadmin/organisation/ABT3/Stellen_WissMitarbeiter/a58_26_WissMA_FB_VI_Geographie.pdf": {
-   "contact": "Prof. Dr. Alexander Follmann",
-   "email": "governance@uni-trier.de"
-  },
-  "https://www.bc3research.org/en/job_offer/postdoctoral-researcher-for-afri-can-project/": {
-   "tasks": [
-    "The Postdoctoral Researcher will play a key supporting role to the coordination and technical supervision of the project, working under the supervision of the Principal Investigator Prof. Unai Pascual and Ferdinando Vill…"
-   ],
-   "contact": "Prof. Unai Pascual",
-   "email": "unai.pascual@bc3research.org"
+  "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1526/": {
+   "email": "praca.w1@pwr.edu.pl"
   },
   "https://www.uni-bonn.de/de/universitaet/arbeiten-an-der-uni/stellenangebote/stellenausschreibungen/postdoctoral-researcher-1": {
    "tasks": [
@@ -76,9 +77,8 @@
    "contact": "Prof. Dr. Dirk Felzmann",
    "email": "dirk.felzmann@rptu.de"
   },
-  "https://www.jobs.tu-berlin.de/en/job-postings/208916": {
-   "contact": "Prof. Dr. Berganski Bewerben",
-   "email": "ifa-gd@architektur.tu-berlin.de"
+  "https://www.arl-net.de/de/content/job-boerse/wissenschaftlicher-mitarbeiterin-finanzwissenschaften-vwl-mit-quantitativ": {
+   "contact": "Dr. Henrik Scheller"
   }
  }
 }
