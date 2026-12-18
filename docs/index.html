@@ -3,74 +3,130 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Position Finder · Postdoc & researcher positions in Spain, Germany, Poland, Czech Republic, Romania and Turkey</title>
-<meta name="description" content="Postdoc and researcher positions in urban planning, geography, landscape and related fields in Spain, Germany, Poland, the Czech Republic, Romania and Turkey, collected automatically every day and matched against two research profiles.">
+<title>Position Finder · Research and planning jobs in Europe</title>
+<meta name="description" content="Postdoc, researcher and planning positions in urban planning, geography, landscape and climate adaptation across Spain, Germany, Poland, the Czech Republic, Romania and Turkey. Collected every day and scored against research profiles.">
+<meta name="theme-color" content="#1d4a3c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231d4a3c'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23f3efe6' stroke-width='1.6'/%3E%3Ccircle cx='16' cy='16' r='5' fill='none' stroke='%23f3efe6' stroke-width='1.6'/%3E%3Ccircle cx='16' cy='16' r='1.8' fill='%23e07a5f'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261104b">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=20261218a">
 </head>
 <body>
-<header class="masthead">
-  <div class="wrap">
-    <p class="eyebrow">Spain · Germany · Poland · Czech Republic · Romania · Turkey · updated daily</p>
-    <h1>Position Finder</h1>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="./" aria-label="Position Finder home">
+      <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7"/><circle cx="16" cy="16" r="9"/><circle cx="16" cy="16" r="5"/><circle class="dot" cx="16" cy="16" r="1.8"/></svg>
+      <span>Position Finder</span>
+    </a>
+    <nav class="topnav" aria-label="Page sections">
+      <a href="#results">Positions</a>
+      <a href="#method">How matching works</a>
+      <a href="#coverage">Coverage</a>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="profiles" id="profiles" aria-label="Research profiles"></section>
-
-  <section class="controls" aria-label="Filters">
-    <input id="q" type="search" placeholder="Search title, institution, city, topic…" autocomplete="off">
-    <div class="row">
-      <div class="seg" role="group" aria-label="Country" id="country">
-        <button data-v="all" class="on">All</button><button data-v="ES">Spain</button><button data-v="DE">Germany</button><button data-v="PL">Poland</button><button data-v="CZ">Czech Rep.</button><button data-v="RO">Romania</button><button data-v="TR">Turkey</button>
-      </div>
-      <div class="seg" role="group" aria-label="Level" id="level">
-        <button data-v="all" class="on">All</button><button data-v="postdoc">Postdoc</button><button data-v="research">Researcher</button><button data-v="professional">Professional</button>
-      </div>
-      <div class="seg" role="group" aria-label="Source" id="source">
-        <button data-v="all" class="on">All sources</button><button data-v="web">Employer pages</button><button data-v="linkedin">LinkedIn</button>
-      </div>
-      <select id="matchf" aria-label="Match filter"></select>
-      <select id="region" aria-label="Region"><option value="">All regions</option></select>
-      <select id="sort" aria-label="Sort"></select>
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <h1>Research and planning jobs, matched to your work.</h1>
+      <p class="lede">Postdoc, researcher and professional planning positions in urban planning, geography, landscape, climate adaptation and housing. Gathered every day from universities, research institutes, EURAXESS and LinkedIn in six European countries.</p>
+      <ul class="countries" aria-label="Countries covered">
+        <li><b>ES</b> Spain</li><li><b>DE</b> Germany</li><li><b>PL</b> Poland</li><li><b>CZ</b> Czech Republic</li><li><b>RO</b> Romania</li><li><b>TR</b> Turkey</li>
+      </ul>
     </div>
-    <div id="topics" class="chips" aria-label="Topics"></div>
-    <label class="toggle"><input type="checkbox" id="calls"> Include national postdoc fellowship calls open to all fields (Juan de la Cierva, Ramón y Cajal…). Your host university may set an earlier internal deadline.</label>
-  </section>
-
-  <div class="sumrow"><p id="summary" class="summary" aria-live="polite">Loading…</p></div>
-  <p class="small note">Collected and translated automatically. Always confirm requirements and deadlines in the official announcement before applying.</p>
-
-  <div class="tablewrap">
-    <table class="jobs">
-      <thead><tr>
-        <th class="no">No.</th><th class="appl">Applied</th><th>Position</th><th>Institution</th><th>Location</th><th>Topic</th>
-        <th id="hA" class="num">Match A</th><th id="hB" class="num">Match B</th><th>Deadline</th><th>Link</th>
-      </tr></thead>
-      <tbody id="rows"></tbody>
-    </table>
+    <dl class="stats" aria-label="Current numbers">
+      <div><dt>Open positions</dt><dd id="statOpen">–</dd></div>
+      <div><dt>New this week</dt><dd id="statNew">–</dd></div>
+      <div><dt>Strong matches</dt><dd id="statStrong">–</dd></div>
+      <div class="stat-upd"><dt>Last update</dt><dd id="updated">–</dd></div>
+    </dl>
   </div>
+</section>
 
-  <details class="method">
-    <summary>How the match is calculated</summary>
-    <p class="small">Each profile is a weighted list of research topics taken from a CV: main research lines count 3 points, related areas 2, methods and context 1. A topic counts fully when it appears in the position title or listing, or at least twice in the announcement, and half when it appears once. The match is the share of a "full match" (about two main lines plus one related area) the position covers, capped at 100%. A position that doesn't touch any main research line of a profile is capped at 55% for that profile. No CV text is published, only the topic lists.</p>
-    <p class="small">Professional jobs (planner, consultant, project manager, policy and GIS-analyst roles; no technician, IT or support jobs) come from public bodies, agencies, consultancies and NGOs in Spain. Positions marked "via LinkedIn" come from a daily LinkedIn search and are scored the same way; they are hidden once the deadline passes, or 30 days after they were found when no deadline is given.</p>
-    <p class="small">Poland, Czech Republic, Romania and Turkey: postdoc and researcher posts, plus assistant-professor-level posts that require a PhD (adiunkt, odborný asistent, lector universitar, Dr. Öğretim Üyesi), which are marked as such. Polish positions come from the national academic job portal (Akademicka Baza Ogłoszeń), where every Polish university and institute must publish its competitions. Teaching-only, PhD-student and assistant (asystent, asistent, araştırma görevlisi) posts are left out. Turkish public-university posts often ask for a YDS/YÖKDİL language score and Turkish; check each call.</p>
-  </details>
+<main class="wrap layout" id="results">
+  <aside class="sidebar" aria-label="Filters">
+    <details class="filters" id="filters" open>
+      <summary>Filters</summary>
+      <div class="fgroup">
+        <label class="flabel" for="q">Search</label>
+        <input id="q" type="search" placeholder="Title, institution, city, topic" autocomplete="off">
+      </div>
+      <div class="fgroup">
+        <span class="flabel">Country</span>
+        <div class="seg" role="group" aria-label="Country" id="country">
+          <button data-v="all" class="on">All</button><button data-v="ES">Spain</button><button data-v="DE">Germany</button><button data-v="PL">Poland</button><button data-v="CZ">Czechia</button><button data-v="RO">Romania</button><button data-v="TR">Turkey</button>
+        </div>
+      </div>
+      <div class="fgroup">
+        <span class="flabel">Position type</span>
+        <div class="seg" role="group" aria-label="Level" id="level">
+          <button data-v="all" class="on">All</button><button data-v="postdoc">Postdoc</button><button data-v="research">Researcher</button><button data-v="professional">Professional</button>
+        </div>
+      </div>
+      <div class="fgroup">
+        <span class="flabel">Source</span>
+        <div class="seg" role="group" aria-label="Source" id="source">
+          <button data-v="all" class="on">All</button><button data-v="web">Employer sites</button><button data-v="linkedin">LinkedIn</button>
+        </div>
+      </div>
+      <div class="fgroup">
+        <label class="flabel" for="matchf">Match</label>
+        <select id="matchf"></select>
+      </div>
+      <div class="fgroup">
+        <label class="flabel" for="region">Region</label>
+        <select id="region"><option value="">All regions</option></select>
+      </div>
+      <div class="fgroup">
+        <span class="flabel">Topics</span>
+        <div id="topics" class="chips" aria-label="Topics"></div>
+      </div>
+      <label class="toggle"><input type="checkbox" id="calls"> <span>Include national fellowship calls open to all fields (Juan de la Cierva, Ramón y Cajal…)</span></label>
+    </details>
 
-  <details class="sources">
-    <summary>Sources and their status</summary>
-    <p class="small">Each listing page is checked once a day, respecting the site's robots.txt.</p>
-    <table><thead><tr><th>Institution</th><th>Page</th><th>Status</th><th>Kept</th></tr></thead><tbody id="srcs"></tbody></table>
-  </details>
+    <section class="profiles-box" aria-label="Research profiles">
+      <h2>Research profiles</h2>
+      <div id="profiles"></div>
+    </section>
+  </aside>
+
+  <section class="results" aria-label="Positions">
+    <div class="resbar">
+      <p id="summary" class="summary" aria-live="polite">Loading positions…</p>
+      <div class="resbar-right">
+        <button type="button" id="showApplied" class="ghost">Show applied</button>
+        <label class="sortlbl" for="sort">Sort</label>
+        <select id="sort"></select>
+      </div>
+    </div>
+    <div id="rows" class="joblist"></div>
+    <p class="disclaimer">Listings are collected and translated automatically. Always check requirements and deadlines in the official announcement before applying.</p>
+
+    <section class="info" id="method">
+      <h2>How matching works</h2>
+      <p>Each profile is a weighted list of research topics taken from a CV: main research lines count 3 points, related areas 2, methods and context 1. A topic counts fully when it appears in the position title, or at least twice in the announcement, and half when it appears once. The score is the share of a "full match" (about two main lines plus one related area) that the position covers, capped at 100%. A position that touches none of a profile's main research lines is capped at 55%. No CV text is published, only the topic lists.</p>
+      <p>Professional jobs (planner, consultant, project manager, policy and GIS-analyst roles; no technician, IT or support jobs) come from public bodies, agencies, consultancies and NGOs in Spain. LinkedIn positions are scored the same way and are hidden once the deadline passes, or 30 days after they were found when no deadline is given.</p>
+    </section>
+
+    <section class="info" id="coverage">
+      <h2>Coverage</h2>
+      <p>Spain and Germany: postdoc and researcher posts at universities and research institutes, plus assistant-professor posts in Spain (Profesor Ayudante Doctor, Lector). Poland, Czech Republic, Romania and Turkey: postdoc and researcher posts, and assistant-professor-level posts that require a PhD (adiunkt, odborný asistent, lector universitar, Dr. Öğretim Üyesi). Polish competitions come from the national academic job portal, where every Polish university and institute must publish them. Teaching-only, PhD-student and assistant posts are left out. Turkish public-university posts often ask for a YDS/YÖKDİL score and Turkish.</p>
+      <details class="sources">
+        <summary>Sources checked daily, and their status</summary>
+        <div class="srcwrap"><table><thead><tr><th>Institution</th><th>Page</th><th>Status</th><th>Kept</th></tr></thead><tbody id="srcs"></tbody></table></div>
+      </details>
+    </section>
+  </section>
 </main>
 
-<footer class="wrap foot">
-  <p>Last updated <span id="updated">–</span>. Open source on <a href="https://github.com/Positionfinder/Position_Finder">GitHub</a>.</p>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span class="brand small"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7"/><circle cx="16" cy="16" r="9"/><circle cx="16" cy="16" r="5"/><circle class="dot" cx="16" cy="16" r="1.8"/></svg>Position Finder</span>
+    <span>Updated every morning · <a href="https://github.com/Positionfinder/Position_Finder">Source code</a></span>
+  </div>
 </footer>
-<script src="app.js?v=20261104b"></script>
+<script src="app.js?v=20261218a"></script>
 </body>
 </html>

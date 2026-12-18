@@ -16,7 +16,7 @@
   const today = new Date(); today.setHours(0, 0, 0, 0);
   const daysTo = (iso) => Math.round((new Date(iso + "T00:00:00") - today) / 86400000);
   const fmt = (iso) => new Date(iso + "T00:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
-  const levelLabel = (l) => ({ postdoc: "Postdoc", research: "Researcher (level not stated)", professional: "Professional" }[l] || "Postdoc");
+  const levelLabel = (l) => ({ postdoc: "Postdoc", research: "Researcher", professional: "Professional" }[l] || "Postdoc");
   const m = (it, pid) => (it.match ? it.match[pid] ?? 0 : null);
   const best = (it) => (it.match ? Math.max(...Object.values(it.match)) : -1);
 
@@ -39,37 +39,46 @@
     return true;
   }
 
-  function matchCell(it, pid) {
-    const v = m(it, pid);
-    if (v === null) return `<td class="num" data-label="Match ${esc(pid)}"><span class="muted">–</span></td>`;
+  const CC = (c) => c || "ES";
+  function scoreRow(it, p) {
+    const v = m(it, p.id);
+    if (v === null) return "";
     const cls = v >= DATA.threshold ? "hi" : v >= 40 ? "mid" : "lo";
-    return `<td class="num" data-label="Match ${esc(pid)}"><span class="pct ${cls}" style="--w:${v}%">${v}%</span></td>`;
+    return `<div class="score ${cls}" title="Match with profile ${esc(p.id)}: ${esc(p.label)}"><span class="sl">${esc(p.id)}</span><span class="bar"><i style="--w:${v}%"></i></span><b>${v}%</b></div>`;
   }
 
-  function row(it, idx) {
+  function card(it) {
     const en = it.title_en || it.title;
-    const orig = en !== it.title ? `<div class="orig">Original: ${esc(it.title)}</div>` : "";
+    const orig = en !== it.title ? `<p class="orig">${esc(it.title)}</p>` : "";
     const isNew = it.first_seen && daysTo(it.first_seen) >= -7;
-    const tags = `<span class="tag level">${it.kind === "call" ? "Fellowship call · all fields" : levelLabel(it.level)}</span>${isNew ? '<span class="tag new">New</span>' : ""}${it.source === "linkedin" ? '<span class="tag call">via LinkedIn</span>' : ""}${it.note ? `<span class="tag call">${esc(it.note)}</span>` : ""}`;
-    let dl = '<span class="muted">Not stated</span>';
+    const kicker = `<span class="badge level">${it.kind === "call" ? "Fellowship call" : levelLabel(it.level)}</span>${isNew ? '<span class="badge new">New</span>' : ""}<span class="badge src">${it.source === "linkedin" ? "LinkedIn" : "Employer site"}</span>`;
+    let dl = '<div class="dl">Deadline<strong>Not stated</strong></div>';
     if (it.deadline) {
       const d = daysTo(it.deadline);
-      dl = `<span class="${d <= 7 ? "soon" : ""}"${it.deadline_estimated ? ' title="Estimated from the call text. Check the announcement."' : ""}>${it.deadline_estimated ? "≈ " : ""}${fmt(it.deadline)}</span>${d >= 0 && d <= 30 ? `<div class="muted small">${d === 0 ? "today" : d + " days left"}</div>` : ""}`;
+      const left = d >= 0 && d <= 45 ? `<span class="left">${d === 0 ? "Closes today" : d === 1 ? "1 day left" : d + " days left"}</span>` : "";
+      dl = `<div class="dl${d <= 7 ? " soon" : ""}"${it.deadline_estimated ? ' title="Estimated from the call text. Check the announcement."' : ""}>Deadline<strong>${it.deadline_estimated ? "≈ " : ""}${fmt(it.deadline)}</strong>${left}</div>`;
     }
-    const loc = [it.city, it.region, COUNTRY[it.country || "ES"]].filter(Boolean).filter((v, i, a) => a.indexOf(v) === i).join(", ");
-    const topics = (it.topics || []).map((t) => `<span class="tag">${esc(t)}</span>`).join("") || '<span class="muted">–</span>';
+    const loc = [it.city, it.region].filter(Boolean).filter((v, i, a) => a.indexOf(v) === i).join(", ");
+    const topics = (it.topics || []).map((t) => `<span>${esc(t)}</span>`).join("");
     const on = isApplied(it);
-    return `<tr class="${on ? "applied" : ""}">
-      <td data-label="No." class="no">${idx}</td>
-      <td data-label="Applied" class="appl"><label class="applbox" title="${on ? "Untick to show it again" : "Tick when you have applied: the position is hidden"}"><input type="checkbox" data-url="${esc(it.url)}"${on ? " checked" : ""}><span>${on ? "Applied " + esc(applied[it.url] || "") : "Applied"}</span></label></td>
-      <td data-label="Position" class="pos"><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(en)}</a>${orig}<div class="tags">${tags}</div></td>
-      <td data-label="Institution">${esc(it.institution)}</td>
-      <td data-label="Location">${esc(loc)}</td>
-      <td data-label="Topic"><div class="tags">${topics}</div></td>
-      ${DATA.profiles.map((p) => matchCell(it, p.id)).join("")}
-      <td data-label="Deadline"><div>${dl}</div></td>
-      <td data-label="Link"><a class="open" href="${esc(it.url)}" target="_blank" rel="noopener">Open ↗</a></td>
-    </tr>`;
+    const strong = best(it) >= DATA.threshold;
+    return `<article class="job${on ? " applied" : ""}${strong ? " strong" : ""}">
+      <div class="job-main">
+        <div class="job-kicker">${kicker}</div>
+        <h3><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(en)}</a></h3>${orig}
+        <p class="job-meta"><span class="inst">${esc(it.institution)}</span><span>${esc(loc)}</span><span class="cc" title="${esc(COUNTRY[CC(it.country)])}">${esc(CC(it.country))}</span></p>
+        ${topics ? `<div class="job-topics">${topics}</div>` : ""}
+        ${it.note ? `<p class="job-note">${esc(it.note)}</p>` : ""}
+      </div>
+      <div class="job-side">
+        <div class="scores">${DATA.profiles.map((p) => scoreRow(it, p)).join("")}</div>
+        ${dl}
+        <div class="actions">
+          <label class="applbox" title="${on ? "Untick to show it in the list again" : "Tick when you have applied; the position moves to your applied list"}"><input type="checkbox" data-url="${esc(it.url)}"${on ? " checked" : ""}><span>${on ? "Applied " + esc(applied[it.url] || "") : "Applied"}</span></label>
+          <a class="btn" href="${esc(it.url)}" target="_blank" rel="noopener">View posting <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </article>`;
   }
 
   function render() {
@@ -81,10 +90,10 @@
     };
     DATA.profiles.forEach((p) => { by["p:" + p.id] = (a, b) => (m(b, p.id) ?? -1) - (m(a, p.id) ?? -1); });
     items.sort(by[state.sort] || by.match);
-    $("#rows").innerHTML = items.length ? items.map((it, i) => row(it, i + 1)).join("")
-      : `<tr><td colspan="10" class="empty">${state.showApplied ? "You haven't ticked any position as applied yet." : 'No positions match these filters right now. Try "All positions" in the match filter, or check back tomorrow.'}</td></tr>`;
+    $("#rows").innerHTML = items.length ? items.map(card).join("")
+      : `<div class="empty">${state.showApplied ? "<strong>No applications yet</strong>Tick “Applied” on a position and it will be listed here." : "<strong>No positions match these filters</strong>Try “All positions” under Match, clear a topic, or check back tomorrow."}</div>`;
     const total = DATA.items.filter((i) => i.kind !== "call").length;
-    $("#summary").textContent = state.showApplied ? `${items.length} positions you applied for` : `${items.length} shown · ${total} open positions collected`;
+    $("#summary").innerHTML = state.showApplied ? `<b>${items.length}</b> positions you applied for` : `Showing <b>${items.length}</b> of ${total} open positions`;
   }
 
   function seg(id, key) {
@@ -96,10 +105,9 @@
 
   function setup() {
     const P = DATA.profiles, T = DATA.threshold;
-    $("#profiles").innerHTML = P.map((p) => `<div class="profile"><span class="pid">${esc(p.id)}</span><div><strong>Match ${esc(p.id)}</strong><br>${esc(p.label)}</div></div>`).join("");
-    P.forEach((p) => { const h = $("#h" + p.id); if (h) { h.textContent = `Match ${p.id}`; h.title = p.label; } });
-    $("#matchf").innerHTML = [`<option value="any">≥${T}% for profile A or B</option>`,
-      ...P.map((p) => `<option value="p:${p.id}">≥${T}% for profile ${p.id} (${esc(p.short)})</option>`),
+    $("#profiles").innerHTML = P.map((p) => `<div class="profile"><span class="pid">${esc(p.id)}</span><span>${esc(p.label)}</span></div>`).join("");
+    $("#matchf").innerHTML = [`<option value="any">≥${T}% for A or B</option>`,
+      ...P.map((p) => `<option value="p:${p.id}">≥${T}% for ${p.id} · ${esc(p.short)}</option>`),
       `<option value="all">All positions</option>`].join("");
     $("#sort").innerHTML = [`<option value="match">Best match first</option>`,
       ...P.map((p) => `<option value="p:${p.id}">Match ${p.id} first</option>`),
@@ -127,9 +135,21 @@
       const url = cb.dataset.url;
       if (cb.checked) applied[url] = new Date().toISOString().slice(0, 10); else delete applied[url];
       saveApplied();
-      const tr = cb.closest("tr"); tr.classList.add("leaving");
+      const card = cb.closest(".job"); if (card) card.classList.add("leaving");
       setTimeout(render, 350);
     });
+
+    const open = DATA.items.filter((i) => i.kind !== "call");
+    $("#statOpen").textContent = open.length;
+    $("#statNew").textContent = open.filter((i) => i.first_seen && daysTo(i.first_seen) >= -7).length;
+    $("#statStrong").textContent = open.filter((i) => best(i) >= T).length;
+    $("#showApplied").addEventListener("click", (e) => {
+      state.showApplied = !state.showApplied;
+      e.currentTarget.classList.toggle("on", state.showApplied);
+      e.currentTarget.textContent = state.showApplied ? "Back to open positions" : "Show applied";
+      render();
+    });
+    if (window.matchMedia("(max-width: 980px)").matches) $("#filters").removeAttribute("open");
 
     $("#updated").textContent = DATA.generated ? new Date(DATA.generated).toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short" }) : "–";
     $("#srcs").innerHTML = (DATA.sources || []).map((s) => `<tr><td>${esc(s.institution)}</td>
