@@ -1,4 +1,6 @@
-# Position Finder – design rules
+# ApplyMundo – design rules
+
+Brand: wordmark APPLY**MUNDO** (Bricolage Grotesque 800, "MUNDO" in coral) with the pin-and-globe mark (docs/logo.svg). The mark is a coral map pin whose head is a globe; on dark backgrounds use the pin alone, on light backgrounds the navy rounded square.
 
 The site is a working tool for researchers: the list of open positions is the product. Every page starts with search and data, not with marketing copy. Decoration only appears when it carries information (the country map shows real counts).
 
