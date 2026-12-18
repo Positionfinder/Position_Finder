@@ -300,5 +300,135 @@
 "lang": "es",
 "tasks_en": [],
 "requirements_en": []
+},
+"https://bazaogloszen.nauka.gov.pl/oferta/asystent-lub-asystentka-1549/": {
+"tasks": [
+"OPIS: Kandydat (-tka) ubiegający (-a) się o ww. stanowisko musi spełniać wymogi określone",
+"w art. 113 ustawy z dn. 20 lipca 2018 r. Prawo o szkolnictwie wyższym i nauce (Dz. U. 2018, poz. 1668. z póź. zmianami), w Statucie Uczelni (Dział VIII Pracownicy SGGW).",
+"Nasze wymagania",
+"tytuł zawodowy magistra inżyniera w dziedzinie nauk inżynieryjno – technicznych, dyscyplinie inżynieria lądowa, geodezja i transport lub w dyscyplinie architektura i urbanistyka,"
+],
+"requirements": [
+"podanie do JM Rektora o zatrudnienie na ww. stanowisko,",
+"życiorys zawodowy,",
+"odpis dyplomu,",
+"wykaz artykułów opublikowanych lub przyjętych do druku,"
+],
+"contact": "",
+"email": "bozena_dohojda@sggw.edu.pl",
+"apply_url": "",
+"fetched": "2026-12-18",
+"status": "ok",
+"lang": "pl"
+},
+"https://www.jobs.tu-berlin.de/en/job-postings/208977": {
+"tasks": [],
+"requirements": [
+"successfully completed university degree (Diplom, Master or equivalent) in architecture",
+"experience in competition management and/or design and planning and/or construction and/or research and/or university teaching in architecture",
+"experience and/or interest in the development of integral, interdisciplinary and innovative building concepts",
+"knowledge in the field of climate-friendly architecture and building technology and its integration in the building design"
+],
+"contact": "Prof. Dr",
+"email": "bewerbung@ags.tu-berlin.de",
+"apply_url": "",
+"fetched": "2026-12-18",
+"status": "ok",
+"lang": "en",
+"tasks_en": [],
+"requirements_en": [
+"successfully completed university degree (Diplom, Master or equivalent) in architecture",
+"experience in competition management and/or design and planning and/or construction and/or research and/or university teaching in architecture",
+"experience and/or interest in the development of integral, interdisciplinary and innovative building concepts",
+"knowledge in the field of climate-friendly architecture and building technology and its integration in the building design"
+]
+},
+"https://karriere.uni-weimar.de/jobposting/d48d65e0ad0b09797f2104502c12b526899ecce40": {
+"tasks": [],
+"requirements": [],
+"contact": "",
+"email": "",
+"apply_url": "",
+"fetched": "2026-12-18",
+"status": "ok",
+"lang": "de",
+"tasks_en": [],
+"requirements_en": []
+},
+"https://talenthub.upc.edu/en/jobs/r1/r1-jobs/contracte-predoctoral-en-ia-i-visio-per-computador-per-a-ecosistemes-marins-codi-blueocean_dc5/contracte-predoctoral-en-ia-i-visio-per-computador-per-a-ecosistemes-marins-codi-blueocean_dc5": {
+"tasks": [
+"PROFESSIONAL PROFILE",
+"OTHER INFORMATION OF INTEREST",
+"Servei de Personal BlueOcean DC5"
+],
+"requirements": [
+"To be admitted, candidates must:",
+"Meet the requirements for access to the doctorate set out in article 6 of Royal Decree 99/2011, of January 28."
+],
+"contact": "",
+"email": "personalinvestigador.sp@upc.edu",
+"apply_url": "",
+"fetched": "2026-12-18",
+"status": "ok",
+"lang": "en",
+"tasks_en": [
+"PROFESSIONAL PROFILE",
+"OTHER INFORMATION OF INTEREST",
+"Servei de Personal BlueOcean DC5"
+],
+"requirements_en": [
+"To be admitted, candidates must:",
+"Meet the requirements for access to the doctorate set out in article 6 of Royal Decree 99/2011, of January 28."
+]
+},
+"https://www.jobs.fau.de/jobs/wissenschaftliche-r-mitarbeiter-in-m-w-d-am-lehrstuhl-fuer-volkswirtschaftslehre-insb-sozialpolitik-e-13-tv-l-75-fau-2018/": {
+"tasks": [
+"Das Aufgabengebiet umfasst vielseitige Aufgaben in",
+"Forschung und Lehre"
+],
+"requirements": [
+"Erwünschte Qualifikation:",
+"Begeisterung für wissenschaftliche Fragestellungen",
+"Überdurchschnittliche Studienleistungen im",
+"Masterstudiengang Economics"
+],
+"contact": "",
+"email": "ramona.v.mueller@fau.de",
+"apply_url": "https://www.fau-jobs.de/de/jobposting/68b0bdc1dbfd9703c22e8022092d7b332661e2a50/apply",
+"fetched": "2026-12-18",
+"status": "ok",
+"lang": "de"
+},
+"https://jobs.isglobal.org/jobs/8888362-predoctoral-researcher-in-migrant-health-and-infectious-disease-epidemiology": {
+"tasks": [
+"Contribute to the design, implementation and analysis of LUMIVAX research activities, ensuring high-quality epidemiological evidence on immunity gaps, diagnostic performance and vaccination access among migrant populatio…",
+"SPECIFIC DUTIES",
+"Support coordination of multicentre study activities, recruitment monitoring, data collection and collaboration with clinical and laboratory teams.",
+"Support the overall management and coordination of the LUMIVAX project, including monitoring project timelines, milestones and deliverables, coordinating activities across participating research centres and stakeholders,…"
+],
+"requirements": [
+"Problem resolution.",
+"Learning capacity.",
+"Previous experience in project management.",
+"Motivated researcher capable of setting and meeting deadlines and delivering research outputs to the required standard"
+],
+"contact": "",
+"email": "",
+"apply_url": "",
+"fetched": "2026-12-18",
+"status": "ok",
+"lang": "en",
+"tasks_en": [
+"Contribute to the design, implementation and analysis of LUMIVAX research activities, ensuring high-quality epidemiological evidence on immunity gaps, diagnostic performance and vaccination access among migrant populatio…",
+"SPECIFIC DUTIES",
+"Support coordination of multicentre study activities, recruitment monitoring, data collection and collaboration with clinical and laboratory teams.",
+"Support the overall management and coordination of the LUMIVAX project, including monitoring project timelines, milestones and deliverables, coordinating activities across participating research centres and stakeholders,…"
+],
+"requirements_en": [
+"Problem resolution.",
+"Learning capacity.",
+"Previous experience in project management.",
+"Motivated researcher capable of setting and meeting deadlines and delivering research outputs to the required standard"
+]
 }
 }

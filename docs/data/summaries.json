@@ -1,27 +1,17 @@
 {
  "generated": "2026-12-18",
  "items": {
-  "https://www.fh-erfurt.de/stellenangebote/wissenschaftliche-r-mitarbeiter-in-im-forschungsprojekt-dritte-orte-isp-job-id-27-2026-bite-7322042723d0": {
-   "apply_url": "https://jobs.fh-erfurt.de/de/jobposting/7322042723d0d4167827f72ffcef883d160478030/apply"
-  },
-  "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1407/": {
-   "email": "wnozigp@umk.pl"
-  },
-  "https://jobs.rptu.de/jobposting/de8b3b6d39e5ef87e96482e4f669c82a6f6fb3f50": {
-   "contact": "Prof. Dr. Seth Flaxman",
-   "email": "seth.flaxman@rptu.de"
-  },
-  "https://www.jobs.tu-berlin.de/en/job-postings/208916": {
-   "contact": "Prof. Dr. Berganski Bewerben",
-   "email": "ifa-gd@architektur.tu-berlin.de"
-  },
-  "https://www.uni-augsburg.de/en/jobs-und-karriere/stellenangebote/2026/12/09/scientific-researcher-mfd-faculty-of-applied-computer-science/": {
-   "contact": "Dr. Andreas Benz",
-   "email": "schmidt@geo.uni-augsburg.de"
+  "https://www.uni-trier.de/fileadmin/organisation/ABT3/Stellen_WissMitarbeiter/a65_66_26_Psych_Psychotherapeuten_als_WissMA_FB_I_Prof._Meinlschmidt.pdf": {
+   "contact": "Prof. Dr. Gunther Meinlschmidt Tel",
+   "email": "sekr-kppmv@uni-trier.de"
   },
   "https://www.uni-trier.de/fileadmin/organisation/ABT3/Stellen_WissMitarbeiter/a58_26_WissMA_FB_VI_Geographie.pdf": {
    "contact": "Prof. Dr. Alexander Follmann",
    "email": "governance@uni-trier.de"
+  },
+  "https://www.jobs.fau.de/jobs/wissenschaftliche-r-mitarbeiter-in-m-w-d-am-lehrstuhl-fuer-volkswirtschaftslehre-insb-sozialpolitik-e-13-tv-l-75-fau-2018/": {
+   "email": "ramona.v.mueller@fau.de",
+   "apply_url": "https://www.fau-jobs.de/de/jobposting/68b0bdc1dbfd9703c22e8022092d7b332661e2a50/apply"
   },
   "https://www.bc3research.org/en/job_offer/postdoctoral-researcher-for-afri-can-project/": {
    "tasks": [
@@ -30,12 +20,17 @@
    "contact": "Prof. Unai Pascual",
    "email": "unai.pascual@bc3research.org"
   },
-  "https://www.arl-net.de/de/content/job-boerse/wissenschaftlicher-mitarbeiterin-urban-data-analyst-hcu-hamburg": {
-   "email": "HCU-bewerbung@vw.hcu-hamburg.de"
-  },
-  "https://www.uni-trier.de/fileadmin/organisation/ABT3/Stellen_WissMitarbeiter/a65_66_26_Psych_Psychotherapeuten_als_WissMA_FB_I_Prof._Meinlschmidt.pdf": {
-   "contact": "Prof. Dr. Gunther Meinlschmidt Tel",
-   "email": "sekr-kppmv@uni-trier.de"
+  "https://talenthub.upc.edu/en/jobs/r1/r1-jobs/contracte-predoctoral-en-ia-i-visio-per-computador-per-a-ecosistemes-marins-codi-blueocean_dc5/contracte-predoctoral-en-ia-i-visio-per-computador-per-a-ecosistemes-marins-codi-blueocean_dc5": {
+   "tasks": [
+    "PROFESSIONAL PROFILE",
+    "OTHER INFORMATION OF INTEREST",
+    "Servei de Personal BlueOcean DC5"
+   ],
+   "requirements": [
+    "To be admitted, candidates must:",
+    "Meet the requirements for access to the doctorate set out in article 6 of Royal Decree 99/2011, of January 28."
+   ],
+   "email": "personalinvestigador.sp@upc.edu"
   },
   "https://jobs.uni-jena.de/jobposting/1fea34cfb26373b5eba73bdf1ecab17f29e061be0": {
    "tasks": [
@@ -54,8 +49,23 @@
    "email": "alexander.brenning@uni-jena.de",
    "apply_url": "https://jobs.uni-jena.de/en/jobposting/1fea34cfb26373b5eba73bdf1ecab17f29e061be0/apply"
   },
-  "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1526/": {
-   "email": "praca.w1@pwr.edu.pl"
+  "https://www.jobs.tu-berlin.de/en/job-postings/208916": {
+   "contact": "Prof. Dr. Berganski Bewerben",
+   "email": "ifa-gd@architektur.tu-berlin.de"
+  },
+  "https://jobs.rptu.de/jobposting/79f9c9cc921322ec270d7059b165f001a5d3219e0": {
+   "contact": "Prof. Dr. Dirk Felzmann",
+   "email": "dirk.felzmann@rptu.de"
+  },
+  "https://www.arl-net.de/de/content/job-boerse/wissenschaftlicher-mitarbeiterin-urban-data-analyst-hcu-hamburg": {
+   "email": "HCU-bewerbung@vw.hcu-hamburg.de"
+  },
+  "https://www.uni-augsburg.de/en/jobs-und-karriere/stellenangebote/2026/12/09/scientific-researcher-mfd-faculty-of-applied-computer-science/": {
+   "contact": "Dr. Andreas Benz",
+   "email": "schmidt@geo.uni-augsburg.de"
+  },
+  "https://www.arl-net.de/de/content/job-boerse/wissenschaftlicher-mitarbeiterin-finanzwissenschaften-vwl-mit-quantitativ": {
+   "contact": "Dr. Henrik Scheller"
   },
   "https://www.uni-bonn.de/de/universitaet/arbeiten-an-der-uni/stellenangebote/stellenausschreibungen/postdoctoral-researcher-1": {
    "tasks": [
@@ -73,12 +83,45 @@
    "contact": "Prof. Dr. Antonia Mayr Email",
    "email": "anmayr@uni-bonn.de"
   },
-  "https://jobs.rptu.de/jobposting/79f9c9cc921322ec270d7059b165f001a5d3219e0": {
-   "contact": "Prof. Dr. Dirk Felzmann",
-   "email": "dirk.felzmann@rptu.de"
+  "https://jobs.rptu.de/jobposting/de8b3b6d39e5ef87e96482e4f669c82a6f6fb3f50": {
+   "contact": "Prof. Dr. Seth Flaxman",
+   "email": "seth.flaxman@rptu.de"
   },
-  "https://www.arl-net.de/de/content/job-boerse/wissenschaftlicher-mitarbeiterin-finanzwissenschaften-vwl-mit-quantitativ": {
-   "contact": "Dr. Henrik Scheller"
+  "https://www.fh-erfurt.de/stellenangebote/wissenschaftliche-r-mitarbeiter-in-im-forschungsprojekt-dritte-orte-isp-job-id-27-2026-bite-7322042723d0": {
+   "apply_url": "https://jobs.fh-erfurt.de/de/jobposting/7322042723d0d4167827f72ffcef883d160478030/apply"
+  },
+  "https://jobs.isglobal.org/jobs/8888362-predoctoral-researcher-in-migrant-health-and-infectious-disease-epidemiology": {
+   "tasks": [
+    "Contribute to the design, implementation and analysis of LUMIVAX research activities, ensuring high-quality epidemiological evidence on immunity gaps, diagnostic performance and vaccination access among migrant populatio…",
+    "SPECIFIC DUTIES",
+    "Support coordination of multicentre study activities, recruitment monitoring, data collection and collaboration with clinical and laboratory teams.",
+    "Support the overall management and coordination of the LUMIVAX project, including monitoring project timelines, milestones and deliverables, coordinating activities across participating research centres and stakeholders,…"
+   ],
+   "requirements": [
+    "Problem resolution.",
+    "Learning capacity.",
+    "Previous experience in project management.",
+    "Motivated researcher capable of setting and meeting deadlines and delivering research outputs to the required standard"
+   ]
+  },
+  "https://www.jobs.tu-berlin.de/en/job-postings/208977": {
+   "requirements": [
+    "successfully completed university degree (Diplom, Master or equivalent) in architecture",
+    "experience in competition management and/or design and planning and/or construction and/or research and/or university teaching in architecture",
+    "experience and/or interest in the development of integral, interdisciplinary and innovative building concepts",
+    "knowledge in the field of climate-friendly architecture and building technology and its integration in the building design"
+   ],
+   "contact": "Prof. Dr",
+   "email": "bewerbung@ags.tu-berlin.de"
+  },
+  "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1407/": {
+   "email": "wnozigp@umk.pl"
+  },
+  "https://bazaogloszen.nauka.gov.pl/oferta/asystent-lub-asystentka-1549/": {
+   "email": "bozena_dohojda@sggw.edu.pl"
+  },
+  "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1526/": {
+   "email": "praca.w1@pwr.edu.pl"
   }
  }
 }
