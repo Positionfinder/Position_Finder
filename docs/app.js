@@ -28,6 +28,12 @@
   const fmt = (iso) => new Date(iso + "T00:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
   const STAGE = { R1: "PhD & master's", R2: "Postdoc / recognised researcher", R3: "Established researcher", R4: "Leading researcher" };
   const SHOW_COUNTRIES = new Set(["ES", "DE"]); // the site covers Spain and Germany for now
+  // Only the employer's own page is ever linked: never LinkedIn, EURAXESS or other aggregators.
+  const AGG = /linkedin\.com|euraxess|facultyradar|indeed\.|glassdoor/i;
+  const applyUrl = (it) => {
+    const s = it.summary || SUM[it.url] || {};
+    return [it.apply_url, s.apply_url, it.url].find((u) => u && !AGG.test(u)) || null;
+  };
   // Career stage (EU researcher profiles R1–R4); the collector sends it as "stage", this is the fallback.
   function stageOf(it) {
     if (it.stage !== undefined && it.stage !== null) return it.stage;
@@ -174,9 +180,22 @@
     return `<div class="fit ${cls}" title="${it._hit.length ? "Matches your CV: " + esc(it._hit.join(", ")) : "Few topics from your CV"}"><span class="fl">Your match</span><b class="mono">${v}%</b><span class="bar"><i style="--w:${v}%"></i></span></div>`;
   }
 
+  // Titles the translator hasn't handled yet: replace the most common German/Spanish job-title words.
+  const EN_FIX = [
+    [/(wissenschaftliche|akademische|wiss\.)[\w*:\/\-]*\s*(mitarbeiter|besch[aä]ftigte)[\w*:\/\-]*(\s*(\/|oder|bzw\.)\s*(wissenschaftliche|akademische)?[\w*:\/\-]*\s*(mitarbeiter|besch[aä]ftigte)[\w*:\/\-]*)?/gi, "Research associate"],
+    [/postdoktorand[\w*:\/\-]*/gi, "Postdoc"], [/doktorand[\w*:\/\-]*/gi, "PhD candidate"],
+    [/\s*\((m|w|d|f|x)\s*[\/|,]\s*(m|w|d|f|x)\s*[\/|,]\s*(m|w|d|f|x|div\.?)\)/gi, ""],
+    [/\bim Bereich\b/gi, "in"], [/\bim (Forschungs)?projekt\b/gi, "in the project"], [/\bam Lehrstuhl für\b/gi, "at the Chair of"],
+    [/\bzur Qualifizierung\b/gi, "(qualification post)"], [/\bin Teilzeit\b/gi, "part-time"], [/\bVollzeit\b/gi, "full-time"],
+    [/\bund\b/g, "and"], [/\bfür\b/g, "for"],
+    [/\bcontrato predoctoral\b/gi, "Predoctoral contract"], [/\binvestigador\/?a? (posdoctoral|postdoctoral)\b/gi, "Postdoctoral researcher"],
+    [/\bt[eé]cnico\/?a? de\b/gi, "Technician in"],
+  ];
+  const enTitle = (it) => { let t = it.title_en || it.title; if (t === it.title && CC(it.country) !== "ES" || /mitarbeiter|doktorand|\bim\b|\bfür\b/i.test(t)) EN_FIX.forEach(([r, s]) => { t = t.replace(r, s); }); return t.replace(/\s{2,}/g, " ").trim(); };
+
   function card(it) {
-    const en = it.title_en || it.title;
-    const orig = en !== it.title ? `<p class="orig">${esc(it.title)}</p>` : "";
+    const en = enTitle(it);
+    const orig = "";
     const isNew = it.first_seen && daysTo(it.first_seen) >= -7;
     let dl = '<div class="dl">Deadline<strong>Not stated</strong></div>';
     if (it.deadline) {
@@ -189,7 +208,7 @@
     const on = isApplied(it);
     return `<article class="job${on ? " applied" : ""}">
       <div class="job-main">
-        <h3><a href="${esc(it.url)}" data-open="${esc(it.url)}">${esc(en)}</a>${isNew ? '<span class="new">New</span>' : ""}</h3>${orig}
+        <h3><a href="${esc(applyUrl(it))}" data-open="${esc(it.url)}">${esc(en)}</a>${isNew ? '<span class="new">New</span>' : ""}</h3>${orig}
         <p class="meta">${esc(it.institution)}${loc ? " · " + esc(loc) : ""}<span class="cc" title="${esc(COUNTRY[CC(it.country)])}">${esc(CC(it.country))}</span></p>
         <p class="sub">${sub}</p>
         ${it.note ? `<p class="note">${esc(it.note)}</p>` : ""}
@@ -230,7 +249,7 @@
   function openDetail(url) {
     const it = DATA.items.find((i) => i.url === url); if (!it) return;
     const s = it.summary || SUM[url] || {};
-    const en = it.title_en || it.title;
+    const en = enTitle(it);
     const place = [it.city, it.region, COUNTRY[CC(it.country)]].filter(Boolean).filter((v, i, a) => a.indexOf(v) === i).join(", ");
     let dl = "Not stated in the listing";
     if (it.deadline) { const d = daysTo(it.deadline); dl = `<span class="${d <= 7 ? "soon" : ""}">${it.deadline_estimated ? "≈ " : ""}${fmt(it.deadline)}${d >= 0 ? ` (${d === 0 ? "closes today" : d === 1 ? "1 day left" : d + " days left"})` : ""}</span>`; }
@@ -240,10 +259,10 @@
     const fit = v === null ? (it.kind === "call" ? "" : `<button type="button" class="linkish" data-cv-upload>Add your CV to see it</button>`)
       : `<b class="mono">${v}%</b>${it._hit.length ? `<span class="muted"> · matches your ${esc(it._hit.slice(0, 4).join(", "))}</span>` : ""}`;
     const has = (s.tasks && s.tasks.length) || (s.requirements && s.requirements.length);
-    const apply = s.apply_url || it.url;
+    const apply = applyUrl(it);
     $("#dBody").innerHTML = `
-      <div class="d-top"><span class="d-kind">${esc(levelLabel(it))} · ${it.source === "linkedin" ? "via LinkedIn" : "employer site"}</span><button type="button" class="d-close" aria-label="Close">×</button></div>
-      <h2 id="dTitle">${esc(en)}</h2>${en !== it.title ? `<p class="d-orig">${esc(it.title)}</p>` : ""}
+      <div class="d-top"><span class="d-kind">${esc(levelLabel(it))} · official employer page</span><button type="button" class="d-close" aria-label="Close">×</button></div>
+      <h2 id="dTitle">${esc(en)}</h2>
       <dl class="d-facts">
         <dt>Institution</dt><dd>${esc(it.institution)}</dd>
         <dt>City</dt><dd>${esc(it.city || "–")}</dd>
@@ -257,8 +276,7 @@
       ${has ? "" : '<p class="d-none">No summary of the tasks and requirements yet. Open the announcement for the full details.</p>'}
       ${it.note ? `<p class="d-note">${esc(it.note)}</p>` : ""}
       <div class="d-cta">
-        <a class="btn" href="${esc(apply)}" target="_blank" rel="noopener">${s.apply_url ? "Apply" : "Apply on the official page"}</a>
-        ${s.apply_url && s.apply_url !== it.url ? `<a class="ghost" href="${esc(it.url)}" target="_blank" rel="noopener">Full announcement</a>` : ""}
+        <a class="btn" href="${esc(apply)}" target="_blank" rel="noopener">Apply on the official page</a>
       </div>
       ${has ? '<p class="d-auto">Summary made from the announcement. Check the official text before applying.</p>' : ""}`;
     const dlg = $("#detail"); dlg.showModal();
@@ -365,8 +383,8 @@
     }
     if (window.matchMedia("(max-width: 960px)").matches) $("#filters").removeAttribute("open");
 
-    $("#updated").textContent = DATA.generated ? new Date(DATA.generated).toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short" }) : "–";
-    $("#srcs").innerHTML = (DATA.sources || []).map((s) => `<tr><td>${esc(s.institution)}</td>
+    if ($("#updated")) $("#updated").textContent = DATA.generated ? new Date(DATA.generated).toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short" }) : "–";
+    if ($("#srcs")) $("#srcs").innerHTML = (DATA.sources || []).map((s) => `<tr><td>${esc(s.institution)}</td>
       <td><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.url)}</a></td>
       <td class="${s.ok ? "ok" : "bad"}">${s.ok ? "OK" : esc(s.error || "error")}</td><td>${s.ok ? s.kept : "–"}</td></tr>`).join("");
     if (CV) state.sort = "match";
@@ -391,7 +409,7 @@
       if (CV) for (const id of Object.keys(CV.w)) if (!TOPICS[id]) delete CV.w[id];
       const urls = new Set(d.items.map((i) => i.url));
       const extra = (li.items || []).filter((i) => liFresh(i) && !urls.has(i.url)).map((i) => ({ ...i, source: "linkedin", kind: "position" }));
-      DATA = { ...d, items: [...d.items, ...extra].filter((i) => SHOW_COUNTRIES.has(CC(i.country))) };
+      DATA = { ...d, items: [...d.items, ...extra].filter((i) => SHOW_COUNTRIES.has(CC(i.country)) && applyUrl(i)) };
       setup(); render();
     })
     .catch(() => { $("#summary").textContent = "Couldn't load positions. Please try again later."; });

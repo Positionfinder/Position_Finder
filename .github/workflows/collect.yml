@@ -61,6 +61,10 @@ jobs:
           pip install argostranslate
       - name: Translate titles to English
         continue-on-error: true
+        # PyTorch >= 2.6 loads checkpoints with weights_only=True, which the tokenizer models of the
+        # offline translator (Argos/Stanza, a trusted source) don't support: allow the full load.
+        env:
+          TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD: "1"
         run: python collector/translate.py
       # Short summaries (tasks, requirements, contact, application link) for the detail panel
       - name: Export topic patterns for the website
@@ -68,6 +72,8 @@ jobs:
         run: python tools/export_topics.py
       - name: Summarize positions
         continue-on-error: true
+        env:
+          TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD: "1"
         run: python collector/summarize.py
       - name: Commit updated data
         run: |
