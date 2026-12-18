@@ -40,7 +40,7 @@ button, input, select { font: inherit; color: inherit; }
 .topnav a:hover { color: var(--band-ink); }
 
 .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 40px; align-items: center; padding-top: 28px; padding-bottom: 40px; }
-h1 { font-family: var(--head); font-weight: 700; font-size: clamp(32px, 4.2vw, 52px); line-height: 1.02; letter-spacing: -.03em; margin: 0 0 16px; }
+h1 { font-family: var(--head); font-weight: 700; font-size: clamp(32px, 4.2vw, 52px); line-height: 1.02; letter-spacing: -.03em; margin: 0 0 24px; }
 .lede { margin: 0 0 24px; color: var(--band-muted); font-size: 16.5px; max-width: 54ch; }
 .searchbox { display: flex; align-items: center; background: #fff; border-radius: 12px; padding: 6px 6px 6px 16px; gap: 10px; max-width: 560px; border: 2px solid transparent; }
 .searchbox:focus-within { border-color: var(--coral); }
