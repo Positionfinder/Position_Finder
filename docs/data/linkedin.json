@@ -20,7 +20,14 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4476596653/",
    "li_kind": "job",
-   "first_seen": "2026-11-03"
+   "first_seen": "2026-11-03",
+   "summary": {
+    "tasks": [
+     "Develop scientific demonstrations with EnMAP hyperspectral data: large-area, time-series and multi-sensor analyses",
+     "Develop the EnMAP acquisition strategy and prepare future missions such as CHIME",
+     "Support operational mission activities, including acquisition planning"
+    ]
+   }
   },
   {
    "title": "2 postdoc positions at TU Berlin in hydrology / water engineering",
@@ -41,7 +48,18 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4482525378/",
    "li_kind": "job",
-   "first_seen": "2026-11-03"
+   "first_seen": "2026-11-03",
+   "summary": {
+    "tasks": [
+     "Two 24-month open-topic postdoc positions for international female scientists in hydrology or water engineering",
+     "Your own research ideas, e.g. on droughts and floods"
+    ],
+    "requirements": [
+     "Excellent research record: at least 3 high-quality articles after the PhD, about 2 per further postdoc year"
+    ],
+    "contact": "Prof. Eva Nora Paton",
+    "email": "eva.paton@tu-berlin.de"
+   }
   },
   {
    "title": "Research associate at the Institute of Transport Planning and Logistics",
@@ -59,10 +77,22 @@
     "A": 38,
     "B": 12
    },
-   "deadline": null,
+   "deadline": "2026-11-10",
    "url": "https://www.linkedin.com/jobs/view/4484097173/",
    "li_kind": "job",
-   "first_seen": "2026-11-03"
+   "first_seen": "2026-11-03",
+   "summary": {
+    "tasks": [
+     "Design a concept to collect and prepare data on urban freight and logistics traffic",
+     "Analyse large datasets, especially geodata (geocoding) and open data",
+     "Build a simulation model in Python and visualise geodata and results"
+    ],
+    "requirements": [
+     "Master's in industrial engineering, logistics, computer science, sustainability management, economics, geoinformatics, transport science or similar",
+     "Advantageous: Python or R programming, GIS and geodata skills, knowledge of urban logistics and sustainability"
+    ],
+    "email": "flaemig@tuhh.de"
+   }
   },
   {
    "title": "Research associate: future of work, AI and regional transformation",
@@ -83,7 +113,19 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4486149964/",
    "li_kind": "job",
-   "first_seen": "2026-11-03"
+   "first_seen": "2026-11-03",
+   "summary": {
+    "tasks": [
+     "Analyse regional labour-market, sector and transformation trends, focusing on digitalisation and AI",
+     "Identify skills and training needs in companies; map regional funding, advice and training offers",
+     "Find and transfer good practice for introducing human-centred AI; build regional networks"
+    ],
+    "requirements": [
+     "Master's degree, especially in political science, economics, sociology or similar",
+     "Interest in the future of work, digital transformation and AI"
+    ],
+    "email": "christian.kurrat@fernuni-hagen.de"
+   }
   },
   {
    "title": "Two research associates – SuCCeCS: sustainable carbon certificates for carpooling",
@@ -102,7 +144,19 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4484474969/",
    "li_kind": "job",
-   "first_seen": "2026-11-03"
+   "first_seen": "2026-11-03",
+   "summary": {
+    "tasks": [
+     "Analyse market potential and conditions for regional emissions trading in mobility",
+     "Design and implement data-based measures for sustainable regional mobility",
+     "Statistical data analysis and reporting for decision-making"
+    ],
+    "requirements": [
+     "Master's or university Diploma in bioeconomy, geography (human/economic geography with a sustainability focus), environmental sciences or similar",
+     "Solid understanding of sustainability transitions linking mobility, climate, resources and regional development",
+     "Analysis of spatial structures and mobility patterns; environmental and sustainability indicators"
+    ]
+   }
   },
   {
    "title": "Técnico/a Medioambiente",
@@ -124,7 +178,14 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4486074388/",
    "li_kind": "job",
-   "first_seen": "2026-11-03"
+   "first_seen": "2026-11-03",
+   "summary": {
+    "tasks": [
+     "Prepare Strategic Environmental Assessments and Environmental Impact Studies",
+     "Prepare landscape-integration studies and urban planning documents",
+     "Environmental supervision of works; fire-prevention plans; GIS data management"
+    ]
+   }
   },
   {
    "title": "ESG-DD Senior Consultant / Principal Consultant",
@@ -146,7 +207,14 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4486879677/",
    "li_kind": "job",
-   "first_seen": "2026-11-03"
+   "first_seen": "2026-11-03",
+   "summary": {
+    "tasks": [
+     "Deliver buy-side and sell-side ESG due-diligence assignments: data-room review, risk identification, materiality",
+     "Site visits and stakeholder engagement",
+     "Analyse environmental, social and governance risks, including climate impacts and labour practices"
+    ]
+   }
   },
   {
    "title": "Arquitecto/a - Ingeniero/a Urbanista",
@@ -167,7 +235,15 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4484638805/",
    "li_kind": "job",
-   "first_seen": "2026-11-03"
+   "first_seen": "2026-11-03",
+   "summary": {
+    "tasks": [
+     "Shape the strategy and design of new land developments with the in-house engineering team and external partners",
+     "Draft and supervise urban planning documents and technical execution projects",
+     "Plan and track the schedules of planning procedures and projects",
+     "Follow up urbanisation works for the developer, including costs, contracts, agreements and permits"
+    ]
+   }
   },
   {
    "title": "Technical Assistance Officer",
@@ -189,7 +265,15 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4486194373/",
    "li_kind": "job",
-   "first_seen": "2026-11-05"
+   "first_seen": "2026-11-05",
+   "summary": {
+    "tasks": [
+     "Support the day-to-day delivery of Metropolis' Technical Assistance Programme for cities and metropolitan areas",
+     "Contribute to city diagnostics, policy research, technical outputs and knowledge products",
+     "Support peer learning and international exchange between metropolitan governments"
+    ],
+    "apply_url": "https://jobs.metropolis.org"
+   }
   },
   {
    "title": "Arquitecto/a Urbanista",
@@ -210,7 +294,20 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4486874750/",
    "li_kind": "job",
-   "first_seen": "2026-11-05"
+   "first_seen": "2026-11-05",
+   "summary": {
+    "tasks": [
+     "Develop and design urban planning projects at territorial and urban scale",
+     "Prepare and update plans in AutoCAD and produce graphics with Photoshop and Illustrator",
+     "Prepare technical documents and client presentations"
+    ],
+    "requirements": [
+     "At least 1 year of experience in urban planning projects",
+     "Experience with GIS or similar geo-referencing systems",
+     "English at C1 level",
+     "Strong AutoCAD and Adobe (Photoshop, Illustrator) skills"
+    ]
+   }
   },
   {
    "title": "Wissenschaftliche:r Mitarbeiter:in im Fachbereich Bauwesen Geoinformation Gesundheitstechnologie (Campus Oldenburg)",
@@ -232,7 +329,14 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4486292337/",
    "li_kind": "job",
-   "first_seen": "2026-11-07"
+   "first_seen": "2026-11-07",
+   "summary": {
+    "tasks": [
+     "Research on processing circular-economy material flows and their environmental assessment",
+     "Material-flow and potential analyses; analysis of technical, legal and market conditions",
+     "Laboratory tests and life-cycle assessments (e.g. LCA for Experts/GaBi)"
+    ]
+   }
   },
   {
    "title": "Técnico/a Junior GIS",
@@ -254,7 +358,19 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4488183241/",
    "li_kind": "job",
-   "first_seen": "2026-11-07"
+   "first_seen": "2026-11-07",
+   "summary": {
+    "tasks": [
+     "Digitise data from documents, maps, databases and images",
+     "Structure, validate and process information for digital systems, especially GIS platforms",
+     "Work in multidisciplinary teams on geospatial analysis and remote-sensing projects"
+    ],
+    "requirements": [
+     "Background in geography, engineering, computer science or information management is valued",
+     "Experience in digitisation or data management is useful",
+     "Good command of office tools and data handling (Excel, databases)"
+    ]
+   }
   },
   {
    "title": "Environmental Consultant – EIA",
@@ -275,7 +391,21 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4485048931/",
    "li_kind": "job",
-   "first_seen": "2026-11-07"
+   "first_seen": "2026-11-07",
+   "summary": {
+    "tasks": [
+     "Prepare and coordinate Environmental Impact Assessments for renewable energy, industrial and infrastructure projects",
+     "Advise clients on environmental approval strategies and permitting timelines",
+     "Prepare Strategic Environmental Assessments for plans and programmes",
+     "Define the specialist studies each project needs, such as flora and fauna surveys"
+    ],
+    "requirements": [
+     "Degree in Environmental Sciences, Biology or Forestry Engineering",
+     "Five years of experience with projects under Spanish EIA procedures",
+     "Solid knowledge of Spanish environmental law; advanced GIS",
+     "English at B2 level or above"
+    ]
+   }
   },
   {
    "title": "Incorporamos perfil técnico de urbanismo",
@@ -297,7 +427,20 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4487041630/",
    "li_kind": "job",
-   "first_seen": "2026-11-07"
+   "first_seen": "2026-11-07",
+   "summary": {
+    "tasks": [
+     "Draft urban planning and land-management instruments",
+     "Write valuation reports and technical urban-viability studies",
+     "Study planning rules and development conditions of land and buildings",
+     "Work with the legal team on urban and real-estate projects"
+    ],
+    "requirements": [
+     "Degree in Architecture, Geography or Civil Engineering (Caminos)",
+     "Rigorous, independent technical judgement; able to work with legal profiles"
+    ],
+    "email": "administracion@ploturban.com"
+   }
   },
   {
    "title": "Arquitecto/a Urbanismo",
@@ -320,7 +463,18 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4487138762/",
    "li_kind": "job",
-   "first_seen": "2026-11-09"
+   "first_seen": "2026-11-09",
+   "summary": {
+    "tasks": [
+     "Work in the planning team on urban projects of different types and scales",
+     "Design urban proposals and draft urban planning documents",
+     "Liaise with collaborators and clients"
+    ],
+    "requirements": [
+     "Degree in Architecture",
+     "Good technical knowledge of urban planning"
+    ]
+   }
   },
   {
    "title": "Técnico/a de Medioambiente",
@@ -342,7 +496,15 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4443109741/",
    "li_kind": "job",
-   "first_seen": "2026-11-09"
+   "first_seen": "2026-11-09",
+   "summary": {
+    "tasks": [
+     "Draft environmental documentation for energy and infrastructure projects",
+     "Prepare Environmental Impact Studies and landscape-integration studies",
+     "Produce maps with GIS, mainly QGIS",
+     "Take part in site visits and technical meetings"
+    ]
+   }
   },
   {
    "title": "Técnico de Consultoría en Paisajismo y Medio Ambiente",
@@ -363,7 +525,15 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4488871785/",
    "li_kind": "job",
-   "first_seen": "2026-11-09"
+   "first_seen": "2026-11-09",
+   "summary": {
+    "tasks": [
+     "Draft projects and give technical support in landscape architecture, urban green infrastructure and sustainable urban drainage (SUDS)",
+     "Specify landscape and environmental-restoration solutions",
+     "Environmental monitoring plans and cycle and pedestrian paths"
+    ],
+    "email": "rrhh@projargroup.com"
+   }
   },
   {
    "title": "Postdoctoral Researcher (f/m/d) – CoReS project, Institute of Geography",
@@ -386,7 +556,20 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4488268137/",
    "li_kind": "job",
-   "first_seen": "2026-11-17"
+   "first_seen": "2026-11-17",
+   "summary": {
+    "tasks": [
+     "Develop and coordinate participatory research in three case-study regions (CoReS project)",
+     "Run workshops that combine climate-risk maps and scenarios with storytelling, visual and qualitative methods",
+     "Analyse community perceptions of compound climate risk, vulnerability, adaptation and resilience",
+     "Write scientific publications and conference papers"
+    ],
+    "requirements": [
+     "Completed PhD in human geography, environmental social science, climate adaptation, sustainability or a related field",
+     "Expertise in qualitative, participatory or co-production research methods",
+     "Experience with systematic coding and comparative analysis of qualitative data"
+    ]
+   }
   },
   {
    "title": "Research Fellow Inclusive Cities and Communities (FLEXIBUILD)",
@@ -408,7 +591,17 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4488543056/",
    "li_kind": "job",
-   "first_seen": "2026-11-17"
+   "first_seen": "2026-11-17",
+   "summary": {
+    "tasks": [
+     "Lead RMIT Europe's work in the Horizon Europe project FLEXIBUILD (smart, flexible, user-centred buildings)",
+     "Embed co-creation, inclusivity and citizen engagement in the project",
+     "Work with an international team in the Inclusive Cities and Communities cluster"
+    ],
+    "requirements": [
+     "High-level English"
+    ]
+   }
   },
   {
    "title": "Postdoctoral Researcher For Climate Services - Climate Projections (R2)",
@@ -430,7 +623,16 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4491194811/",
    "li_kind": "job",
-   "first_seen": "2026-11-17"
+   "first_seen": "2026-11-17",
+   "summary": {
+    "tasks": [
+     "Contribute to next-generation climate services in the Earth System Services group",
+     "Research the impact of weather and climate on sectors such as energy, agriculture, water, urban development and climate-risk management"
+    ],
+    "requirements": [
+     "PhD"
+    ]
+   }
   },
   {
    "title": "Tècnic/a d’Anàlisi Urbanística i GIS – Landbank",
@@ -453,7 +655,13 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4489455424/",
    "li_kind": "job",
-   "first_seen": "2026-11-17"
+   "first_seen": "2026-11-17",
+   "summary": {
+    "tasks": [
+     "Work on the Landbank project: identify and transform residential and business land in Catalonia",
+     "Urban-planning analysis with GIS for land transformation"
+    ]
+   }
   },
   {
    "title": "GIS Specialist - European Agency",
@@ -474,7 +682,18 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4489242793/",
    "li_kind": "job",
-   "first_seen": "2026-11-17"
+   "first_seen": "2026-11-17",
+   "summary": {
+    "tasks": [
+     "Analyse environmental and biodiversity data for a European agency project on energy transition and green infrastructure",
+     "Build geospatial solutions and optimise spatial-data workflows",
+     "Support decisions on critical energy infrastructure"
+    ],
+    "requirements": [
+     "Strong background in environmental data analysis, biodiversity, spatial modelling and advanced statistics",
+     "GIS core tools"
+    ]
+   }
   },
   {
    "title": "Environmental Risk Consultant",
@@ -496,7 +715,14 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4437822659/",
    "li_kind": "job",
-   "first_seen": "2026-11-17"
+   "first_seen": "2026-11-17",
+   "summary": {
+    "tasks": [
+     "Work on national and international projects in Worley Consulting's Environment, Water and Sustainability business line",
+     "Conduct environmental risk assessments, including conceptual site models and fate-and-transport modelling",
+     "Identify initiating events and safety hazards"
+    ]
+   }
   },
   {
    "title": "Técnico medioambiental (Senior)",
@@ -517,7 +743,20 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4488571207/",
    "li_kind": "job",
-   "first_seen": "2026-11-17"
+   "first_seen": "2026-11-17",
+   "summary": {
+    "tasks": [
+     "Manage Integrated Environmental Authorisation (AAI) procedures and prepare the technical documents",
+     "Prepare environmental assessments, impact studies and technical reports",
+     "Check that projects comply with environmental law; coordinate with clients and authorities"
+    ],
+    "requirements": [
+     "Degree in Environmental Sciences, Environmental Engineering, Biology, Geography or similar",
+     "At least 5 years in environmental consultancy",
+     "Experience with AAI procedures and environmental assessments; solid knowledge of Spanish environmental law",
+     "GIS and English at B2 level"
+    ]
+   }
   },
   {
    "title": "Técnico/a GIS - Galerías de Servicio",
@@ -538,7 +777,14 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4490903029/",
    "li_kind": "job",
-   "first_seen": "2026-11-17"
+   "first_seen": "2026-11-17",
+   "summary": {
+    "tasks": [
+     "Manage the GIS inventory of over 60 utility tunnels for the Madrid city council",
+     "Collect field data in the tunnels and digitise it into the GIS layers",
+     "Check data quality and consistency"
+    ]
+   }
   },
   {
    "title": "Team leader (Senior Key Expert) - Freelance",
@@ -561,7 +807,20 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4481397044/",
    "li_kind": "job",
-   "first_seen": "2026-11-17"
+   "first_seen": "2026-11-17",
+   "summary": {
+    "tasks": [
+     "Team leader for the EU Policy Forum on Development: ensure quality of consultations and deliverables",
+     "Coordinate and supervise all key and non-key experts",
+     "Facilitate forum meetings with civil-society networks, local-authority associations and EU institutions"
+    ],
+    "requirements": [
+     "Master's in political science, international relations, law, social sciences, economics or similar",
+     "At least 5 years facilitating multi-stakeholder consultations",
+     "At least 3 years drafting reports and policy papers",
+     "English at C1 level"
+    ]
+   }
   },
   {
    "title": "Wissenschaftliche/r Mitarbeiter/in (w/m/d) – Sicherheitsrelevante Erdbeobachtung",
@@ -583,7 +842,16 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4491333905/",
    "li_kind": "job",
-   "first_seen": "2026-11-19"
+   "first_seen": "2026-11-19",
+   "summary": {
+    "tasks": [
+     "Research associate in the Earth Observation department (DLR Space Agency, Bonn) on security-related Earth observation",
+     "Support funding programmes for using satellite Earth-observation data and future satellite missions"
+    ],
+    "requirements": [
+     "Must be eligible for German security clearance"
+    ]
+   }
   },
   {
    "title": "Senior Landscape Architect",
@@ -605,7 +873,19 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4492039396/",
    "li_kind": "job",
-   "first_seen": "2026-11-19"
+   "first_seen": "2026-11-19",
+   "summary": {
+    "tasks": [
+     "Senior landscape architect and client-management lead for large-scale urban and sports projects",
+     "Develop client relationships and pursue new business opportunities",
+     "Lead bids and support design development and technical teams"
+    ],
+    "requirements": [
+     "Degree in Landscape Architecture, Architecture, Urban Design or similar",
+     "10–15 years in landscape architecture, urban design or large developments",
+     "Proven client-management and business-development record, including winning tenders"
+    ]
+   }
   },
   {
    "title": "Técnico/a GIS de Desarrollo y Automatización",
@@ -627,7 +907,17 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4491876302/",
    "li_kind": "job",
-   "first_seen": "2026-11-19"
+   "first_seen": "2026-11-19",
+   "summary": {
+    "tasks": [
+     "Design and build GIS applications and workflows in the Esri ecosystem (ArcGIS Enterprise, Portal)",
+     "Set up field data collection with ArcGIS Survey123",
+     "Build and optimise spatial data integration (ETL) processes"
+    ],
+    "requirements": [
+     "Strong GIS and geospatial development skills (Esri)"
+    ]
+   }
   },
   {
    "title": "Innovation Consultant in Automated Mobility",
@@ -648,7 +938,18 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4492031800/",
    "li_kind": "job",
-   "first_seen": "2026-11-19"
+   "first_seen": "2026-11-19",
+   "summary": {
+    "tasks": [
+     "Manage EU-funded projects on integrating automated vehicles into public transport",
+     "Strategic consulting for transport authorities and operators on automated and on-demand mobility",
+     "Develop new projects and proposals"
+    ],
+    "requirements": [
+     "About three years of relevant experience",
+     "Understanding of how European projects work and how to coordinate partners"
+    ]
+   }
   },
   {
    "title": "Assurance Climate Risk Consultant",
@@ -670,7 +971,17 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4492128662/",
    "li_kind": "job",
-   "first_seen": "2026-11-19"
+   "first_seen": "2026-11-19",
+   "summary": {
+    "tasks": [
+     "Develop climate-risk indicators and frameworks for physical and transition risks (IPCC AR6 hazard–exposure–vulnerability)",
+     "Build scenario-analysis methods aligned with IFRS S2 and ESRS",
+     "Support clients' CSRD readiness: gap analyses and disclosure documentation"
+    ],
+    "requirements": [
+     "Experienced assurance professional linking climate risk with financial and regulatory requirements"
+    ]
+   }
   },
   {
    "title": "JUNIOR LEADER GROUP RESEARCHER (GLJun_WEG)",
@@ -693,7 +1004,17 @@
    "deadline": "2026-12-26",
    "url": "https://euraxess.ec.europa.eu/jobs/483240",
    "li_kind": "job",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "summary": {
+    "tasks": [
+     "Lead a junior research group on water governance at ICRA, Girona",
+     "Start expected February–March 2027"
+    ],
+    "requirements": [
+     "PhD or equivalent"
+    ],
+    "apply_url": "https://icra.cat/en/oferta-treball/junior-leader-group-researcher-gljun_weg/"
+   }
   },
   {
    "title": "Assistant Professor (Faculty of Economics, Sociology, and Landscape Architecture)",
@@ -715,7 +1036,18 @@
    "deadline": "2026-12-18",
    "url": "https://euraxess.ec.europa.eu/jobs/481628",
    "li_kind": "job",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "summary": {
+    "tasks": [
+     "Research and teaching in sociology at the Faculty of Economics"
+    ],
+    "requirements": [
+     "Doctoral degree in sociology",
+     "Research record with publications in journals and publishers on the Polish ministry's evaluation lists",
+     "Experience securing research funding or running research grants"
+    ],
+    "email": "wesiak@kul.pl"
+   }
   },
   {
    "title": "Assistant Professor (Research-Only Position)",
@@ -737,7 +1069,17 @@
    "deadline": "2026-12-27",
    "url": "https://euraxess.ec.europa.eu/jobs/483562",
    "li_kind": "job",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-28",
+   "summary": {
+    "tasks": [
+     "Full-time research-only assistant professor at the Center for Public Policy Studies, Faculty of Philosophy"
+    ],
+    "requirements": [
+     "PhD obtained in 2026 in higher-education and science research",
+     "At least 12 months of international research experience"
+    ],
+    "email": "filozof@amu.edu.pl"
+   }
   },
   {
    "title": "Consultor/a junior de desenvolupament econòmic local",
@@ -760,7 +1102,13 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4497619860/",
    "li_kind": "job",
-   "first_seen": "2026-12-04"
+   "first_seen": "2026-12-04",
+   "summary": {
+    "tasks": [
+     "Junior consultant in local and territorial economic development at a public-policy consultancy",
+     "Turn data and knowledge into strategies, projects and public-policy designs"
+    ]
+   }
   },
   {
    "title": "Senior Urban Designer",
@@ -783,7 +1131,20 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4495553483/",
    "li_kind": "job",
-   "first_seen": "2026-12-04"
+   "first_seen": "2026-12-04",
+   "summary": {
+    "tasks": [
+     "Take part in urban planning projects: development proposals, planning instruments and urbanisation projects",
+     "Urban feasibility analysis",
+     "Coordinate the masterplan and urban design work across disciplines"
+    ],
+    "requirements": [
+     "Studies in Architecture, Civil Engineering or related",
+     "5+ years of experience, including Spanish planning procedures and land development",
+     "CAD and ArcGIS; Adobe Illustrator, InDesign, Photoshop",
+     "Native-level Spanish and English at C1"
+    ]
+   }
   },
   {
    "title": "Programme Coordination and Engagement Specialist",
@@ -806,7 +1167,12 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4498182485/",
    "li_kind": "job",
-   "first_seen": "2026-12-04"
+   "first_seen": "2026-12-04",
+   "summary": {
+    "tasks": [
+     "Programme coordination and engagement for UNDP (see the announcement for the full role)"
+    ]
+   }
   },
   {
    "title": "Coordinator - Gender Equality Seal for Private Sector",
@@ -829,7 +1195,13 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4496370445/",
    "li_kind": "job",
-   "first_seen": "2026-12-04"
+   "first_seen": "2026-12-04",
+   "summary": {
+    "tasks": [
+     "Coordinate UNDP's Gender Equality Seal for the private sector within the Bureau for Policy and Programme Support",
+     "Provide technical advice to country offices and engage with public–private dialogues"
+    ]
+   }
   },
   {
    "title": "Arquitecto/a de infraestructuras y edificación",
@@ -852,7 +1224,18 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4497141270/",
    "li_kind": "job",
-   "first_seen": "2026-12-04"
+   "first_seen": "2026-12-04",
+   "summary": {
+    "tasks": [
+     "Develop building and public-space projects linked to infrastructure, urban development and landscape, from concept to construction design",
+     "Prepare drawings, reports, compliance annexes and budgets",
+     "Design public spaces and their urban and landscape integration; take part in design competitions"
+    ],
+    "requirements": [
+     "Degree in Architecture",
+     "Around 5 years of experience, including infrastructure and urban development projects"
+    ]
+   }
   },
   {
    "title": "Land Development Manager (Spain)",
@@ -874,7 +1257,14 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4496346878/",
    "li_kind": "job",
-   "first_seen": "2026-12-04"
+   "first_seen": "2026-12-04",
+   "summary": {
+    "tasks": [
+     "Identify, analyse and evaluate sites for renewable-energy projects with the in-house GIS team",
+     "Meet landowners and negotiate land access, landowner and option agreements",
+     "Work with colleagues in the UK and Portugal on the origination strategy"
+    ]
+   }
   },
   {
    "title": "Real Estate & Land Development Specialist (h/m)",
@@ -896,7 +1286,14 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4496103814/",
    "li_kind": "job",
-   "first_seen": "2026-12-04"
+   "first_seen": "2026-12-04",
+   "summary": {
+    "tasks": [
+     "Analyse land opportunities and urban planning rules (PGOU, land classification, buildability)",
+     "Follow urban management systems: compensation boards, expropriation, urbanisation projects and planning charges",
+     "Value assets and advise institutional investors on real-estate and land projects"
+    ]
+   }
   },
   {
    "title": "Arquitecto/a GIS Senior",
@@ -918,7 +1315,17 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4497195702/",
    "li_kind": "job",
-   "first_seen": "2026-12-04"
+   "first_seen": "2026-12-04",
+   "summary": {
+    "tasks": [
+     "Analyse the technical and functional architecture of a corporate Esri GIS platform",
+     "Evaluate current GIS use and identify improvements and modernisation",
+     "Define the platform's evolution roadmap"
+    ],
+    "requirements": [
+     "Broad experience with enterprise GIS architectures (Esri)"
+    ]
+   }
   },
   {
    "title": "Técnico/a GIS",
@@ -939,7 +1346,19 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4497000276/",
    "li_kind": "job",
-   "first_seen": "2026-12-04"
+   "first_seen": "2026-12-04",
+   "summary": {
+    "tasks": [
+     "Update and maintain drinking-water and sewer network maps in GIS",
+     "Prepare reports and project maps from GIS data",
+     "Train field staff in GIS tools and support the technical office"
+    ],
+    "requirements": [
+     "Degree in Geography and Spatial Planning, Environmental Sciences, Geomatics, Civil Engineering or similar",
+     "ArcGIS Pro and QGIS; satellite imagery, LiDAR and aerial photo interpretation",
+     "Cartographic fundamentals (coordinate reference systems)"
+    ]
+   }
   },
   {
    "title": "Consultor/a Senior GIS – REMOTO",
@@ -961,7 +1380,18 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4495049881/",
    "li_kind": "job",
-   "first_seen": "2026-12-04"
+   "first_seen": "2026-12-04",
+   "summary": {
+    "tasks": [
+     "Analyse the architecture of corporate Esri GIS platforms",
+     "Identify improvements and propose new solutions and functional adaptations",
+     "Review GIS integrations, services and data models"
+    ],
+    "requirements": [
+     "At least 5 years working with Esri technologies",
+     "Senior, architecture-level view of GIS ecosystems"
+    ]
+   }
   },
   {
    "title": "Arquitecto paisajista senior",
@@ -983,7 +1413,17 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4497625333/",
    "li_kind": "job",
-   "first_seen": "2026-12-04"
+   "first_seen": "2026-12-04",
+   "summary": {
+    "tasks": [
+     "Senior landscape designer in the landscape department: develop design proposals into technically rigorous projects",
+     "Follow projects through to construction, on high-value natural, heritage and rural sites"
+    ],
+    "requirements": [
+     "Established track record in landscape projects",
+     "Solid botanical, technical and construction knowledge"
+    ]
+   }
   },
   {
    "title": "Especialista de Datos – Spatial Data & GIS",
@@ -1005,7 +1445,16 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4497684305/",
    "li_kind": "job",
-   "first_seen": "2026-12-04"
+   "first_seen": "2026-12-04",
+   "summary": {
+    "tasks": [
+     "Normalise and structure large volumes of spatial data for a public-administration R&D project (fully remote)",
+     "Integrate different data sources and manage multi-scale geographic data"
+    ],
+    "requirements": [
+     "At least 3 years of experience normalising spatial variables"
+    ]
+   }
   },
   {
    "title": "InSAR Processing Expert F/M",
@@ -1027,7 +1476,14 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4495817254/",
    "li_kind": "job",
-   "first_seen": "2026-12-04"
+   "first_seen": "2026-12-04",
+   "summary": {
+    "tasks": [
+     "Process satellite radar (SAR) images with InSAR tools to monitor ground deformation",
+     "Deliver monitoring products that help clients keep infrastructure safe"
+    ],
+    "email": "satellite@sixense-group.com"
+   }
   },
   {
    "title": "Consultor Ambiental GIS - 100% remoto",
@@ -1048,7 +1504,16 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4497199687/",
    "li_kind": "job",
-   "first_seen": "2026-12-04"
+   "first_seen": "2026-12-04",
+   "summary": {
+    "tasks": [
+     "Analyse the information needs of environmental managers",
+     "Turn them into structured information models using ontologies and knowledge graphs (public-sector R&D project)"
+    ],
+    "requirements": [
+     "Degree in engineering, IT, telecommunications, sciences or similar"
+    ]
+   }
   },
   {
    "title": "Responsable de gestión de recursos hídricos e inundaciones",
@@ -1069,7 +1534,17 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4497050870/",
    "li_kind": "job",
-   "first_seen": "2026-12-04"
+   "first_seen": "2026-12-04",
+   "summary": {
+    "tasks": [
+     "Plan, run and supervise water-resources and flood-risk management projects under the EU directives",
+     "Coordinate multidisciplinary teams and manage budgets, schedules and resources"
+    ],
+    "requirements": [
+     "At least 7 years of experience in water-resources and flood-risk plans and studies",
+     "Master's in Civil (Caminos), Forestry or Agricultural Engineering or equivalent"
+    ]
+   }
   },
   {
    "title": "Climate Application Scientist",
@@ -1091,7 +1566,15 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4493855235/",
    "li_kind": "job",
-   "first_seen": "2026-12-04"
+   "first_seen": "2026-12-04",
+   "summary": {
+    "tasks": [
+     "Develop climate information for decision-making and resilience in the Copernicus Climate Change Service (C3S)",
+     "Work between climate science, AI and real-world applications",
+     "Co-develop climate data, scenarios and tools for different decision contexts"
+    ],
+    "email": "jobs@ecmwf.int"
+   }
   },
   {
    "title": "Assistant Professor (Adiunkt) in the Department of Hydrology and Hydrodynamics",
@@ -1114,7 +1597,16 @@
    "deadline": "2026-12-29",
    "url": "https://euraxess.ec.europa.eu/jobs/483954",
    "li_kind": "job",
-   "first_seen": "2026-12-04"
+   "first_seen": "2026-12-04",
+   "summary": {
+    "tasks": [
+     "Assistant professor (adiunkt) in the Department of Hydrology and Hydrodynamics, Institute of Geophysics PAS"
+    ],
+    "requirements": [
+     "PhD or equivalent in Earth and environmental sciences"
+    ],
+    "email": "kariera@igf.edu.pl"
+   }
   },
   {
    "title": "Post Doc Assistant Professor – Institute of Geodesy and Geoinformatics",
@@ -1137,7 +1629,17 @@
    "deadline": "2027-01-03",
    "url": "https://euraxess.ec.europa.eu/jobs/485281",
    "li_kind": "job",
-   "first_seen": "2026-12-04"
+   "first_seen": "2026-12-04",
+   "summary": {
+    "tasks": [
+     "Analyse GNSS data from ground and satellite platforms using AI techniques",
+     "Research on GNSS data processing, including securing external research funding"
+    ],
+    "requirements": [
+     "PhD or equivalent"
+    ],
+    "email": "hr@upwr.edu.pl"
+   }
   },
   {
    "title": "Researcher for study on systemic climate risk assessment (Ref. 30277510004)",
@@ -1160,7 +1662,18 @@
    "deadline": null,
    "url": "https://euraxess.ec.europa.eu/jobs/485334",
    "li_kind": "job",
-   "first_seen": "2026-12-04"
+   "first_seen": "2026-12-04",
+   "summary": {
+    "tasks": [
+     "Assess the impacts of multiple climate risks: floods and ground movements along transport infrastructure, droughts in water management",
+     "Process data and apply risk-assessment models to transport and water-management systems"
+    ],
+    "requirements": [
+     "PhD",
+     "Multi-risk and systemic risk assessment methods",
+     "Geographic information systems (GIS)"
+    ]
+   }
   },
   {
    "title": "Assistant Professor (0.75 FTE) – Department of Population Studies and Environmental Health",
@@ -1182,7 +1695,17 @@
    "deadline": "2026-12-30",
    "url": "https://euraxess.ec.europa.eu/jobs/483891",
    "li_kind": "job",
-   "first_seen": "2026-12-04"
+   "first_seen": "2026-12-04",
+   "summary": {
+    "tasks": [
+     "Assistant professor (0.75 FTE) at the Department of Population Studies and Environmental Health"
+    ],
+    "requirements": [
+     "Doctorate in medical and health sciences, or in engineering and technical sciences",
+     "At least one year of university teaching experience"
+    ],
+    "email": "konkursy@wum.edu.pl"
+   }
   },
   {
    "title": "Postdoc: organización colectiva de las trabajadoras del Servicio de Ayuda a Domicilio (POST190003122026)",
@@ -1203,7 +1726,20 @@
    "deadline": "2026-12-18",
    "url": "https://euraxess.ec.europa.eu/jobs/484263",
    "li_kind": "job",
-   "first_seen": "2026-12-04"
+   "first_seen": "2026-12-04",
+   "summary": {
+    "tasks": [
+     "Research on how women working in home-care services organise collectively: their demands and strategies",
+     "Literature and document review on care work, trade unionism, gender inequality and public policy",
+     "Map and describe forms of collective organisation among home-care workers"
+    ],
+    "requirements": [
+     "PhD in Sociology",
+     "Master's degree in Gender Studies",
+     "University degree in Social Work"
+    ],
+    "apply_url": "http://www.ub.edu/caiac/solBeca?idConvocatoria=50649"
+   }
   },
   {
    "title": "Professorat lector – Geografia física (URV-LE-262-020)",
@@ -1247,7 +1783,18 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4498784772/",
    "li_kind": "job",
-   "first_seen": "2026-12-12"
+   "first_seen": "2026-12-12",
+   "summary": {
+    "tasks": [
+     "Research in the joint project 'Resilient Infrastructure': strategies to restore road infrastructure after extreme events",
+     "Work in the BASt unit for sustainable construction and maintenance of roads (3-year post)"
+    ],
+    "requirements": [
+     "University degree (Master or Diploma) in geography, geosciences, civil engineering or similar",
+     "Desirable: GIS, project management, knowledge of climate change and climate impacts",
+     "English B2 and German C1; willing to travel for several days"
+    ]
+   }
   },
   {
    "title": "Postdoctoral Researcher (f/m/d) – TIPSY project, Sedimentary Systems",
@@ -1268,7 +1815,15 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4499278849/",
    "li_kind": "job",
-   "first_seen": "2026-12-12"
+   "first_seen": "2026-12-12",
+   "summary": {
+    "tasks": [
+     "Postdoc in the TIPSY project, Sedimentary Systems Research Group (Prof. Anne Bernhardt)",
+     "Run analogue laboratory experiments on how fluvial landscapes adapt to rapid climate change",
+     "Monitor topographic change and sediment transport through river systems"
+    ],
+    "contact": "Prof. Anne Bernhardt"
+   }
   },
   {
    "title": "Consultor/a Junior - Sostenibilidad Ambiental",
@@ -1290,7 +1845,14 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4499344692/",
    "li_kind": "job",
-   "first_seen": "2026-12-12"
+   "first_seen": "2026-12-12",
+   "summary": {
+    "tasks": [
+     "Deliver environmental sustainability and ESG projects, from technical analysis to deliverables",
+     "Integrate environmental and nature-related risks into decisions, reporting and strategy",
+     "Assess nature-related dependencies, impacts, risks and opportunities (LEAP, TNFD); water footprint analysis"
+    ]
+   }
   },
   {
    "title": "Senior Project Manager (Urban Development / Landscape Architecture / Megaprojects)",
@@ -1312,7 +1874,19 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4501362244/",
    "li_kind": "job",
-   "first_seen": "2026-12-12"
+   "first_seen": "2026-12-12",
+   "summary": {
+    "tasks": [
+     "Lead large urban planning, urban development and landscape projects end to end",
+     "Manage multidisciplinary teams in architecture, landscape, engineering and consulting",
+     "Act as main contact for clients and authorities; oversee quality, time and cost"
+    ],
+    "requirements": [
+     "Degree in Architecture or similar; professional English",
+     "About 15 years in large civil projects, at least 5 leading urban, masterplanning or landscape projects",
+     "3–5 years managing international projects and teams"
+    ]
+   }
   },
   {
    "title": "Analista - GIS",
@@ -1333,7 +1907,18 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4500801073/",
    "li_kind": "job",
-   "first_seen": "2026-12-12"
+   "first_seen": "2026-12-12",
+   "summary": {
+    "tasks": [
+     "Analyse the architecture of clients' corporate Esri GIS platforms",
+     "Evaluate current GIS use and performance; identify improvements",
+     "Design new solutions and review system integrations"
+    ],
+    "requirements": [
+     "At least 5 years with Esri technologies",
+     "Advanced ArcGIS Enterprise (Portal, Server, Data Store); ArcGIS Pro and geodatabases"
+    ]
+   }
   },
   {
    "title": "Urban Planner",
@@ -1354,7 +1939,14 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4491323023/",
    "li_kind": "job",
-   "first_seen": "2026-12-12"
+   "first_seen": "2026-12-12",
+   "summary": {
+    "tasks": [
+     "Help prepare regional and urban development plans, urban regeneration and masterplans for new cities and economic clusters",
+     "Technical feasibility studies for city and public-infrastructure projects",
+     "Take part in tenders and business development (City and Territory area, Barcelona)"
+    ]
+   }
   },
   {
    "title": "Responsable de Gestión Urbanística",
@@ -1376,7 +1968,17 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4500100106/",
    "li_kind": "job",
-   "first_seen": "2026-12-12"
+   "first_seen": "2026-12-12",
+   "summary": {
+    "tasks": [
+     "Manage and follow up urban plans, projects and files",
+     "Handle administrative procedures in urban planning, land use, urbanisation and building",
+     "Analyse applicable planning law and coordinate technical and administrative documents"
+    ],
+    "requirements": [
+     "Knowledge or experience in urban planning, spatial planning, urbanisation or building"
+    ]
+   }
   },
   {
    "title": "Wissenschaftliche/r Mitarbeiter/in (w/m/d) in Teilzeit (bis 50%) – Stadtgesundheit",
@@ -1398,7 +2000,20 @@
    "deadline": "2027-01-17",
    "url": "https://www.linkedin.com/jobs/view/4503941823/",
    "li_kind": "job",
-   "first_seen": "2026-12-18"
+   "first_seen": "2026-12-18",
+   "summary": {
+    "tasks": [
+     "Research in publicly funded projects on urban health",
+     "Plan and carry out spatial-statistical analyses",
+     "Write publications, present at conferences and help prepare funding applications"
+    ],
+    "requirements": [
+     "Degree in geography with a health focus, epidemiology or similar",
+     "Knowledge of medical geography, planetary health or environmental epidemiology",
+     "Statistical and spatial tools (RStudio, QGIS), e.g. multi-criteria analysis",
+     "Very good written German and English"
+    ]
+   }
   },
   {
    "title": "Wissenschaftliche/-r Mitarbeiter/-in (m/w/d) – Projekt AERO-BAY",
@@ -1420,7 +2035,19 @@
    "deadline": "2027-01-08",
    "url": "https://www.linkedin.com/jobs/view/4499987881/",
    "li_kind": "job",
-   "first_seen": "2026-12-18"
+   "first_seen": "2026-12-18",
+   "summary": {
+    "tasks": [
+     "Automated detection, classification and change analysis of raw-material extraction sites from remote-sensing and geodata (AERO-BAY project)",
+     "Review classical and AI-based methods and develop and evaluate new ones"
+    ],
+    "requirements": [
+     "Master's in computer science, geoinformatics, AI or similar",
+     "Good programming skills, preferably Python",
+     "Solid machine-learning or deep-learning knowledge; interest in remote sensing and image analysis"
+    ],
+    "email": "h.meisser@oth-aw.de"
+   }
   },
   {
    "title": "Akademische Mitarbeiterin / Akademischer Mitarbeiter (w/m/d) – Aerosol- und Nebel-Strahlungseffekte (Namibia)",
@@ -1442,7 +2069,19 @@
    "deadline": "2027-01-08",
    "url": "https://www.linkedin.com/jobs/view/4501897959/",
    "li_kind": "job",
-   "first_seen": "2026-12-18"
+   "first_seen": "2026-12-18",
+   "summary": {
+    "tasks": [
+     "Study the radiative effects of aerosols and fog in Namibia with satellite data and local measurements",
+     "Develop machine-learning methods and quantify aerosol–fog–radiation interactions (DFG-ANR project)"
+    ],
+    "requirements": [
+     "Master's or Diploma in meteorology or a related field",
+     "Quantitative analysis in Python or similar; statistics and basic machine learning",
+     "Very good English"
+    ],
+    "email": "hendrik.andersen@kit.edu"
+   }
   },
   {
    "title": "Akademische Mitarbeiterin / Akademischer Mitarbeiter (w/m/d) – Nebeltrends über Europa",
@@ -1464,7 +2103,19 @@
    "deadline": "2027-01-08",
    "url": "https://www.linkedin.com/jobs/view/4501899844/",
    "li_kind": "job",
-   "first_seen": "2026-12-18"
+   "first_seen": "2026-12-18",
+   "summary": {
+    "tasks": [
+     "Quantify fog trends over Europe and attribute them to changes in their drivers",
+     "Determine how land-surface change affects fog trends, using station and reanalysis data"
+    ],
+    "requirements": [
+     "Master's or Diploma in meteorology or a related field",
+     "Quantitative analysis in Python or similar; statistics and basic machine learning",
+     "Very good English"
+    ],
+    "email": "hendrik.andersen@kit.edu"
+   }
   },
   {
    "title": "Wissenschaftliche:r Mitarbeiter:in – Projekt S3L2OGR (Last-mile Logistic Governance)",
@@ -1487,7 +2138,19 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4502296739/",
    "li_kind": "job",
-   "first_seen": "2026-12-18"
+   "first_seen": "2026-12-18",
+   "summary": {
+    "tasks": [
+     "Collect and compare national and international transport law (EU project S3L2OGR)",
+     "Build a conceptual and analytical framework for last-mile logistics governance and regulation"
+    ],
+    "requirements": [
+     "Master's in engineering or business with a legal focus, or law",
+     "Several years of research-project experience",
+     "Knowledge of transport law and of regulation and governance instruments",
+     "Good English and very good German"
+    ]
+   }
   },
   {
    "title": "Scientist – Evaluation of Global Greenhouse Gas Products",
@@ -1509,7 +2172,15 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4494565978/",
    "li_kind": "job",
-   "first_seen": "2026-12-18"
+   "first_seen": "2026-12-18",
+   "summary": {
+    "tasks": [
+     "Develop systematic, process-based evaluation of transport errors in global models such as ECMWF's IFS",
+     "Support greenhouse-gas monitoring under WMO's Global GHG Watch (EUFOR-G3W Horizon Europe project)",
+     "Quantify contributions of surface fluxes and transport to GHG concentrations"
+    ],
+    "email": "jobs@ecmwf.int"
+   }
   },
   {
    "title": "Wissenschaftler:in (PostDoc) (w/m/d) – Neue Wege im Sojaanbau",
@@ -1530,7 +2201,20 @@
    "deadline": "2027-01-10",
    "url": "https://www.linkedin.com/jobs/view/4503280081/",
    "li_kind": "job",
-   "first_seen": "2026-12-18"
+   "first_seen": "2026-12-18",
+   "summary": {
+    "tasks": [
+     "Coordinate the InnoSojMix project on intercropping soy with buckwheat and chia; manage research data",
+     "Plan and run multi-site field trials",
+     "Multispectral and thermal drone flights and image analysis; AI-based 3D plant reconstruction (NeRF)"
+    ],
+    "requirements": [
+     "PhD in crop science, plant breeding, agricultural sciences or similar",
+     "Field-trial experience, experimental design and statistics (ideally R)",
+     "Digital phenotyping, remote sensing or image analysis; Python and AI a plus",
+     "Very good German and English; driving licence"
+    ]
+   }
   },
   {
    "title": "Wissenschaftliche*r Mitarbeiter*in (m/w/d) im Forschungsprojekt RelTra",
@@ -1551,7 +2235,19 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4501502788/",
    "li_kind": "job",
-   "first_seen": "2026-12-18"
+   "first_seen": "2026-12-18",
+   "summary": {
+    "tasks": [
+     "Analyse an EU call and write a concept note",
+     "Recruit and coordinate consortium partners and collect letters of intent",
+     "Research European case studies and develop the method; organise and moderate workshops"
+    ],
+    "requirements": [
+     "Master's in design, cultural or social sciences, urban and spatial planning, sustainability or similar",
+     "Academic writing; familiar with participatory or co-creative methods",
+     "First experience with funding applications"
+    ]
+   }
   },
   {
    "title": "Transport Planning Consultant",
@@ -1574,7 +2270,14 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4469540706/",
    "li_kind": "job",
-   "first_seen": "2026-12-18"
+   "first_seen": "2026-12-18",
+   "summary": {
+    "tasks": [
+     "Deliver transport planning and mobility studies, from feasibility and master planning to detailed operational assessments",
+     "Data analysis, technical assessments, stakeholder coordination and reporting",
+     "Prepare client deliverables with senior team members"
+    ]
+   }
   },
   {
    "title": "CONSULTOR Movilidad",
@@ -1596,7 +2299,19 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4457258320/",
    "li_kind": "job",
-   "first_seen": "2026-12-18"
+   "first_seen": "2026-12-18",
+   "summary": {
+    "tasks": [
+     "Consultancy on territorial planning, transport, urban planning and environment for public institutions",
+     "Evidence-based policy support with simulation models and data analysis"
+    ],
+    "requirements": [
+     "Degree in Environmental Sciences, Geography or similar",
+     "Excellent written and verbal communication; advanced office software",
+     "Valued: Master's or PhD in territorial planning, mobility or environmental management; GIS (ArcGIS, QGIS)",
+     "Catalan and Spanish at advanced level; functional English"
+    ]
+   }
   },
   {
    "title": "Innovation Consultant – Nature & Agriculture",
@@ -1618,7 +2333,13 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4500735080/",
    "li_kind": "job",
-   "first_seen": "2026-12-18"
+   "first_seen": "2026-12-18",
+   "summary": {
+    "tasks": [
+     "Run and manage innovation-consultancy assignments with partners across Europe (Nature & Agriculture team)",
+     "Advance solutions for sustainable management of land and seascapes that benefit nature, people and economies"
+    ]
+   }
   },
   {
    "title": "Territorial Development Experts – Senior and Junior",
@@ -1641,7 +2362,18 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4503067223/",
    "li_kind": "job",
-   "first_seen": "2026-12-18"
+   "first_seen": "2026-12-18",
+   "summary": {
+    "tasks": [
+     "Expert-pool role for an EU tender proposal: the DG REGIO Transition and Resilience Platform",
+     "Support EU regions with integrated territorial development during the green and industrial transition"
+    ],
+    "requirements": [
+     "Degree in territorial or regional development, urban and spatial planning, geography, economics, public policy or similar",
+     "At least 12 years of experience (senior) or up to 6 years (junior)",
+     "Good understanding of EU Cohesion Policy and territorial development instruments"
+    ]
+   }
   },
   {
    "title": "Climate Adaptation and Resilience Experts – Senior and Junior",
@@ -1664,7 +2396,18 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4503946932/",
    "li_kind": "job",
-   "first_seen": "2026-12-18"
+   "first_seen": "2026-12-18",
+   "summary": {
+    "tasks": [
+     "Expert-pool role for an EU tender proposal: the DG REGIO Transition and Resilience Platform",
+     "Support EU regions with climate adaptation and resilience"
+    ],
+    "requirements": [
+     "Degree in environmental sciences, climate studies, geography, regional development, disaster risk management or similar",
+     "At least 12 years of experience (senior) or up to 6 years (junior)",
+     "Good understanding of EU adaptation policy, the Green Deal and Cohesion Policy"
+    ]
+   }
   },
   {
    "title": "Geospatial Solution Operator",
@@ -1685,7 +2428,17 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4502015347/",
    "li_kind": "job",
-   "first_seen": "2026-12-18"
+   "first_seen": "2026-12-18",
+   "summary": {
+    "tasks": [
+     "Manage InSAR datasets in Esri ArcGIS to meet client needs and ensure data quality",
+     "Write professional reports in Portuguese, Spanish and English on mining, oil and gas, civil engineering and natural-hazard projects",
+     "Prepare and present results to clients"
+    ],
+    "requirements": [
+     "Written Portuguese, Spanish and English"
+    ]
+   }
   },
   {
    "title": "Earth Observation Solutions Analyst",
@@ -1707,7 +2460,14 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4501641771/",
    "li_kind": "job",
-   "first_seen": "2026-12-18"
+   "first_seen": "2026-12-18",
+   "summary": {
+    "tasks": [
+     "Support presales for the satellite-data insight analytics offer",
+     "Onboard partners and demo the DataCosmos platform (satellite tasking)",
+     "Create product material and map Earth-observation partners and resellers"
+    ]
+   }
   },
   {
    "title": "Ingeniera/o especialista en sistemas de alerta temprana e hidrología",
@@ -1729,7 +2489,14 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4475413793/",
    "li_kind": "job",
-   "first_seen": "2026-12-18"
+   "first_seen": "2026-12-18",
+   "summary": {
+    "tasks": [
+     "Operate Gandía's flood early-warning system (SATI): deployment, calibration and threshold tuning",
+     "Integrate meteorological and hydrological models daily on the cloud platform (e.g. AEMET Harmonie)",
+     "Anticipate and reduce flood and runoff risks from extreme events"
+    ]
+   }
   },
   {
    "title": "Especialista Senior en Sistemas de Información Geográfica (SIG)",
@@ -1751,7 +2518,17 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4502502151/",
    "li_kind": "job",
-   "first_seen": "2026-12-18"
+   "first_seen": "2026-12-18",
+   "summary": {
+    "tasks": [
+     "Develop and maintain GIS for environmental and energy monitoring of Spain's National Energy and Climate Plan (PNIEC) indicators",
+     "Design, administer and optimise geographic databases (PostGIS)",
+     "Build and maintain web map viewers"
+    ],
+    "requirements": [
+     "Senior GIS experience; PostGIS or similar"
+    ]
+   }
   },
   {
    "title": "Técnico/a GIS",
@@ -1772,7 +2549,19 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4502648579/",
    "li_kind": "job",
-   "first_seen": "2026-12-18"
+   "first_seen": "2026-12-18",
+   "summary": {
+    "tasks": [
+     "Update and maintain drinking-water and sewer network maps in GIS",
+     "Prepare reports and project maps from GIS data; manage affected services",
+     "Train field staff in GIS tools and support the technical office"
+    ],
+    "requirements": [
+     "Degree in Geography and Spatial Planning, Environmental Sciences, Geomatics, Civil Engineering or similar (or higher vocational training)",
+     "ArcGIS Pro and QGIS/gvSIG; satellite imagery, LiDAR and aerial photo interpretation",
+     "Cartographic fundamentals (coordinate reference systems)"
+    ]
+   }
   },
   {
    "title": "Técnico/a Senior de Medioambiente",
@@ -1793,7 +2582,20 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4500308037/",
    "li_kind": "job",
-   "first_seen": "2026-12-18"
+   "first_seen": "2026-12-18",
+   "summary": {
+    "tasks": [
+     "Manage Integrated Environmental Authorisation (AAI) procedures and prepare the technical documents",
+     "Prepare environmental assessments, impact studies and technical reports",
+     "Check that projects comply with environmental law; coordinate with clients and authorities"
+    ],
+    "requirements": [
+     "Degree in Environmental Sciences, Environmental Engineering, Biology, Geography or similar",
+     "At least 5 years in environmental consultancy",
+     "Experience with AAI procedures and environmental assessments; solid knowledge of Spanish environmental law",
+     "GIS and English at B2 level"
+    ]
+   }
   },
   {
    "title": "Arquitecto/a GIS",
@@ -1815,7 +2617,17 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4499986726/",
    "li_kind": "job",
-   "first_seen": "2026-12-18"
+   "first_seen": "2026-12-18",
+   "summary": {
+    "tasks": [
+     "Analyse the technical and functional architecture of a corporate Esri GIS platform",
+     "Evaluate current GIS use and identify strengths, limits and improvements",
+     "Define the platform's modernisation roadmap"
+    ],
+    "requirements": [
+     "Broad experience with enterprise GIS architectures (Esri)"
+    ]
+   }
   },
   {
    "title": "PM y Arquitecto Soluciones GIS Senior",
@@ -1836,7 +2648,17 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4502718565/",
    "li_kind": "job",
-   "first_seen": "2026-12-18"
+   "first_seen": "2026-12-18",
+   "summary": {
+    "tasks": [
+     "Lead the planning, delivery, monitoring and closure of three large GIS projects",
+     "Manage scope, budget, schedule, risks and KPIs; report to stakeholders",
+     "Define high- and low-level architecture of the GIS solutions"
+    ],
+    "requirements": [
+     "Senior project-management experience combined with GIS solution architecture"
+    ]
+   }
   },
   {
    "title": "Senior Funding Expert – Customer Excellence Southern Europe",
@@ -1858,7 +2680,17 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4502374463/",
    "li_kind": "job",
-   "first_seen": "2026-12-18"
+   "first_seen": "2026-12-18",
+   "summary": {
+    "tasks": [
+     "Advise cities and clients on public funding for urban innovation and sustainability projects",
+     "Assess projects' funding potential and identify opportunities for BABLE's advisory services",
+     "Own client relationships in Southern Europe"
+    ],
+    "requirements": [
+     "Public-funding expertise with a commercial mindset"
+    ]
+   }
   },
   {
    "title": "Senior Project Manager – Sector Público e Innovación",
@@ -1879,7 +2711,19 @@
    "deadline": null,
    "url": "https://www.linkedin.com/jobs/view/4503070478/",
    "li_kind": "job",
-   "first_seen": "2026-12-18"
+   "first_seen": "2026-12-18",
+   "summary": {
+    "tasks": [
+     "Lead a municipal initiative on social innovation, territorial development and digital transformation in Pilas (Seville)",
+     "Coordinate with the public administration and stakeholders; plan and track actions",
+     "Coordinate project governance; validate deliverables, indicators and results"
+    ],
+    "requirements": [
+     "University degree",
+     "At least 5 years leading or coordinating projects in public management, governance, social innovation or territorial development"
+    ],
+    "email": "ramiro.garcia.ferrero@winning-consulting.com"
+   }
   },
   {
    "title": "adiunkt – Katedra Hydrologii i Klimatologii, Instytut Nauk o Ziemi i Środowisku",
@@ -1901,7 +2745,17 @@
    "deadline": "2027-01-15",
    "url": "https://euraxess.ec.europa.eu/jobs/487633",
    "li_kind": "job",
-   "first_seen": "2026-12-18"
+   "first_seen": "2026-12-18",
+   "summary": {
+    "tasks": [
+     "Research and teaching assistant professor (adiunkt) in the Department of Hydrology and Climatology"
+    ],
+    "requirements": [
+     "PhD in geography, geoinformation, geology, environmental engineering, agricultural sciences, or Earth and environmental sciences",
+     "Scientific achievements after the PhD"
+    ],
+    "email": "magdalena.mazurek-dziak@mail.umc.pl"
+   }
   }
  ]
 }

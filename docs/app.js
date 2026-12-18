@@ -3,6 +3,7 @@
   const COUNTRY = { ES: "Spain", DE: "Germany", PL: "Poland", CZ: "Czech Republic", RO: "Romania", TR: "Turkey" };
   const state = { showApplied: false, country: "all", level: "all", source: "all", topics: new Set(), q: "", region: "", sort: "match", matchf: "any", calls: false };
   let DATA = { items: [], sources: [], profiles: [], threshold: 60 };
+  let SUM = {};
 
   // "Applied" ticks are kept in this browser only (key pf_applied: {url: "YYYY-MM-DD"}).
   // The scheduled search reads them from his Chrome and marks the rows "Applied" in D:\Positions.xlsx.
@@ -62,7 +63,7 @@
     const on = isApplied(it);
     return `<article class="job${on ? " applied" : ""}">
       <div class="job-main">
-        <h3><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(en)}</a>${isNew ? '<span class="new">New</span>' : ""}</h3>${orig}
+        <h3><a href="${esc(it.url)}" data-open="${esc(it.url)}">${esc(en)}</a>${isNew ? '<span class="new">New</span>' : ""}</h3>${orig}
         <p class="meta">${esc(it.institution)}${loc ? " · " + esc(loc) : ""}<span class="cc" title="${esc(COUNTRY[CC(it.country)])}">${esc(CC(it.country))}</span></p>
         <p class="sub">${sub}</p>
         ${it.note ? `<p class="note">${esc(it.note)}</p>` : ""}
@@ -70,7 +71,7 @@
       <div class="scores">${DATA.profiles.map((p) => scoreRow(it, p)).join("")}</div>
       ${dl}
       <div class="actions">
-        <a class="btn" href="${esc(it.url)}" target="_blank" rel="noopener">View posting</a>
+        <button type="button" class="btn" data-open="${esc(it.url)}">View posting</button>
         <label class="applbox" title="${on ? "Untick to show it in the list again" : "Tick when you have applied; it moves to your applied list"}"><input type="checkbox" data-url="${esc(it.url)}"${on ? " checked" : ""}><span>${on ? "Applied " + esc(applied[it.url] || "") : "I applied"}</span></label>
       </div>
     </article>`;
@@ -96,6 +97,44 @@
       const v = n[c] || 0, r = v > 99 ? 17 : v > 9 ? 14 : 12;
       return `<g class="pin${v ? "" : " zero"}" data-c="${c}" role="button" tabindex="0" aria-label="${COUNTRY[c]}: ${v} positions"><circle cx="${x}" cy="${y}" r="${r}"/><text x="${x}" y="${y}">${v}</text><title>${COUNTRY[c]}: ${v} open positions</title></g>`;
     }).join("");
+  }
+
+
+  // Detail panel: summary of the position (tasks, requirements, contact, deadline, place, application link).
+  function openDetail(url) {
+    const it = DATA.items.find((i) => i.url === url); if (!it) return;
+    const s = it.summary || SUM[url] || {};
+    const en = it.title_en || it.title;
+    const place = [it.city, it.region, COUNTRY[CC(it.country)]].filter(Boolean).filter((v, i, a) => a.indexOf(v) === i).join(", ");
+    let dl = "Not stated in the listing";
+    if (it.deadline) { const d = daysTo(it.deadline); dl = `<span class="${d <= 7 ? "soon" : ""}">${it.deadline_estimated ? "≈ " : ""}${fmt(it.deadline)}${d >= 0 ? ` (${d === 0 ? "closes today" : d === 1 ? "1 day left" : d + " days left"})` : ""}</span>`; }
+    const list = (xs) => `<ul>${xs.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>`;
+    const contact = [s.contact ? esc(s.contact) : "", s.email ? `<a href="mailto:${esc(s.email)}">${esc(s.email)}</a>` : ""].filter(Boolean).join(" · ");
+    const scores = DATA.profiles.map((p) => (m(it, p.id) === null ? "" : `${esc(p.id)} ${m(it, p.id)}%`)).filter(Boolean).join(" · ");
+    const has = (s.tasks && s.tasks.length) || (s.requirements && s.requirements.length);
+    const apply = s.apply_url || it.url;
+    $("#dBody").innerHTML = `
+      <div class="d-top"><span class="d-kind">${it.kind === "call" ? "Fellowship call" : levelLabel(it.level)} · ${it.source === "linkedin" ? "via LinkedIn" : "employer site"}</span><button type="button" class="d-close" aria-label="Close">×</button></div>
+      <h2 id="dTitle">${esc(en)}</h2>${en !== it.title ? `<p class="d-orig">${esc(it.title)}</p>` : ""}
+      <dl class="d-facts">
+        <dt>Institution</dt><dd>${esc(it.institution)}</dd>
+        <dt>City</dt><dd>${esc(it.city || "–")}</dd>
+        <dt>Location</dt><dd>${esc(place)}</dd>
+        <dt>Deadline</dt><dd>${dl}</dd>
+        <dt>Contact</dt><dd>${contact || '<span class="muted">See the announcement</span>'}</dd>
+        ${scores ? `<dt>Scores</dt><dd class="mono">${scores}</dd>` : ""}
+      </dl>
+      ${s.tasks && s.tasks.length ? `<section class="d-sec"><h3>Main tasks</h3>${list(s.tasks)}</section>` : ""}
+      ${s.requirements && s.requirements.length ? `<section class="d-sec"><h3>Main requirements</h3>${list(s.requirements)}</section>` : ""}
+      ${has ? "" : '<p class="d-none">No summary of the tasks and requirements yet. Open the announcement for the full details.</p>'}
+      ${it.note ? `<p class="d-note">${esc(it.note)}</p>` : ""}
+      <div class="d-cta">
+        <a class="btn" href="${esc(apply)}" target="_blank" rel="noopener">${s.apply_url ? "Apply" : "Apply on the official page"}</a>
+        ${s.apply_url && s.apply_url !== it.url ? `<a class="ghost" href="${esc(it.url)}" target="_blank" rel="noopener">Full announcement</a>` : ""}
+      </div>
+      ${has ? '<p class="d-auto">Summary extracted and translated automatically from the announcement. Check the official text before applying.</p>' : ""}`;
+    const dlg = $("#detail"); dlg.showModal();
+    dlg.querySelector(".d-close").focus();
   }
 
   function render() {
@@ -148,6 +187,13 @@
     $("#sort").addEventListener("change", (e) => { state.sort = e.target.value; render(); });
     $("#matchf").addEventListener("change", (e) => { state.matchf = e.target.value; render(); });
     $("#calls").addEventListener("change", (e) => { state.calls = e.target.checked; render(); });
+    $("#rows").addEventListener("click", (e) => {
+      const b = e.target.closest("[data-open]"); if (!b) return;
+      if (b.tagName === "A" && (e.ctrlKey || e.metaKey || e.shiftKey)) return; // new tab: go to the announcement
+      e.preventDefault(); openDetail(b.dataset.open);
+    });
+    const dlg = $("#detail");
+    dlg.addEventListener("click", (e) => { if (e.target === dlg || e.target.closest(".d-close")) dlg.close(); });
     $("#rows").addEventListener("change", (e) => {
       const cb = e.target.closest("input[data-url]"); if (!cb) return;
       const url = cb.dataset.url;
@@ -186,8 +232,10 @@
   Promise.all([
     fetch("data/jobs.json", { cache: "no-cache" }).then((r) => r.json()),
     fetch("data/linkedin.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : { items: [] })).catch(() => ({ items: [] })),
+    fetch("data/summaries.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : { items: {} })).catch(() => ({ items: {} })),
   ])
-    .then(([d, li]) => {
+    .then(([d, li, sm]) => {
+      SUM = sm.items || {};
       const urls = new Set(d.items.map((i) => i.url));
       const extra = (li.items || []).filter((i) => liFresh(i) && !urls.has(i.url)).map((i) => ({ ...i, source: "linkedin", kind: "position" }));
       DATA = { profiles: [], threshold: 60, ...d, items: [...d.items, ...extra] };
