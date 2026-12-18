@@ -1,35 +1,48 @@
 {
  "generated": "2026-12-18",
  "items": {
-  "https://www.fh-erfurt.de/stellenangebote/wissenschaftliche-r-mitarbeiter-in-im-forschungsprojekt-dritte-orte-isp-job-id-27-2026-bite-7322042723d0": {
-   "apply_url": "https://jobs.fh-erfurt.de/de/jobposting/7322042723d0d4167827f72ffcef883d160478030/apply"
+  "https://www.bc3research.org/en/job_offer/postdoctoral-researcher-for-afri-can-project/": {
+   "tasks": [
+    "The Postdoctoral Researcher will play a key supporting role to the coordination and technical supervision of the project, working under the supervision of the Principal Investigator Prof. Unai Pascual and Ferdinando Vill…"
+   ],
+   "contact": "Prof. Unai Pascual",
+   "email": "unai.pascual@bc3research.org"
+  },
+  "https://www.jobs.tu-berlin.de/en/job-postings/208916": {
+   "tasks": [
+    "Independent implementation of German- and English-language courses in the bachelor and master course architecture, including conception, organization, administration, supervision and examination; The heavy pu...",
+    "Participation in the further development of study programmes and in the establishment of innovative teaching concepts in the field of architectural representation",
+    "Independent research in the field of architectural representation or Didactics",
+    "Collaboration in committees and organization of various events of the Institute"
+   ],
+   "requirements": [
+    "Successfully completed academic university degree (diploma, master’s or equivalent) and doctorate with a reference relevant to the content of the call in the field of architecture or comparable discipline ...",
+    "Very good knowledge and the basics of the architectural representation are expected in their full sense and as set out under “task area” above; Your knowledge is e.g. about working samples, publ...",
+    "Very good German and English skills and the ability to teach in these languages are required",
+    "Further scientific achievements in research and teaching, proven by projects, publications, exhibitions or other formats relevant to the subject, preferably in the field of architectural vision, are desirable."
+   ],
+   "contact": "Prof. Dr. Berganski Bewerben",
+   "email": "ifa-gd@architektur.tu-berlin.de"
   },
   "https://www.uni-augsburg.de/en/jobs-und-karriere/stellenangebote/2026/12/09/scientific-researcher-mfd-faculty-of-applied-computer-science/": {
    "contact": "Dr. Andreas Benz",
    "email": "schmidt@geo.uni-augsburg.de"
   },
-  "https://www.arl-net.de/de/content/job-boerse/wissenschaftlicher-mitarbeiterin-finanzwissenschaften-vwl-mit-quantitativ": {
-   "contact": "Dr. Henrik Scheller"
-  },
-  "https://www.uni-bonn.de/de/universitaet/arbeiten-an-der-uni/stellenangebote/stellenausschreibungen/postdoctoral-researcher-1": {
+  "https://www.jobs.tu-berlin.de/en/job-postings/209136": {
    "tasks": [
-    "Plan and conduct fieldwork and lab experiments on short and long-term effects of withanolides on non-target insects and ecosystem services in Bonn and Hohenheim",
-    "Engage in scientific collaboration with researchers from WithaShield, the Biology section, the University of Bonn, and regional and international partners, fostering cross-disciplinary partnerships",
-    "Contribute to outreach activities and public events, helping to communicate re-search findings to a broader audience",
-    "Co-supervise bachelor’s and master’s student theses related to your own re-search"
+    "Self-responsible handling of the SeaHAS project as well as close cooperation with the project partner",
+    "Development, implementation and validation of algorithms for high-precision GNSS positioning, in particular using Galileo HAS and Precise Point Positioning (PPP)",
+    "Planning, implementation and evaluation of laboratory and field tests as well as the integration of the developed algorithms into a GNSS demonstrator in cooperation with the project partner",
+    "Writing of interim and final reports, project presentations and scientific publications"
    ],
    "requirements": [
-    "PhD in (behavioural) ecology, environmental sciences, or related fields, ideally with expertise in bumblebee keeping and designing experiments",
-    "Experience in, and willingness to, conduct fieldwork",
-    "Proven publication record in international peer-reviewed journals",
-    "Previous experience in supervising is valued"
+    "Successfully completed academic university studies (master, diploma or equivalent) of geodesy, geoinformation technology, electrical engineering or a comparable discipline.",
+    "In-depth knowledge of satellite navigation (GNSS)",
+    "Very good knowledge in the evaluation of measurement data",
+    "Good programming skills in Matlab/Octave, Python"
    ],
-   "contact": "Prof. Dr. Antonia Mayr Email",
-   "email": "anmayr@uni-bonn.de"
-  },
-  "https://www.uni-trier.de/fileadmin/organisation/ABT3/Stellen_WissMitarbeiter/a58_26_WissMA_FB_VI_Geographie.pdf": {
-   "contact": "Prof. Dr. Alexander Follmann",
-   "email": "governance@uni-trier.de"
+   "contact": "Prof. Dr",
+   "email": "pia.daute@tu-berlin.de"
   },
   "https://eud.is.cvut.cz/pub/deska/36000002/ifis/5741?nazev=&cislo_jednaci=&datum_od=&datum_do=&text=&pozice=0&pocet=25&trideni=": {
    "tasks": [
@@ -47,29 +60,138 @@
    "email": "petra.prusova@fa.cvut.cz",
    "apply_url": "https://eud.is.cvut.cz/pub/deska/36000002/ifis/5741/03/Vzor přihlášky do výběrového řízení.pdf"
   },
-  "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1526/": {
-   "email": "praca.w1@pwr.edu.pl"
+  "https://www.recercaitransferencia.udl.cat/export/sites/Recerca/ca/.galleries/Gestio-Ajuts/20261204_Convocatoria_35_2026_REC.pdf": {
+   "tasks": [
+    "Evaluation of agronomic tests",
+    "Statistical analysis of data",
+    "QTLs Analysis",
+    "Drafting of articles"
+   ],
+   "requirements": [
+    "Doctor of Biology/Agronomic Engineering.",
+    "Driving license B. Own vehicle.",
+    "ID DOCUMENT/ID DOCUMENT: jXtSdFbEv8",
+    "Verification código: https://ae-seu.udl.cat/verifica"
+   ]
+  },
+  "https://uol.de/en/job/research-associate-phd-position-molecular-marine-biodiversity-of-german-seas-reef-ecosystems-1364": {
+   "tasks": [
+    "Participation in field campaigns (2027, 2028) to the Baltic Sea and North Sea. This task involves taking and preserving eDNA and benthos samples",
+    "Conduct molecular biodiversity assessments of benthic reef communities using DNA metabarcoding of organismal samples and environmental DNA (eDNA).",
+    "Process samples collected from natural reef substrates, settlement plates and Autonomous Reef Monitoring Structures (ARMS), as well as seawater samples for eDNA analyses.",
+    "Optimise, evaluate and apply laboratory protocols for benthos sample processing and sequencing including multiple genetic marker approaches targeting different taxonomic groups to achieve a comprehensive assessment of re…"
+   ],
+   "requirements": [
+    "Required qualifications",
+    "A University degree (Master or Diploma, not of a University of Applied Sciences) in Marine Biology, natural sciences or related disciplines.",
+    "Practical experience in molecular biological laboratory techniques with focus on metabarcoding.",
+    "A solid understanding of molecular approaches to biodiversity assessment."
+   ],
+   "contact": "Dr. Silke Laakmann",
+   "apply_url": "https://uol.de/fileadmin/dism/Datenschutzerklaerungen/BBP/DSE-BBP_Bewerber_DEU-ENG.pdf?v=1725441797"
+  },
+  "https://uol.de/en/job/research-associate-phd-position-marine-biodiversity-and-taxonomy-of-german-seas-reef-ecosystems-1365": {
+   "tasks": [
+    "Participation in field campaigns in the Baltic Sea and North Sea (2027 and 2028).",
+    "Conduct morphological identification and taxonomic assessment of benthic invertebrate communities from reef habitats in the North Sea and Baltic Sea.",
+    "Analyse samples collected from natural reef substrates, settlement plates and Autonomous Reef Monitoring Structures (ARMS).",
+    "Compare biodiversity patterns across sampling methods and habitats."
+   ],
+   "requirements": [
+    "Required qualifications",
+    "A University degree (Master or Diploma, not of a university of Applied Sciences) in Marine Biology, natural sciences or related disciplines.",
+    "Strong background in marine benthic ecology and taxonomy.",
+    "Experience in the morphological identification of marine benthic invertebrates."
+   ],
+   "contact": "Dr. Sven Rohde",
+   "apply_url": "https://uol.de/fileadmin/dism/Datenschutzerklaerungen/BBP/DSE-BBP_Bewerber_DEU-ENG.pdf?v=1725441797"
   },
   "https://bazaogloszen.nauka.gov.pl/oferta/asystent-lub-asystentka-1549/": {
+   "tasks": [
+    "DESCRIPTION: Candidate(s) applying for the above-mentioned position must comply with the specific requirements",
+    "in Article 113 of the Law of 20 July 2018, Law on Higher Education and Science (Journal of Laws 2018, item 1668 with later amendments), in the University Statute ( Department VIII Employees of the SGGW).",
+    "Our Requirements",
+    "Master's degree in engineering and engineering, civil engineering, geodesy and transport, or in architecture and urban planning,"
+   ],
+   "requirements": [
+    "application to JM Rector for employment for the aforementioned post,",
+    "a professional CV,",
+    "a copy of the diploma,",
+    "a list of articles published or accepted for printing,"
+   ],
    "email": "bozena_dohojda@sggw.edu.pl"
   },
+  "https://www.uni-koblenz.de/de/karriere/stellen-akademische-mitarbeitende": {
+   "email": "service@uni-koblenz.de",
+   "apply_url": "https://www.uni-koblenz.de/de/studium/bewerbung-und-zulassung/der-weg-ins-studium/fristen-und-termine"
+  },
+  "https://seuelectronica.urv.cat/treballar-a-la-urv/convocatories-pdi/1417/convocatoria-dacces-a-una-placa-de-professorat-agregat-vinculat-a-lhospital-joan-xxiii": {
+   "apply_url": "https://seuelectronica.urv.cat/media/php/convocatories_downloader.php?fileId=9&registreId=1417&folderId=6"
+  },
   "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1407/": {
+   "tasks": [
+    "Working as an Assistant/Addict in the Department of Geoinformatics and Environmental Teledetection.",
+    "Our Requirements",
+    "a doctorate in science and natural sciences in the discipline of Earth science and the environment or related,",
+    "scientific achievements in geoinformation, environmental remote sensing and GeoAI, including the use of artificial intelligence (AI) and machine learning (ML) methods for spatial and remote sensing data analysis"
+   ],
    "email": "wnozigp@umk.pl"
+  },
+  "https://www.arl-net.de/de/content/job-boerse/wissenschaftlicher-mitarbeiterin-urban-data-analyst-hcu-hamburg": {
+   "tasks": [
+    "Conception, development and coding of innovative urban technologies based on AI and geodata methods in an interdisciplinary team",
+    "exploration of diverse topics of urban and land development; Continuation of research and development for the algorithmic determination of urban densification potentials",
+    "Creative collaboration with a practical partner: Idea development and testing of prototypes with specialists:",
+    "Researching the state of science and technology on the use of AI and other innovative methods in the urban environment; Reflection of project results in scientific formats"
+   ],
+   "requirements": [
+    "Requirements",
+    "University degree (master or equivalent) in the field of environment (urban/spatial planning), geography, architecture, real estate, geoinformatics or a comparable field of study",
+    "Proven knowledge of GIS software or IT solutions/programming languages commonly used in the context of digital urban research",
+    "Interested in working with urban data in a scientific environment and in a wide range of application fields"
+   ],
+   "email": "HCU-bewerbung@vw.hcu-hamburg.de"
+  },
+  "https://www.rwth-aachen.de/go/id/kbag/file/V000011787/": {
+   "tasks": [
+    "Enzyme Engineering for the depolymerisation of synthetic polymers (such as PUR) and for the recycling of industrial wastewater",
+    "Development and optimisation of enzymatic processes for recycling and biodegradation processes",
+    "Characterisation of polymer degradation products (monomers, oligomers)",
+    "Performing computer-aided enzyme simulations to find relevant structural motifs"
+   ],
+   "requirements": [
+    "Successfully completed university degree (master or comparable) and doctorate in the field of biotechnology or a related discipline",
+    "Sound knowledge in the field of molecular biology, enzymology, protein engineering (especially in the field of enzymes) and biocatalysis",
+    "Basic knowledge in polymer chemistry or polymer chemistry is desirable. a basic chemical/materials understanding for technical plastics",
+    "Knowledge of computational protein modelling and molecular dynamics is desirable"
+   ],
+   "contact": "Dr. Nursen",
+   "apply_url": "https://www.rwth-aachen.de/bewerbung/dsgvo-information"
+  },
+  "https://www.fh-erfurt.de/stellenangebote/wissenschaftliche-r-mitarbeiter-in-im-forschungsprojekt-dritte-orte-isp-job-id-27-2026-bite-7322042723d0": {
+   "apply_url": "https://jobs.fh-erfurt.de/de/jobposting/7322042723d0d4167827f72ffcef883d160478030/apply"
   },
   "https://jobs.rptu.de/jobposting/79f9c9cc921322ec270d7059b165f001a5d3219e0": {
    "contact": "Prof. Dr. Dirk Felzmann",
    "email": "dirk.felzmann@rptu.de"
   },
-  "https://www.uni-trier.de/fileadmin/organisation/ABT3/Stellen_WissMitarbeiter/a65_66_26_Psych_Psychotherapeuten_als_WissMA_FB_I_Prof._Meinlschmidt.pdf": {
-   "contact": "Prof. Dr. Gunther Meinlschmidt Tel",
-   "email": "sekr-kppmv@uni-trier.de"
+  "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1526/": {
+   "tasks": [
+    "The Faculty of Architecture is looking for a candidate for the position of research and teaching assistant in the Department of Architectural and Constructive Design, in the field of scientific discipline, architecture and urban planning. A person with...",
+    "Period of employment and remuneration: 2 years (fixed-term employment contract with possibility of extension. Employment in accordance with the provisions of the Labour Code, the Law on Higher Education and Science, OJ of 2023, item 742 ...",
+    "Our Requirements",
+    "The competition is open to candidates who meet the conditions laid down in the Act of 20 July 2018. – Law on Higher Education and Science (Journal of Laws of 2023, item 742 as amended) and the Statute of the Technical University of Wrocław..."
+   ],
+   "email": "praca.w1@pwr.edu.pl"
   },
-  "https://www.arl-net.de/de/content/job-boerse/wissenschaftlicher-mitarbeiterin-urban-data-analyst-hcu-hamburg": {
-   "email": "HCU-bewerbung@vw.hcu-hamburg.de"
-  },
-  "https://www.jobs.tu-berlin.de/en/job-postings/208916": {
-   "contact": "Prof. Dr. Berganski Bewerben",
-   "email": "ifa-gd@architektur.tu-berlin.de"
+  "https://eud.is.cvut.cz/pub/deska/36000002/ifis/5727?nazev=&cislo_jednaci=&datum_od=&datum_do=&text=&pozice=0&pocet=25&trideni=": {
+   "requirements": [
+    "duly completed",
+    "doctoral studies",
+    "focusing on environmental or energy technology",
+    "field min 10 years"
+   ],
+   "email": "EMAIL@FSV.CVUT.CZ"
   },
   "https://www.jobs.tu-berlin.de/en/job-postings/208977": {
    "requirements": [
@@ -81,42 +203,60 @@
    "contact": "Prof. Dr",
    "email": "bewerbung@ags.tu-berlin.de"
   },
-  "https://talenthub.upc.edu/en/jobs/r1/r1-jobs/contracte-predoctoral-en-ia-i-visio-per-computador-per-a-ecosistemes-marins-codi-blueocean_dc5/contracte-predoctoral-en-ia-i-visio-per-computador-per-a-ecosistemes-marins-codi-blueocean_dc5": {
+  "https://www.verw.tu-dresden.de/StellAus/stelle.asp?id=13103&lang=en&style=cms2": {
    "tasks": [
-    "PROFESSIONAL PROFILE",
-    "OTHER INFORMATION OF INTEREST",
-    "Servei de Personal BlueOcean DC5"
+    "know. Research and teaching activities in the field of heat supply with a particular focus on the energy evaluation of heat networks and their transformation paths",
+    "Supervision and evaluation of student project and final theses",
+    "Acquisition of third-party funded projects",
+    "Participation in the academic self-management of the university"
    ],
    "requirements": [
-    "To be admitted, candidates must:",
-    "Meet the requirements for access to the doctorate set out in article 6 of Royal Decree 99/2011, of January 28."
+    "know. Graduate degree in engineering or industrial engineering or physics or proven comparable education",
+    "Experience in research and teaching in the fields of heat supply with a special focus on district heating",
+    "Own initiative and independent work",
+    "Deepened interest in innovative energy system technology"
    ],
-   "email": "personalinvestigador.sp@upc.edu"
+   "email": "gewv@tu-dresden.de"
   },
-  "https://jobs.isglobal.org/jobs/8888362-predoctoral-researcher-in-migrant-health-and-infectious-disease-epidemiology": {
+  "https://www.arl-net.de/de/content/job-boerse/wissenschaftlicher-mitarbeiterin-mwd-e-13-tv-l-100-stadt-und-regionalforschung": {
+   "contact": "Prof. Dr. Alexander Follmann",
+   "email": "governance@uni-trier.de"
+  },
+  "https://www.uni-trier.de/fileadmin/organisation/ABT3/Stellen_WissMitarbeiter/a58_26_WissMA_FB_VI_Geographie.pdf": {
+   "contact": "Prof. Dr. Alexander Follmann",
+   "email": "governance@uni-trier.de"
+  },
+  "https://www.rwth-aachen.de/go/id/kbag/file/V000011733/": {
    "tasks": [
-    "Contribute to the design, implementation and analysis of LUMIVAX research activities, ensuring high-quality epidemiological evidence on immunity gaps, diagnostic performance and vaccination access among migrant populatio…",
-    "SPECIFIC DUTIES",
-    "Support coordination of multicentre study activities, recruitment monitoring, data collection and collaboration with clinical and laboratory teams.",
-    "Support the overall management and coordination of the LUMIVAX project, including monitoring project timelines, milestones and deliverables, coordinating activities across participating research centres and stakeholders,…"
+    "Design and implementation of an LCSA for the production, use and processing of PEMEL",
+    "Holistic, comparative and prospective evaluation of circulatory strategies",
+    "Close cooperation with project partners to integrate real production and recycling data",
+    "Methodological further development of the LCSA for circular economy approaches in electrolysis"
    ],
    "requirements": [
-    "Problem resolution.",
-    "Learning capacity.",
-    "Previous experience in project management.",
-    "Motivated researcher capable of setting and meeting deadlines and delivering research outputs to the required standard"
-   ]
-  },
-  "https://www.bc3research.org/en/job_offer/postdoctoral-researcher-for-afri-can-project/": {
-   "tasks": [
-    "The Postdoctoral Researcher will play a key supporting role to the coordination and technical supervision of the project, working under the supervision of the Principal Investigator Prof. Unai Pascual and Ferdinando Vill…"
+    "You have successfully completed a scientific university degree (master or comparable) of an engineering or natural science degree course (e.g. mechanical engineering, environmental engineering, Verfahrenstec) ...",
+    "You have an interest or initial experience in the fields of hydrogen and electrolysis technologies, circular economy, recycling or criticality of raw materials.",
+    "They bring with them interest or initial experience in LCA and practical experience/interest in common software and databases.",
+    "You have an interest or initial experience in the holistic sustainability assessment (Life Cycle Sustainability Assessment)."
    ],
-   "contact": "Prof. Unai Pascual",
-   "email": "unai.pascual@bc3research.org"
+   "apply_url": "https://www.rwth-aachen.de/bewerbung/dsgvo-information"
   },
-  "https://jobs.rptu.de/jobposting/de8b3b6d39e5ef87e96482e4f669c82a6f6fb3f50": {
-   "contact": "Prof. Dr. Seth Flaxman",
-   "email": "seth.flaxman@rptu.de"
+  "https://www.recercaitransferencia.udl.cat/export/sites/Recerca/ca/.galleries/Gestio-Ajuts/20261202_Convocatoria_34_2026_REC.pdf": {
+   "tasks": [
+    "Ecophysiological characterization of mycotoxygenic fungi isolated from oats.",
+    "Studies of adapting toxigenic strains to climate change.",
+    "Studies of fungal interaction.",
+    "Validation of methods of analysis of mycotoxins."
+   ],
+   "requirements": [
+    "Be in possession of the official doctoral degree, or approved to those of an official character in Spain or recognized in our",
+    "country, according to current regulations. Titles will be accepted with the apostille of The Hague.",
+    "Requests"
+   ],
+   "email": "sg@udl.cat"
+  },
+  "https://seuelectronica.urv.cat/treballar-a-la-urv/convocatories-pdi/1413/convocatoria-dacces-a-una-placa-de-professorat-agregat-vinculat-a-linstitut-pere-mata-de-reus": {
+   "apply_url": "https://seuelectronica.urv.cat/media/php/convocatories_downloader.php?fileId=9&registreId=1413&folderId=6"
   }
  }
 }

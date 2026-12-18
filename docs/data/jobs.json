@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T16:35:16+00:00",
+ "generated": "2026-12-18T16:50:35+00:00",
  "profiles": [
   {
    "id": "A",
@@ -13,8 +13,80 @@
   }
  ],
  "threshold": 60,
- "count": 23,
+ "count": 32,
  "items": [
+  {
+   "id": "a8ca94b265c8",
+   "title": "Resolució de la Universitat de Lleida, per la qual es convoca concurs de mèrits i capacitats per formalitzar un contracte laboral indefinit sota la modalitat de Contracte d’Activitats Cientificotècniques, regulat a l’art",
+   "url": "https://www.recercaitransferencia.udl.cat/export/sites/Recerca/ca/.galleries/Gestio-Ajuts/20261202_Convocatoria_34_2026_REC.pdf",
+   "institution": "University of Lleida",
+   "inst_id": "udl",
+   "region": "Catalonia",
+   "city": "Lleida",
+   "country": "ES",
+   "match": {
+    "A": 0,
+    "B": 0
+   },
+   "topics": [
+    "Physical geography, climate & cartography"
+   ],
+   "field": [
+    "geography"
+   ],
+   "strength": {
+    "physical_geo": 1.0
+   },
+   "stage": "R2",
+   "inst_type": "public",
+   "sector": "academic",
+   "level": "postdoc",
+   "fields": [],
+   "deadline": "2027-12-31",
+   "deadline_estimated": false,
+   "kind": "position",
+   "note": null,
+   "programme": null,
+   "source_page": "https://www.recercaitransferencia.udl.cat/ca/convocatories/contractes-postdoctorals/",
+   "first_seen": "2026-12-18",
+   "title_en": "Resolution of the University of Lleida, calling for merits and capabilities to formalize an indefinite employment contract under the modality of Scientific-technical Activities Contract, regulated in art"
+  },
+  {
+   "id": "764aeedebc78",
+   "title": "Resolució de la Universitat de Lleida, per la qual es convoca concurs de mèrits i capacitats per formalitzar un contracte laboral indefinit sota la modalitat d’activitats cientificotècniques, regulat a l’article 23 bis d",
+   "url": "https://www.recercaitransferencia.udl.cat/export/sites/Recerca/ca/.galleries/Gestio-Ajuts/20261204_Convocatoria_35_2026_REC.pdf",
+   "institution": "University of Lleida",
+   "inst_id": "udl",
+   "region": "Catalonia",
+   "city": "Lleida",
+   "country": "ES",
+   "match": {
+    "A": 25,
+    "B": 38
+   },
+   "topics": [
+    "Citizen participation & co-design"
+   ],
+   "field": [
+    "urbanism"
+   ],
+   "strength": {
+    "participation": 1.0
+   },
+   "stage": "R2",
+   "inst_type": "public",
+   "sector": "academic",
+   "level": "postdoc",
+   "fields": [],
+   "deadline": "2027-07-31",
+   "deadline_estimated": false,
+   "kind": "position",
+   "note": null,
+   "programme": null,
+   "source_page": "https://www.recercaitransferencia.udl.cat/ca/convocatories/contractes-postdoctorals/",
+   "first_seen": "2026-12-18",
+   "title_en": "Resolution of the University of Lleida, calling for merits and capabilities to formalize an indefinite employment contract under the modality of scientific-technical activities, regulated in Article 23 bis d"
+  },
   {
    "id": "7a6aac169f12",
    "title": "MSCA 2027 call",
@@ -26,6 +98,7 @@
    "country": "DE",
    "match": null,
    "topics": [],
+   "field": [],
    "strength": {},
    "stage": null,
    "inst_type": "public",
@@ -62,6 +135,9 @@
    "topics": [
     "Urban & spatial planning"
    ],
+   "field": [
+    "urbanism"
+   ],
    "strength": {
     "urban_planning": 1.0
    },
@@ -80,7 +156,7 @@
    "programme": null,
    "source_page": "rss:https://bazaogloszen.nauka.gov.pl/?feed=job_feed&posts_per_page=60&search_keywords=urbanistyka",
    "first_seen": "2026-12-18",
-   "title_en": "Asystent lub asystentka – OPIS: Kandydat (-tka) ubiegający (-a) się o ww."
+   "title_en": "Assistant or assistant – DESCRIPTION: Candidate(s) applying for the above mentioned"
   },
   {
    "id": "4e9720b4f555",
@@ -98,6 +174,10 @@
    "topics": [
     "Landscape & landscape planning",
     "Urban & spatial planning"
+   ],
+   "field": [
+    "urbanism",
+    "geography"
    ],
    "strength": {
     "landscape": 1.0,
@@ -120,7 +200,7 @@
    "programme": null,
    "source_page": "https://eud.is.cvut.cz/pub/deska/36000002/ifis/",
    "first_seen": "2026-12-18",
-   "title_en": "Výběrové řízení / Recruitment procedure - OA ateliéru ZKN / Assistant Professor of BLD studio"
+   "title_en": "Selection procedure / Recruitment procedure - OA studio ZKN / Assistant Professor of BLD studio"
   },
   {
    "id": "27e14f0687d2",
@@ -135,8 +215,15 @@
     "A": 0,
     "B": 0
    },
-   "topics": [],
-   "strength": {},
+   "topics": [
+    "Architecture & architectural design"
+   ],
+   "field": [
+    "architecture"
+   ],
+   "strength": {
+    "architecture": 1.0
+   },
    "stage": "R1",
    "inst_type": "public",
    "sector": "academic",
@@ -154,6 +241,45 @@
    "title_en": "Research assistant - 1st qualification period (PhD candidate)"
   },
   {
+   "id": "25453931d703",
+   "title": "Wissenschaftliche/r Mitarbeiter/in (w/m/d) - Postdoktorand/in für ein BMFTR-gefördertes Projekt in Kooperation mit der Covestro Deutschland AG [V000011787]",
+   "url": "https://www.rwth-aachen.de/go/id/kbag/file/V000011787/",
+   "institution": "RWTH Aachen University",
+   "inst_id": "de-rwth",
+   "region": "North Rhine-Westphalia",
+   "city": "Aachen",
+   "country": "DE",
+   "match": {
+    "A": 31,
+    "B": 12
+   },
+   "topics": [
+    "Sustainable mobility & accessibility"
+   ],
+   "field": [
+    "urbanism"
+   ],
+   "strength": {
+    "digital_ai": 0.5,
+    "mobility": 1.0
+   },
+   "stage": "R2",
+   "inst_type": "public",
+   "sector": "academic",
+   "level": "postdoc",
+   "fields": [
+    "Mobility & transport"
+   ],
+   "deadline": "2027-01-15",
+   "deadline_estimated": false,
+   "kind": "position",
+   "note": null,
+   "programme": null,
+   "source_page": "https://www.rwth-aachen.de/stellenangebote",
+   "first_seen": "2026-12-18",
+   "title_en": "Research associate (f/m/d) - postdoctoral researcher for a BMFTR-funded project in cooperation with Covestro Deutschland AG [V000011787]"
+  },
+  {
    "id": "75a36b116c62",
    "title": "Wissenschaftliche*r Mitarbeiter*in (m|w|d)",
    "url": "https://karriere.uni-weimar.de/jobposting/d48d65e0ad0b09797f2104502c12b526899ecce40",
@@ -166,9 +292,15 @@
     "A": 12,
     "B": 0
    },
-   "topics": [],
+   "topics": [
+    "Architecture & architectural design"
+   ],
+   "field": [
+    "architecture"
+   ],
    "strength": {
-    "green_health": 0.5
+    "green_health": 0.5,
+    "architecture": 1.0
    },
    "stage": "R1",
    "inst_type": "public",
@@ -188,117 +320,420 @@
    "title_en": "Research associate (m/f/d)"
   },
   {
-   "id": "35805d3cc40c",
-   "title": "Predoctoral contract in AI and computer vision for marine ecosystems. Code BlueOcean_DC5",
-   "url": "https://talenthub.upc.edu/en/jobs/r1/r1-jobs/contracte-predoctoral-en-ia-i-visio-per-computador-per-a-ecosistemes-marins-codi-blueocean_dc5/contracte-predoctoral-en-ia-i-visio-per-computador-per-a-ecosistemes-marins-codi-blueocean_dc5",
-   "institution": "Polytechnic University of Catalonia (UPC)",
-   "inst_id": "upc",
-   "region": "Catalonia",
-   "city": "Barcelona",
-   "country": "ES",
+   "id": "3e6f8cdaade1",
+   "title": "Wissenschaftliche*r Mitarbeiter*in (m/w/d) E 13 TV-L, 100%, Stadt- und Regionalforschung",
+   "url": "https://www.arl-net.de/de/content/job-boerse/wissenschaftlicher-mitarbeiterin-mwd-e-13-tv-l-100-stadt-und-regionalforschung",
+   "institution": "ARL – Academy for Territorial Development in the Leibniz Association",
+   "inst_id": "de-arl",
+   "region": "Lower Saxony",
+   "city": "Hannover",
+   "country": "DE",
    "match": {
-    "A": 75,
-    "B": 50
+    "A": 44,
+    "B": 44
    },
    "topics": [
-    "GIS, remote sensing & spatial analysis",
-    "Digital planning tools & AI",
-    "Surveys & mixed methods"
+    "Urban governance & policy",
+    "Geography"
+   ],
+   "field": [
+    "urbanism",
+    "geography"
    ],
    "strength": {
-    "green_health": 0.5,
-    "gis_rs": 1.0,
-    "digital_ai": 1.0,
-    "survey_methods": 1.0
+    "governance": 1.0,
+    "survey_methods": 0.5,
+    "geography": 1.0
    },
-   "stage": "R1",
-   "inst_type": "public",
+   "stage": "R2",
+   "inst_type": "research",
    "sector": "academic",
-   "level": "phd",
-   "fields": [],
-   "deadline": "2027-01-07",
+   "level": "postdoc",
+   "fields": [
+    "Geography"
+   ],
+   "deadline": "2027-01-12",
    "deadline_estimated": false,
    "kind": "position",
    "note": null,
    "programme": null,
-   "source_page": "https://talenthub.upc.edu/en/jobs/r1/r1-jobs/r1-jobs",
+   "source_page": "https://www.arl-net.de/de/content/job-boerse",
    "first_seen": "2026-12-18",
-   "title_en": "Predoctoral contract in AI and computer vision for marine ecosystems. Code BlueOcean_DC5"
+   "title_en": "Research associate (m/f/d) E 13 TV-L, 100%, Urban and Regional Research"
   },
   {
-   "id": "0447ceda9b04",
-   "title": "Psychologische*r Psychotherapeut*in als Wissenschaftliche*r Mitarbeiter*in (m/w/d) (E 14 TV-L, im Stellenumfang von 50%, ab 19.02.2027 als Mutterschutzvertretung (14 Wochen), evtl. gefolgt von einjähriger Elternzeitvertr",
-   "url": "https://www.uni-trier.de/fileadmin/organisation/ABT3/Stellen_WissMitarbeiter/a65_66_26_Psych_Psychotherapeuten_als_WissMA_FB_I_Prof._Meinlschmidt.pdf",
-   "institution": "Trier University",
-   "inst_id": "de-trier",
-   "region": "Rhineland-Palatinate",
-   "city": "Trier",
-   "country": "DE",
+   "id": "69daed3957a9",
+   "title": "Výběrové řízení na pozice akademických pracovníků",
+   "url": "https://eud.is.cvut.cz/pub/deska/36000002/ifis/5727?nazev=&cislo_jednaci=&datum_od=&datum_do=&text=&pozice=0&pocet=25&trideni=",
+   "institution": "Czech Technical University in Prague",
+   "inst_id": "cz-cvut",
+   "region": "Prague",
+   "city": "Prague",
+   "country": "CZ",
    "match": {
-    "A": 75,
-    "B": 62
+    "A": 38,
+    "B": 0
    },
    "topics": [
-    "Participatory GIS (PPGIS)",
-    "Urban green space, health & wellbeing",
-    "Digital planning tools & AI"
+    "Landscape & landscape planning"
+   ],
+   "field": [
+    "geography"
    ],
    "strength": {
-    "ppgis": 1.0,
-    "green_health": 1.0,
-    "digital_ai": 1.0
+    "landscape": 1.0
+   },
+   "stage": "R2",
+   "inst_type": "public",
+   "sector": "academic",
+   "level": "postdoc",
+   "fields": [
+    "Landscape"
+   ],
+   "deadline": "2027-01-05",
+   "deadline_estimated": false,
+   "kind": "position",
+   "note": null,
+   "programme": null,
+   "source_page": "https://eud.is.cvut.cz/pub/deska/36000002/ifis/",
+   "first_seen": "2026-12-18",
+   "title_en": "Selection procedure for academic staff positions"
+  },
+  {
+   "id": "83b11a686c91",
+   "title": "Wiss. Mitarbeiter*in (d/m/w) - 50 % Arbeitszeit",
+   "url": "https://www.jobs.tu-berlin.de/en/job-postings/209136",
+   "institution": "Technical University of Berlin (TU Berlin)",
+   "inst_id": "de-tub",
+   "region": "Berlin",
+   "city": "Berlin",
+   "country": "DE",
+   "match": {
+    "A": 38,
+    "B": 12
+   },
+   "topics": [
+    "GIS, remote sensing & spatial analysis"
+   ],
+   "field": [
+    "geography"
+   ],
+   "strength": {
+    "gis_rs": 1.0
+   },
+   "stage": "R1",
+   "inst_type": "public",
+   "sector": "academic",
+   "level": "research",
+   "fields": [
+    "GIS & remote sensing"
+   ],
+   "deadline": "2027-01-03",
+   "deadline_estimated": false,
+   "kind": "position",
+   "note": null,
+   "programme": null,
+   "source_page": "https://jobs.tu-berlin.de/en",
+   "first_seen": "2026-12-18",
+   "title_en": "Research associate (d/m/f) - 50% working time"
+  },
+  {
+   "id": "cdc284d89c23",
+   "title": "wiss. Mitarbeiterin bzw. Mitarbeiter / Doktorandin bzw. Doktorand / Postdoc (m/w/d)",
+   "url": "https://www.verw.tu-dresden.de/StellAus/stelle.asp?id=13103&lang=en&style=cms2",
+   "institution": "TU Dresden",
+   "inst_id": "de-tud",
+   "region": "Saxony",
+   "city": "Dresden",
+   "country": "DE",
+   "match": {
+    "A": 0,
+    "B": 0
+   },
+   "topics": [
+    "Sustainable building & construction"
+   ],
+   "field": [
+    "architecture"
+   ],
+   "strength": {
+    "sustainable_building": 1.0
    },
    "stage": "R2",
    "inst_type": "public",
    "sector": "academic",
    "level": "postdoc",
    "fields": [],
-   "deadline": "2027-01-04",
+   "deadline": "2027-01-03",
    "deadline_estimated": false,
    "kind": "position",
    "note": null,
    "programme": null,
-   "source_page": "https://www.uni-trier.de/universitaet/verwaltung/abteilung-iii-personal/jobs",
+   "source_page": "https://tu-dresden.de/tu-dresden/arbeiten-an-der-tud/stellenangebote/stellenangebote?kat=2&style=cms",
    "first_seen": "2026-12-18",
-   "title_en": "Psychological psychotherapist as research associate (E 14 TV-L, 50%, maternity cover from 19 Feb 2027)"
+   "title_en": "Research associate / doctoral student / postdoc (m/f/d)"
   },
   {
-   "id": "0163f8161b57",
-   "title": "Predoctoral Researcher in Migrant Health and In... Barcelona",
-   "url": "https://jobs.isglobal.org/jobs/8888362-predoctoral-researcher-in-migrant-health-and-infectious-disease-epidemiology",
-   "institution": "Barcelona Institute for Global Health (ISGlobal)",
-   "inst_id": "isglobal",
-   "region": "Catalonia",
-   "city": "Barcelona",
-   "country": "ES",
+   "id": "04f646528c3f",
+   "title": "Stellen für akademische/wissenschaftliche Mitarbeitende",
+   "url": "https://www.uni-koblenz.de/de/karriere/stellen-akademische-mitarbeitende",
+   "institution": "University of Koblenz",
+   "inst_id": "de-koblenz",
+   "region": "Rhineland-Palatinate",
+   "city": "Koblenz",
+   "country": "DE",
    "match": {
-    "A": 50,
-    "B": 62
+    "A": 38,
+    "B": 0
    },
    "topics": [
-    "Citizen participation & co-design",
-    "Surveys & mixed methods",
-    "Global South & comparative studies"
+    "Geography"
+   ],
+   "field": [
+    "geography"
    ],
    "strength": {
-    "participation": 1.0,
-    "green_health": 0.5,
-    "survey_methods": 1.0,
-    "global_south": 1.0
+    "geography": 1.0
+   },
+   "stage": "R2",
+   "inst_type": "public",
+   "sector": "academic",
+   "level": "postdoc",
+   "fields": [
+    "Geography"
+   ],
+   "deadline": "2027-01-03",
+   "deadline_estimated": false,
+   "kind": "position",
+   "note": null,
+   "programme": null,
+   "source_page": "https://www.uni-koblenz.de/de/karriere",
+   "first_seen": "2026-12-18",
+   "title_en": "Jobs for academic/scientific staff"
+  },
+  {
+   "id": "12e06c34d4d7",
+   "title": "Concurs públic de convocatòria de 2 places de cossos docents en la categoria de Titulars d'Universitat per al departament de Ciències Mèdiques Bàsiques",
+   "url": "https://seuelectronica.urv.cat/treballar-a-la-urv/convocatories-pdi/1418/concurs-public-de-convocatoria-de-2-places-de-cossos-docents-en-la-categoria-de-titulars-duniversitat-per-al-departament-de-ciencies-mediques-basiques",
+   "institution": "Rovira i Virgili University",
+   "inst_id": "urv",
+   "region": "Catalonia",
+   "city": "Tarragona",
+   "country": "ES",
+   "match": {
+    "A": 25,
+    "B": 38
+   },
+   "topics": [
+    "Citizen participation & co-design"
+   ],
+   "field": [
+    "urbanism"
+   ],
+   "strength": {
+    "participation": 1.0
    },
    "stage": "R1",
-   "inst_type": "research",
+   "inst_type": "public",
    "sector": "academic",
    "level": "phd",
    "fields": [],
-   "deadline": "2026-12-29",
+   "deadline": "2026-12-31",
+   "deadline_estimated": true,
+   "kind": "position",
+   "note": null,
+   "programme": null,
+   "source_page": "https://seuelectronica.urv.cat/treballar-a-la-urv/convocatories-pdi/",
+   "first_seen": "2026-12-18",
+   "title_en": "Public competition to call for 2 places of teaching bodies in the category of University Holders for the Department of Basic Medical Sciences"
+  },
+  {
+   "id": "cec8545f77c7",
+   "title": "Wissenschaftliche/r Mitarbeiter/in Ganzheitliche Nachhaltigkeitsbewertung (LCSA) für Wasserstoffproduktion (w/m/d) [V000011733]",
+   "url": "https://www.rwth-aachen.de/go/id/kbag/file/V000011733/",
+   "institution": "RWTH Aachen University",
+   "inst_id": "de-rwth",
+   "region": "North Rhine-Westphalia",
+   "city": "Aachen",
+   "country": "DE",
+   "match": {
+    "A": 25,
+    "B": 0
+   },
+   "topics": [
+    "Sustainable mobility & accessibility"
+   ],
+   "field": [
+    "urbanism"
+   ],
+   "strength": {
+    "mobility": 1.0
+   },
+   "stage": "R1",
+   "inst_type": "public",
+   "sector": "academic",
+   "level": "phd",
+   "fields": [
+    "Mobility & transport"
+   ],
+   "deadline": "2026-12-31",
    "deadline_estimated": false,
    "kind": "position",
    "note": null,
    "programme": null,
-   "source_page": "https://jobs.isglobal.org/",
+   "source_page": "https://www.rwth-aachen.de/stellenangebote",
    "first_seen": "2026-12-18",
-   "title_en": "Predoctoral Researcher in Migrant Health and In... Barcelona"
+   "title_en": "Research associate Holistic Sustainability Assessment (LCSA) for hydrogen production (w/m/d) [V000011733]"
+  },
+  {
+   "id": "92f8e660bceb",
+   "title": "Research Associate (PhD Position) – Molecular Marine Biodiversity of German Seas Reef Ecosystems",
+   "url": "https://uol.de/en/job/research-associate-phd-position-molecular-marine-biodiversity-of-german-seas-reef-ecosystems-1364",
+   "institution": "University of Oldenburg",
+   "inst_id": "de-oldenburg",
+   "region": "Lower Saxony",
+   "city": "Oldenburg",
+   "country": "DE",
+   "match": {
+    "A": 31,
+    "B": 44
+   },
+   "topics": [
+    "Citizen participation & co-design"
+   ],
+   "field": [
+    "urbanism"
+   ],
+   "strength": {
+    "participation": 1.0,
+    "survey_methods": 0.5
+   },
+   "stage": "R1",
+   "inst_type": "public",
+   "sector": "academic",
+   "level": "phd",
+   "fields": [],
+   "deadline": "2026-12-30",
+   "deadline_estimated": false,
+   "kind": "position",
+   "note": null,
+   "programme": null,
+   "source_page": "https://uol.de/jobs",
+   "first_seen": "2026-12-18",
+   "title_en": "Research Associate (PhD Position) – Molecular Marine Biodiversity of German Seas Reef Ecosystems"
+  },
+  {
+   "id": "0f882a4ae7c0",
+   "title": "Research Associate (PhD Position) – Marine Biodiversity and Taxonomy of German Seas Reef Ecosystems",
+   "url": "https://uol.de/en/job/research-associate-phd-position-marine-biodiversity-and-taxonomy-of-german-seas-reef-ecosystems-1365",
+   "institution": "University of Oldenburg",
+   "inst_id": "de-oldenburg",
+   "region": "Lower Saxony",
+   "city": "Oldenburg",
+   "country": "DE",
+   "match": {
+    "A": 31,
+    "B": 44
+   },
+   "topics": [
+    "Citizen participation & co-design"
+   ],
+   "field": [
+    "urbanism"
+   ],
+   "strength": {
+    "participation": 1.0,
+    "survey_methods": 0.5
+   },
+   "stage": "R1",
+   "inst_type": "public",
+   "sector": "academic",
+   "level": "phd",
+   "fields": [],
+   "deadline": "2026-12-30",
+   "deadline_estimated": false,
+   "kind": "position",
+   "note": null,
+   "programme": null,
+   "source_page": "https://uol.de/jobs",
+   "first_seen": "2026-12-18",
+   "title_en": "Research Associate (PhD Position) – Marine Biodiversity and Taxonomy of German Seas Reef Ecosystems"
+  },
+  {
+   "id": "ace923ed4a5e",
+   "title": "Convocatòria d'accés a una plaça de professorat agregat vinculat a l'Institut Pere Mata de Reus",
+   "url": "https://seuelectronica.urv.cat/treballar-a-la-urv/convocatories-pdi/1413/convocatoria-dacces-a-una-placa-de-professorat-agregat-vinculat-a-linstitut-pere-mata-de-reus",
+   "institution": "Rovira i Virgili University",
+   "inst_id": "urv",
+   "region": "Catalonia",
+   "city": "Tarragona",
+   "country": "ES",
+   "match": {
+    "A": 25,
+    "B": 38
+   },
+   "topics": [
+    "Citizen participation & co-design"
+   ],
+   "field": [
+    "urbanism"
+   ],
+   "strength": {
+    "participation": 1.0
+   },
+   "stage": "R1",
+   "inst_type": "public",
+   "sector": "academic",
+   "level": "phd",
+   "fields": [],
+   "deadline": "2026-12-28",
+   "deadline_estimated": true,
+   "kind": "position",
+   "note": null,
+   "programme": null,
+   "source_page": "https://seuelectronica.urv.cat/treballar-a-la-urv/convocatories-pdi/",
+   "first_seen": "2026-12-18",
+   "title_en": "Call for access to an attached faculty position linked to the Pere Mata Institute of Reus"
+  },
+  {
+   "id": "c1564b53290a",
+   "title": "Abierta Solicitud: 14/12/2026 - 28/12/2026 OFERTA DE CONTRATO DE 3 INVESTIGADOR/A Y 5 TÉCNICOS/AS DE APOYO A LA INVESTIGACIÓN PARA LA REALIZACIÓN DE ACTIVIDADES VINCULADAS A LÍNEAS DE INVESTIGACIÓN O DE SERVICIOS CIENTÍFICO-TÉCNICOS (PROYECTOS EUROPEOS). Publicado el 11/12/2026",
+   "url": "https://www.uam.es/uam/investigacion/ofertas-empleo/contrato-conjuntadiciembre2026europea",
+   "institution": "Autonomous University of Madrid",
+   "inst_id": "uam",
+   "region": "Madrid",
+   "city": "Madrid",
+   "country": "ES",
+   "match": {
+    "A": 55,
+    "B": 44
+   },
+   "topics": [
+    "Citizen participation & co-design"
+   ],
+   "field": [
+    "urbanism"
+   ],
+   "strength": {
+    "participation": 1.0,
+    "resilience": 0.5,
+    "gis_rs": 0.5
+   },
+   "stage": "R2",
+   "inst_type": "public",
+   "sector": "academic",
+   "level": "research",
+   "fields": [
+    "GIS & remote sensing"
+   ],
+   "deadline": "2026-12-28",
+   "deadline_estimated": false,
+   "kind": "position",
+   "note": null,
+   "programme": null,
+   "source_page": "https://www.uam.es/uam/investigacion/ofertas-empleo",
+   "first_seen": "2026-12-18",
+   "title_en": "Open Application: 14 / 12 / 2026 - 28 / 12 / 2026 3 INVESTIGATE CONTRACT AFFAIRS AND 5 TECHNICAL ASSISTANCE TO INVESTIGATION FOR THE EXECUTION OF INCULATED ACTIVITIES TO INVESTIGATION LINES OR TO CIENTIFIC-TECHNICAL SERVICES (EUROPEAN PROJECTS). Published on 11 / 12 / 2026"
   },
   {
    "id": "a0d854fc459b",
@@ -311,6 +746,7 @@
    "country": "DE",
    "match": null,
    "topics": [],
+   "field": [],
    "strength": {},
    "stage": null,
    "inst_type": "public",
@@ -332,6 +768,42 @@
    "title_en": "MSCA 2026 call"
   },
   {
+   "id": "b93e914a0ba3",
+   "title": "Convocatòria d'accés a una plaça de professorat agregat vinculat a l'Hospital Joan XXIII",
+   "url": "https://seuelectronica.urv.cat/treballar-a-la-urv/convocatories-pdi/1417/convocatoria-dacces-a-una-placa-de-professorat-agregat-vinculat-a-lhospital-joan-xxiii",
+   "institution": "Rovira i Virgili University",
+   "inst_id": "urv",
+   "region": "Catalonia",
+   "city": "Tarragona",
+   "country": "ES",
+   "match": {
+    "A": 25,
+    "B": 38
+   },
+   "topics": [
+    "Citizen participation & co-design"
+   ],
+   "field": [
+    "urbanism"
+   ],
+   "strength": {
+    "participation": 1.0
+   },
+   "stage": "R1",
+   "inst_type": "public",
+   "sector": "academic",
+   "level": "phd",
+   "fields": [],
+   "deadline": "2026-12-18",
+   "deadline_estimated": true,
+   "kind": "position",
+   "note": null,
+   "programme": null,
+   "source_page": "https://seuelectronica.urv.cat/treballar-a-la-urv/convocatories-pdi/",
+   "first_seen": "2026-12-18",
+   "title_en": "Call for access to an attached faculty position linked to the Hospital Joan XXIII"
+  },
+  {
    "id": "4bcf457d97e6",
    "title": "Wiss. Mitarbeiter*in (d/m/w) (PostDoc) zur Qualifizierung",
    "url": "https://www.jobs.tu-berlin.de/en/job-postings/208916",
@@ -344,8 +816,15 @@
     "A": 0,
     "B": 0
    },
-   "topics": [],
-   "strength": {},
+   "topics": [
+    "Architecture & architectural design"
+   ],
+   "field": [
+    "architecture"
+   ],
+   "strength": {
+    "architecture": 1.0
+   },
    "stage": "R2",
    "inst_type": "public",
    "sector": "academic",
@@ -378,6 +857,9 @@
    "topics": [
     "Citizen participation & co-design",
     "Urban & spatial planning"
+   ],
+   "field": [
+    "urbanism"
    ],
    "strength": {
     "participation": 1.0,
@@ -420,6 +902,10 @@
     "Urban governance & policy",
     "Geography"
    ],
+   "field": [
+    "urbanism",
+    "geography"
+   ],
    "strength": {
     "governance": 1.0,
     "survey_methods": 0.5,
@@ -459,6 +945,10 @@
     "Urban & spatial planning",
     "Digital planning tools & AI"
    ],
+   "field": [
+    "urbanism",
+    "geography"
+   ],
    "strength": {
     "participation": 0.5,
     "gis_rs": 1.0,
@@ -483,7 +973,7 @@
    "programme": null,
    "source_page": "https://www.arl-net.de/de/content/job-boerse",
    "first_seen": "2026-12-12",
-   "title_en": "Research associate (Urban Data Analyst), HCU Hamburg"
+   "title_en": "Wissenschaftlicher Mitarbeiter:in (Urban Data Analyst), HCU Hamburg"
   },
   {
    "id": "cc36824ade38",
@@ -501,6 +991,9 @@
    "topics": [
     "Citizen participation & co-design",
     "Urban & spatial planning"
+   ],
+   "field": [
+    "urbanism"
    ],
    "strength": {
     "participation": 1.0,
@@ -539,11 +1032,16 @@
     "B": 6
    },
    "topics": [
-    "Geography"
+    "Geography",
+    "Population, migration & human geography"
+   ],
+   "field": [
+    "geography"
    ],
    "strength": {
     "geography": 1.0,
-    "tourism": 0.5
+    "tourism": 0.5,
+    "population": 1.0
    },
    "stage": "R2",
    "inst_type": "public",
@@ -579,11 +1077,16 @@
     "Ecosystem services & nature-based solutions",
     "GIS, remote sensing & spatial analysis"
    ],
+   "field": [
+    "urbanism",
+    "geography"
+   ],
    "strength": {
     "participation": 1.0,
     "ecosystem_services": 1.0,
     "resilience": 0.5,
     "gis_rs": 1.0,
+    "physical_geo": 1.0,
     "global_south": 1.0
    },
    "stage": "R2",
@@ -604,115 +1107,6 @@
    "title_en": "Postdoctoral Researcher for AFRI-CAN project"
   },
   {
-   "id": "8b4cf4e018f9",
-   "title": "Postdoctoral Researcher (m/f/d) in Computational Statistics for Public Policy and Global Health",
-   "url": "https://jobs.rptu.de/jobposting/de8b3b6d39e5ef87e96482e4f669c82a6f6fb3f50",
-   "institution": "RPTU Kaiserslautern-Landau",
-   "inst_id": "de-rptu",
-   "region": "Rhineland-Palatinate",
-   "city": "Kaiserslautern",
-   "country": "DE",
-   "match": {
-    "A": 55,
-    "B": 69
-   },
-   "topics": [
-    "Urban green space, health & wellbeing",
-    "Urban governance & policy",
-    "Digital planning tools & AI"
-   ],
-   "strength": {
-    "green_health": 1.0,
-    "governance": 1.0,
-    "digital_ai": 1.0,
-    "survey_methods": 0.5,
-    "geography": 0.5
-   },
-   "stage": "R2",
-   "inst_type": "public",
-   "sector": "academic",
-   "level": "postdoc",
-   "fields": [
-    "Geography"
-   ],
-   "deadline": "2026-12-31",
-   "deadline_estimated": false,
-   "kind": "position",
-   "note": null,
-   "programme": null,
-   "source_page": "https://rptu.de/stellenangebote",
-   "first_seen": "2026-12-04",
-   "title_en": "Postdoctoral Researcher (m/f/d) in Computational Statistics for Public Policy and Global Health"
-  },
-  {
-   "id": "7f35b346ec05",
-   "title": "Postdoctoral researcher",
-   "url": "https://www.uni-bonn.de/de/universitaet/arbeiten-an-der-uni/stellenangebote/stellenausschreibungen/postdoctoral-researcher-1",
-   "institution": "University of Bonn",
-   "inst_id": "de-bonn",
-   "region": "North Rhine-Westphalia",
-   "city": "Bonn",
-   "country": "DE",
-   "match": {
-    "A": 31,
-    "B": 0
-   },
-   "topics": [],
-   "strength": {
-    "ecosystem_services": 0.5,
-    "mobility": 0.5
-   },
-   "stage": "R2",
-   "inst_type": "public",
-   "sector": "academic",
-   "level": "postdoc",
-   "fields": [
-    "Landscape",
-    "Mobility & transport"
-   ],
-   "deadline": "2026-12-18",
-   "deadline_estimated": false,
-   "kind": "position",
-   "note": null,
-   "programme": null,
-   "source_page": "https://www.uni-bonn.de/de/universitaet/arbeiten-an-der-uni/stellenangebote",
-   "first_seen": "2026-12-04",
-   "title_en": "Postdoctoral researcher"
-  },
-  {
-   "id": "a2f0ec1a9dc4",
-   "title": "Wissenschaftliche:r Mitarbeiter:in Finanzwissenschaften (VWL) mit quantitativ empirischem Schwerpunkt",
-   "url": "https://www.arl-net.de/de/content/job-boerse/wissenschaftlicher-mitarbeiterin-finanzwissenschaften-vwl-mit-quantitativ",
-   "institution": "ARL – Academy for Territorial Development in the Leibniz Association",
-   "inst_id": "de-arl",
-   "region": "Lower Saxony",
-   "city": "Hannover",
-   "country": "DE",
-   "match": {
-    "A": 12,
-    "B": 0
-   },
-   "topics": [],
-   "strength": {
-    "green_health": 0.5
-   },
-   "stage": "R1",
-   "inst_type": "research",
-   "sector": "academic",
-   "level": "research",
-   "fields": [
-    "Urban planning"
-   ],
-   "deadline": "2027-02-01",
-   "deadline_estimated": false,
-   "kind": "position",
-   "note": null,
-   "programme": null,
-   "source_page": "https://www.arl-net.de/de/content/job-boerse",
-   "first_seen": "2026-12-03",
-   "title_en": "Research associate finance with quantitative empirical focus"
-  },
-  {
    "id": "a6067e5ea858",
    "title": "Adiunkt lub adiunktka – Wydział Architektury poszukuje kandydata/kę na stanowisko adiunkta badawczo – dydaktycznego w Katedrze…",
    "url": "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1526/",
@@ -729,6 +1123,10 @@
     "Landscape & landscape planning",
     "Urban & spatial planning",
     "Housing & housing policy"
+   ],
+   "field": [
+    "urbanism",
+    "geography"
    ],
    "strength": {
     "participation": 0.5,
@@ -773,6 +1171,9 @@
     "Citizen participation & co-design",
     "Housing & housing policy"
    ],
+   "field": [
+    "urbanism"
+   ],
    "strength": {
     "participation": 1.0,
     "housing": 1.0
@@ -808,6 +1209,9 @@
    },
    "topics": [
     "Geography"
+   ],
+   "field": [
+    "geography"
    ],
    "strength": {
     "geography": 1.0
@@ -846,6 +1250,10 @@
     "Urban & spatial planning",
     "Digital planning tools & AI"
    ],
+   "field": [
+    "urbanism",
+    "geography"
+   ],
    "strength": {
     "gis_rs": 1.0,
     "urban_planning": 1.0,
@@ -873,28 +1281,28 @@
   {
    "institution": "ual",
    "url": "https://www.ual.es/investigacion/convocatorias",
-   "checked": "2026-12-18T16:33:23+00:00",
+   "checked": "2026-12-18T16:48:21+00:00",
    "ok": false,
    "error": "SSLError: HTTPSConnectionPool(host='www.ual.es', port=443): Max retries exceeded with url: /investigacion/convocatorias (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED"
   },
   {
    "institution": "ual",
    "url": "https://www.ual.es/universidad/serviciosgenerales/sgi/convocatorias-1/rr-hh/contratos-predoctorales",
-   "checked": "2026-12-18T16:33:23+00:00",
+   "checked": "2026-12-18T16:48:21+00:00",
    "ok": false,
    "error": "SSLError: HTTPSConnectionPool(host='www.ual.es', port=443): Max retries exceeded with url: /universidad/serviciosgenerales/sgi/convocatorias-1/rr-hh/contratos-predoctorales (Caused by SSLError(SSLCert"
   },
   {
    "institution": "ual",
    "url": "https://www.ual.es/universidad/serviciosgenerales/sgi/convocatorias-1/rr-hh/contratos-posdoctorales",
-   "checked": "2026-12-18T16:33:23+00:00",
+   "checked": "2026-12-18T16:48:21+00:00",
    "ok": false,
    "error": "SSLError: HTTPSConnectionPool(host='www.ual.es', port=443): Max retries exceeded with url: /universidad/serviciosgenerales/sgi/convocatorias-1/rr-hh/contratos-posdoctorales (Caused by SSLError(SSLCert"
   },
   {
    "institution": "uca",
    "url": "https://investigacionytransferencia.uca.es/capital-humano-investigador/contratos-predoctorales-en-industria/",
-   "checked": "2026-12-18T16:33:23+00:00",
+   "checked": "2026-12-18T16:48:21+00:00",
    "ok": true,
    "listed": 27,
    "kept": 0,
@@ -903,7 +1311,7 @@
   {
    "institution": "ugr",
    "url": "https://investigacion.ugr.es/recursos-humanos/predoctorales",
-   "checked": "2026-12-18T16:33:23+00:00",
+   "checked": "2026-12-18T16:48:21+00:00",
    "ok": true,
    "listed": 12,
    "kept": 0,
@@ -912,21 +1320,21 @@
   {
    "institution": "uhu",
    "url": "https://www.uhu.es/gestion-investigacion/rrhh/predoctorales",
-   "checked": "2026-12-18T16:33:23+00:00",
+   "checked": "2026-12-18T16:48:21+00:00",
    "ok": false,
    "error": "SSLError: HTTPSConnectionPool(host='www.uhu.es', port=443): Max retries exceeded with url: /gestion-investigacion/rrhh/predoctorales (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_"
   },
   {
    "institution": "uhu",
    "url": "https://www.uhu.es/gestion-investigacion/rrhh/posdoctorales",
-   "checked": "2026-12-18T16:33:23+00:00",
+   "checked": "2026-12-18T16:48:21+00:00",
    "ok": false,
    "error": "SSLError: HTTPSConnectionPool(host='www.uhu.es', port=443): Max retries exceeded with url: /gestion-investigacion/rrhh/posdoctorales (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_"
   },
   {
    "institution": "uma",
    "url": "https://www.uma.es/servicio-de-investigacion/cms/menu/contratos-y-becas/convocatorias-contratos/",
-   "checked": "2026-12-18T16:33:23+00:00",
+   "checked": "2026-12-18T16:48:21+00:00",
    "ok": true,
    "listed": 10,
    "kept": 0,
@@ -935,7 +1343,7 @@
   {
    "institution": "upo",
    "url": "https://www.upo.es/area-investigacion/contratos-predoctorales/",
-   "checked": "2026-12-18T16:33:23+00:00",
+   "checked": "2026-12-18T16:48:21+00:00",
    "ok": true,
    "listed": 44,
    "kept": 0,
@@ -944,7 +1352,7 @@
   {
    "institution": "us",
    "url": "https://www.investigacion.us.es/",
-   "checked": "2026-12-18T16:33:23+00:00",
+   "checked": "2026-12-18T16:48:21+00:00",
    "ok": true,
    "listed": 1,
    "kept": 0,
@@ -953,7 +1361,7 @@
   {
    "institution": "unizar",
    "url": "https://gespi.unizar.es/",
-   "checked": "2026-12-18T16:33:23+00:00",
+   "checked": "2026-12-18T16:48:21+00:00",
    "ok": true,
    "listed": 1,
    "kept": 0,
@@ -962,7 +1370,7 @@
   {
    "institution": "ubu",
    "url": "https://www.ubu.es/trabaja-en-la-ubu",
-   "checked": "2026-12-18T16:33:23+00:00",
+   "checked": "2026-12-18T16:48:21+00:00",
    "ok": true,
    "listed": 13,
    "kept": 0,
@@ -971,7 +1379,7 @@
   {
    "institution": "usal",
    "url": "https://convocatoriasinvestigacion.usal.es/",
-   "checked": "2026-12-18T16:33:23+00:00",
+   "checked": "2026-12-18T16:48:21+00:00",
    "ok": true,
    "listed": 48,
    "kept": 0,
@@ -980,25 +1388,25 @@
   {
    "institution": "ub",
    "url": "https://seu.ub.edu/ofertaPublicaCategoriaPublic/categories",
-   "checked": "2026-12-18T16:33:23+00:00",
+   "checked": "2026-12-18T16:48:21+00:00",
    "ok": true,
    "listed": 29,
    "kept": 0,
-   "details_fetched": 1
+   "details_fetched": 0
   },
   {
    "institution": "upc",
    "url": "https://talenthub.upc.edu/en/jobs/r1/r1-jobs/r1-jobs",
-   "checked": "2026-12-18T16:33:23+00:00",
+   "checked": "2026-12-18T16:48:21+00:00",
    "ok": true,
    "listed": 34,
-   "kept": 1,
+   "kept": 0,
    "details_fetched": 0
   },
   {
    "institution": "upc",
    "url": "https://talenthub.upc.edu/en/jobs/r2/r2-jobs/r2-jobs",
-   "checked": "2026-12-18T16:33:23+00:00",
+   "checked": "2026-12-18T16:48:21+00:00",
    "ok": true,
    "listed": 24,
    "kept": 0,
@@ -1007,7 +1415,7 @@
   {
    "institution": "upf",
    "url": "https://www.upf.edu/web/personal/ofertes-pdi",
-   "checked": "2026-12-18T16:33:25+00:00",
+   "checked": "2026-12-18T16:48:23+00:00",
    "ok": true,
    "listed": 21,
    "kept": 0,
@@ -1016,7 +1424,7 @@
   {
    "institution": "udg",
    "url": "https://www.udg.edu/ca/coneix/treballa-a-la-udg/personal-docent-i-investigador/ofertes-de-treball-temporal",
-   "checked": "2026-12-18T16:33:25+00:00",
+   "checked": "2026-12-18T16:48:24+00:00",
    "ok": true,
    "listed": 12,
    "kept": 0,
@@ -1025,7 +1433,7 @@
   {
    "institution": "udg",
    "url": "https://www.udg.edu/ca/coneix/treballa-a-la-udg/personal-docent-i-investigador/ofertes-de-treball-temporal-post",
-   "checked": "2026-12-18T16:33:25+00:00",
+   "checked": "2026-12-18T16:48:24+00:00",
    "ok": true,
    "listed": 10,
    "kept": 0,
@@ -1034,7 +1442,7 @@
   {
    "institution": "udl",
    "url": "https://www.recercaitransferencia.udl.cat/ca/convocatories/contractes-predoctorals/",
-   "checked": "2026-12-18T16:33:25+00:00",
+   "checked": "2026-12-18T16:48:24+00:00",
    "ok": true,
    "listed": 188,
    "kept": 0,
@@ -1043,25 +1451,25 @@
   {
    "institution": "udl",
    "url": "https://www.recercaitransferencia.udl.cat/ca/convocatories/contractes-postdoctorals/",
-   "checked": "2026-12-18T16:33:25+00:00",
+   "checked": "2026-12-18T16:48:24+00:00",
    "ok": true,
    "listed": 107,
-   "kept": 0,
+   "kept": 2,
    "details_fetched": 0
   },
   {
    "institution": "urv",
    "url": "https://seuelectronica.urv.cat/treballar-a-la-urv/convocatories-pdi/",
-   "checked": "2026-12-18T16:33:26+00:00",
+   "checked": "2026-12-18T16:48:24+00:00",
    "ok": true,
    "listed": 32,
-   "kept": 0,
+   "kept": 3,
    "details_fetched": 0
   },
   {
    "institution": "upv",
    "url": "https://www.upv.es/empleopublico/",
-   "checked": "2026-12-18T16:33:26+00:00",
+   "checked": "2026-12-18T16:48:24+00:00",
    "ok": true,
    "listed": 45,
    "kept": 0,
@@ -1070,7 +1478,7 @@
   {
    "institution": "ua",
    "url": "https://cvnet.cpd.ua.es/AgendaUA/Investigacio",
-   "checked": "2026-12-18T16:33:26+00:00",
+   "checked": "2026-12-18T16:48:25+00:00",
    "ok": true,
    "listed": 52,
    "kept": 0,
@@ -1079,7 +1487,7 @@
   {
    "institution": "uji",
    "url": "https://www.uji.es/serveis/rrhh/base/pi/pii/",
-   "checked": "2026-12-18T16:33:27+00:00",
+   "checked": "2026-12-18T16:48:25+00:00",
    "ok": true,
    "listed": 22,
    "kept": 0,
@@ -1088,7 +1496,7 @@
   {
    "institution": "umh",
    "url": "https://sgi.umh.es/en/",
-   "checked": "2026-12-18T16:33:27+00:00",
+   "checked": "2026-12-18T16:48:25+00:00",
    "ok": true,
    "listed": 20,
    "kept": 0,
@@ -1097,7 +1505,7 @@
   {
    "institution": "uvigo",
    "url": "https://secretaria.uvigo.gal/uv/web/convocatoria/public/categoria/investigar",
-   "checked": "2026-12-18T16:33:27+00:00",
+   "checked": "2026-12-18T16:48:26+00:00",
    "ok": true,
    "listed": 18,
    "kept": 0,
@@ -1106,7 +1514,7 @@
   {
    "institution": "ucm",
    "url": "https://www.ucm.es/pinves",
-   "checked": "2026-12-18T16:33:27+00:00",
+   "checked": "2026-12-18T16:48:26+00:00",
    "ok": true,
    "listed": 18,
    "kept": 0,
@@ -1115,7 +1523,7 @@
   {
    "institution": "ucm",
    "url": "https://www.ucm.es/empleo-ucm",
-   "checked": "2026-12-18T16:33:27+00:00",
+   "checked": "2026-12-18T16:48:26+00:00",
    "ok": true,
    "listed": 16,
    "kept": 0,
@@ -1124,16 +1532,16 @@
   {
    "institution": "uam",
    "url": "https://www.uam.es/uam/investigacion/ofertas-empleo",
-   "checked": "2026-12-18T16:33:27+00:00",
+   "checked": "2026-12-18T16:48:26+00:00",
    "ok": true,
    "listed": 1293,
-   "kept": 0,
+   "kept": 1,
    "details_fetched": 0
   },
   {
    "institution": "uam",
    "url": "https://www.uam.es/uam/investigacion/proyectos-investigacion",
-   "checked": "2026-12-18T16:33:28+00:00",
+   "checked": "2026-12-18T16:48:26+00:00",
    "ok": true,
    "listed": 24,
    "kept": 0,
@@ -1142,7 +1550,7 @@
   {
    "institution": "upm",
    "url": "https://web.upm.es/hrs4r/incorporacion-la-upm",
-   "checked": "2026-12-18T16:33:28+00:00",
+   "checked": "2026-12-18T16:48:28+00:00",
    "ok": true,
    "listed": 10,
    "kept": 0,
@@ -1151,7 +1559,7 @@
   {
    "institution": "upm",
    "url": "https://web.upm.es/hrs4r/",
-   "checked": "2026-12-18T16:33:29+00:00",
+   "checked": "2026-12-18T16:48:29+00:00",
    "ok": true,
    "listed": 12,
    "kept": 0,
@@ -1160,7 +1568,7 @@
   {
    "institution": "uc3m",
    "url": "https://www.uc3m.es/investigacion-apoyopdi/empleo-investigacion-uc3m/otras-ofertas",
-   "checked": "2026-12-18T16:33:29+00:00",
+   "checked": "2026-12-18T16:48:29+00:00",
    "ok": true,
    "listed": 10,
    "kept": 0,
@@ -1169,7 +1577,7 @@
   {
    "institution": "uc3m",
    "url": "https://www.uc3m.es/empleo/inicio",
-   "checked": "2026-12-18T16:33:29+00:00",
+   "checked": "2026-12-18T16:48:29+00:00",
    "ok": true,
    "listed": 1,
    "kept": 0,
@@ -1178,7 +1586,7 @@
   {
    "institution": "urjc",
    "url": "https://www.urjc.es/hrs4r",
-   "checked": "2026-12-18T16:33:29+00:00",
+   "checked": "2026-12-18T16:48:30+00:00",
    "ok": true,
    "listed": 10,
    "kept": 0,
@@ -1187,7 +1595,7 @@
   {
    "institution": "uned",
    "url": "https://www.uned.es/universidad/inicio/investigacion/portal-investigador/becas-ayudas-doctorado.html",
-   "checked": "2026-12-18T16:33:29+00:00",
+   "checked": "2026-12-18T16:48:30+00:00",
    "ok": true,
    "listed": 9,
    "kept": 0,
@@ -1196,7 +1604,7 @@
   {
    "institution": "um",
    "url": "https://www.um.es/web/investigacion/novedades-investigacion",
-   "checked": "2026-12-18T16:33:31+00:00",
+   "checked": "2026-12-18T16:48:30+00:00",
    "ok": true,
    "listed": 264,
    "kept": 0,
@@ -1205,7 +1613,7 @@
   {
    "institution": "upna",
    "url": "https://www.unavarra.es/en/sites/investigacion/como-lo-hacemos/ayudas-y-convocatorias/personal-investigador.html",
-   "checked": "2026-12-18T16:33:31+00:00",
+   "checked": "2026-12-18T16:48:30+00:00",
    "ok": true,
    "listed": 10,
    "kept": 0,
@@ -1214,7 +1622,7 @@
   {
    "institution": "ehu",
    "url": "https://www.ehu.eus/es/web/ikerketaren-kudeaketa",
-   "checked": "2026-12-18T16:33:31+00:00",
+   "checked": "2026-12-18T16:48:30+00:00",
    "ok": true,
    "listed": 6,
    "kept": 0,
@@ -1223,7 +1631,7 @@
   {
    "institution": "uoc",
    "url": "https://selection.uoc.edu/web/offersjob/offers.aspx?y=PP",
-   "checked": "2026-12-18T16:33:31+00:00",
+   "checked": "2026-12-18T16:48:31+00:00",
    "ok": true,
    "listed": 2,
    "kept": 0,
@@ -1232,7 +1640,7 @@
   {
    "institution": "uic",
    "url": "https://www.uic.es/en/university/uic-barcelona/work-us-uic-barcelona/teaching-and-research-staff",
-   "checked": "2026-12-18T16:33:31+00:00",
+   "checked": "2026-12-18T16:48:31+00:00",
    "ok": true,
    "listed": 10,
    "kept": 0,
@@ -1241,7 +1649,7 @@
   {
    "institution": "uvic",
    "url": "https://utalent.uvic.cat/",
-   "checked": "2026-12-18T16:33:31+00:00",
+   "checked": "2026-12-18T16:48:31+00:00",
    "ok": true,
    "listed": 0,
    "kept": 0,
@@ -1250,7 +1658,7 @@
   {
    "institution": "unav",
    "url": "https://www.unav.edu/investigacion/servicios-para-investigadores/atraccion-de-talento",
-   "checked": "2026-12-18T16:33:31+00:00",
+   "checked": "2026-12-18T16:48:31+00:00",
    "ok": true,
    "listed": 9,
    "kept": 0,
@@ -1259,7 +1667,7 @@
   {
    "institution": "mondragon",
    "url": "https://www.mondragon.edu/es/investigacion/ingenieria-tecnologia/ayudas-becas",
-   "checked": "2026-12-18T16:33:34+00:00",
+   "checked": "2026-12-18T16:48:31+00:00",
    "ok": true,
    "listed": 8,
    "kept": 0,
@@ -1268,7 +1676,7 @@
   {
    "institution": "comillas",
    "url": "https://www.comillas.edu/trabaja-con-nosotros/convocatorias-para-el-personal-investigador/",
-   "checked": "2026-12-18T16:33:35+00:00",
+   "checked": "2026-12-18T16:48:32+00:00",
    "ok": true,
    "listed": 0,
    "kept": 0,
@@ -1277,7 +1685,7 @@
   {
    "institution": "uax",
    "url": "https://fundacion.uax.com/investigadores/predoctorales.html",
-   "checked": "2026-12-18T16:33:35+00:00",
+   "checked": "2026-12-18T16:48:32+00:00",
    "ok": true,
    "listed": 6,
    "kept": 0,
@@ -1286,7 +1694,7 @@
   {
    "institution": "uchceu",
    "url": "https://www.uchceu.es/investigacion/convocatorias",
-   "checked": "2026-12-18T16:33:36+00:00",
+   "checked": "2026-12-18T16:48:34+00:00",
    "ok": true,
    "listed": 118,
    "kept": 0,
@@ -1295,7 +1703,7 @@
   {
    "institution": "ucam",
    "url": "https://investigacion.ucam.edu/postdoctorado",
-   "checked": "2026-12-18T16:33:36+00:00",
+   "checked": "2026-12-18T16:48:35+00:00",
    "ok": true,
    "listed": 9,
    "kept": 0,
@@ -1304,16 +1712,16 @@
   {
    "institution": "isglobal",
    "url": "https://jobs.isglobal.org/",
-   "checked": "2026-12-18T16:33:36+00:00",
+   "checked": "2026-12-18T16:48:35+00:00",
    "ok": true,
    "listed": 9,
-   "kept": 1,
+   "kept": 0,
    "details_fetched": 0
   },
   {
    "institution": "irec",
    "url": "https://rrhh.irec.cat/about/work-with-us/job-oportunities/",
-   "checked": "2026-12-18T16:33:37+00:00",
+   "checked": "2026-12-18T16:48:36+00:00",
    "ok": true,
    "listed": 1234,
    "kept": 0,
@@ -1322,7 +1730,7 @@
   {
    "institution": "cimne",
    "url": "https://cimne.com/jobs-fellowships/research-staff/",
-   "checked": "2026-12-18T16:33:37+00:00",
+   "checked": "2026-12-18T16:48:36+00:00",
    "ok": true,
    "listed": 0,
    "kept": 0,
@@ -1331,7 +1739,7 @@
   {
    "institution": "bc3",
    "url": "https://www.bc3research.org/en/careers/job-offers/",
-   "checked": "2026-12-18T16:33:37+00:00",
+   "checked": "2026-12-18T16:48:36+00:00",
    "ok": true,
    "listed": 5,
    "kept": 1,
@@ -1340,7 +1748,7 @@
   {
    "institution": "de-tudo",
    "url": "https://www.tu-dortmund.de/karriere/offene-stellen/",
-   "checked": "2026-12-18T16:33:37+00:00",
+   "checked": "2026-12-18T16:48:37+00:00",
    "ok": true,
    "listed": 7,
    "kept": 0,
@@ -1349,25 +1757,25 @@
   {
    "institution": "de-tub",
    "url": "https://jobs.tu-berlin.de/en",
-   "checked": "2026-12-18T16:33:38+00:00",
+   "checked": "2026-12-18T16:48:37+00:00",
    "ok": true,
    "listed": 11,
-   "kept": 2,
+   "kept": 3,
    "details_fetched": 0
   },
   {
    "institution": "de-tub",
    "url": "https://stellenticket.tu-berlin.de/en/job-offers",
-   "checked": "2026-12-18T16:33:38+00:00",
+   "checked": "2026-12-18T16:48:37+00:00",
    "ok": true,
    "listed": 8,
    "kept": 0,
-   "details_fetched": 3
+   "details_fetched": 0
   },
   {
    "institution": "de-tum",
    "url": "https://www.tum.de/ueber-die-tum/karriere-und-jobs/stellenangebote",
-   "checked": "2026-12-18T16:33:38+00:00",
+   "checked": "2026-12-18T16:48:37+00:00",
    "ok": true,
    "listed": 11,
    "kept": 0,
@@ -1376,25 +1784,25 @@
   {
    "institution": "de-luh",
    "url": "https://www.uni-hannover.de/universitaet/stellenangebote-arbeit-an-der-uni/jobboerse",
-   "checked": "2026-12-18T16:33:39+00:00",
+   "checked": "2026-12-18T16:48:38+00:00",
    "ok": true,
    "listed": 41,
    "kept": 0,
-   "details_fetched": 4
+   "details_fetched": 0
   },
   {
    "institution": "de-tud",
    "url": "https://tu-dresden.de/tu-dresden/arbeiten-an-der-tud/stellenangebote/stellenangebote?kat=2&style=cms",
-   "checked": "2026-12-18T16:33:40+00:00",
+   "checked": "2026-12-18T16:48:41+00:00",
    "ok": true,
    "listed": 51,
-   "kept": 1,
-   "details_fetched": 1
+   "kept": 2,
+   "details_fetched": 0
   },
   {
    "institution": "de-ustutt",
    "url": "https://careers.uni-stuttgart.de/?locale=de_DE",
-   "checked": "2026-12-18T16:33:41+00:00",
+   "checked": "2026-12-18T16:48:42+00:00",
    "ok": true,
    "listed": 8,
    "kept": 0,
@@ -1403,7 +1811,7 @@
   {
    "institution": "de-kit",
    "url": "https://www.kit.edu/karriere/stellenangebote.php",
-   "checked": "2026-12-18T16:33:42+00:00",
+   "checked": "2026-12-18T16:48:42+00:00",
    "ok": true,
    "listed": 12,
    "kept": 0,
@@ -1412,16 +1820,16 @@
   {
    "institution": "de-rwth",
    "url": "https://www.rwth-aachen.de/stellenangebote",
-   "checked": "2026-12-18T16:33:42+00:00",
+   "checked": "2026-12-18T16:48:43+00:00",
    "ok": true,
    "listed": 63,
-   "kept": 0,
+   "kept": 2,
    "details_fetched": 0
   },
   {
    "institution": "de-hcu",
    "url": "https://www.hcu-hamburg.de/universitaet/stellenausschreibungen",
-   "checked": "2026-12-18T16:33:42+00:00",
+   "checked": "2026-12-18T16:48:43+00:00",
    "ok": true,
    "listed": 45,
    "kept": 0,
@@ -1430,7 +1838,7 @@
   {
    "institution": "de-weimar",
    "url": "https://www.uni-weimar.de/de/universitaet/aktuell/stellenausschreibungen/",
-   "checked": "2026-12-18T16:33:42+00:00",
+   "checked": "2026-12-18T16:48:44+00:00",
    "ok": true,
    "listed": 2,
    "kept": 1,
@@ -1439,16 +1847,16 @@
   {
    "institution": "de-rptu",
    "url": "https://rptu.de/stellenangebote",
-   "checked": "2026-12-18T16:33:42+00:00",
+   "checked": "2026-12-18T16:48:46+00:00",
    "ok": true,
    "listed": 13,
-   "kept": 2,
-   "details_fetched": 1
+   "kept": 1,
+   "details_fetched": 0
   },
   {
    "institution": "de-kassel",
    "url": "https://www.uni-kassel.de/uni/universitaet/stellenangebote.html",
-   "checked": "2026-12-18T16:33:42+00:00",
+   "checked": "2026-12-18T16:48:47+00:00",
    "ok": true,
    "listed": 4,
    "kept": 0,
@@ -1457,14 +1865,14 @@
   {
    "institution": "de-hu",
    "url": "https://www.hu-berlin.de/de/stellenangebote",
-   "checked": "2026-12-18T16:33:42+00:00",
+   "checked": "2026-12-18T16:48:48+00:00",
    "ok": false,
    "error": "HTTPError: 404 Client Error: Not Found for url: https://www.hu-berlin.de/de/stellenangebote"
   },
   {
    "institution": "de-fu",
    "url": "https://www.fu-berlin.de/universitaet/beruf-karriere/jobs/index.html",
-   "checked": "2026-12-18T16:33:44+00:00",
+   "checked": "2026-12-18T16:48:48+00:00",
    "ok": true,
    "listed": 72,
    "kept": 0,
@@ -1473,16 +1881,16 @@
   {
    "institution": "de-bonn",
    "url": "https://www.uni-bonn.de/de/universitaet/arbeiten-an-der-uni/stellenangebote",
-   "checked": "2026-12-18T16:33:44+00:00",
+   "checked": "2026-12-18T16:48:48+00:00",
    "ok": true,
    "listed": 6,
-   "kept": 1,
+   "kept": 0,
    "details_fetched": 0
   },
   {
    "institution": "de-freiburg",
    "url": "https://uni-freiburg.de/universitaet/jobs/",
-   "checked": "2026-12-18T16:33:44+00:00",
+   "checked": "2026-12-18T16:48:49+00:00",
    "ok": true,
    "listed": 31,
    "kept": 0,
@@ -1491,7 +1899,7 @@
   {
    "institution": "de-uhh",
    "url": "https://www.uni-hamburg.de/stellenangebote.html",
-   "checked": "2026-12-18T16:33:45+00:00",
+   "checked": "2026-12-18T16:48:49+00:00",
    "ok": true,
    "listed": 2,
    "kept": 0,
@@ -1500,7 +1908,7 @@
   {
    "institution": "de-lmu",
    "url": "https://www.lmu.de/de/die-lmu/arbeiten-an-der-lmu/stellenportal/",
-   "checked": "2026-12-18T16:33:45+00:00",
+   "checked": "2026-12-18T16:48:50+00:00",
    "ok": true,
    "listed": 3,
    "kept": 0,
@@ -1509,7 +1917,7 @@
   {
    "institution": "de-heidelberg",
    "url": "https://www.uni-heidelberg.de/de/stellenmarkt",
-   "checked": "2026-12-18T16:33:45+00:00",
+   "checked": "2026-12-18T16:48:50+00:00",
    "ok": true,
    "listed": 4,
    "kept": 0,
@@ -1518,7 +1926,7 @@
   {
    "institution": "de-muenster",
    "url": "https://www.uni-muenster.de/Rektorat/Stellen/",
-   "checked": "2026-12-18T16:33:45+00:00",
+   "checked": "2026-12-18T16:48:51+00:00",
    "ok": true,
    "listed": 0,
    "kept": 0,
@@ -1527,7 +1935,7 @@
   {
    "institution": "de-koeln",
    "url": "https://jobportal.uni-koeln.de/",
-   "checked": "2026-12-18T16:33:45+00:00",
+   "checked": "2026-12-18T16:48:52+00:00",
    "ok": true,
    "listed": 6,
    "kept": 0,
@@ -1536,7 +1944,7 @@
   {
    "institution": "de-rub",
    "url": "https://uni.ruhr-uni-bochum.de/de/stellenangebote",
-   "checked": "2026-12-18T16:33:45+00:00",
+   "checked": "2026-12-18T16:48:52+00:00",
    "ok": true,
    "listed": 6,
    "kept": 0,
@@ -1545,7 +1953,7 @@
   {
    "institution": "de-ude",
    "url": "https://www.uni-due.de/karriere/ausschreibungen-nach-kategorien.php?kategorie=Research%20and%20teaching%20operations",
-   "checked": "2026-12-18T16:33:47+00:00",
+   "checked": "2026-12-18T16:48:53+00:00",
    "ok": true,
    "listed": 0,
    "kept": 0,
@@ -1554,7 +1962,7 @@
   {
    "institution": "de-btu",
    "url": "https://www.b-tu.de/universitaet/karriere-engagement/karriere/stellenausschreibungen",
-   "checked": "2026-12-18T16:33:47+00:00",
+   "checked": "2026-12-18T16:48:54+00:00",
    "ok": true,
    "listed": 5,
    "kept": 0,
@@ -1563,7 +1971,7 @@
   {
    "institution": "de-potsdam",
    "url": "https://www.uni-potsdam.de/de/arbeiten-an-der-up/bewerbung/stellenausschreibungen",
-   "checked": "2026-12-18T16:33:47+00:00",
+   "checked": "2026-12-18T16:48:54+00:00",
    "ok": true,
    "listed": 2,
    "kept": 0,
@@ -1572,7 +1980,7 @@
   {
    "institution": "de-goettingen",
    "url": "https://www.uni-goettingen.de/de/305223.html",
-   "checked": "2026-12-18T16:33:47+00:00",
+   "checked": "2026-12-18T16:48:54+00:00",
    "ok": true,
    "listed": 6,
    "kept": 0,
@@ -1581,7 +1989,7 @@
   {
    "institution": "de-bayreuth",
    "url": "https://www.uni-bayreuth.de/stellenangebote",
-   "checked": "2026-12-18T16:33:47+00:00",
+   "checked": "2026-12-18T16:48:54+00:00",
    "ok": true,
    "listed": 3,
    "kept": 0,
@@ -1590,7 +1998,7 @@
   {
    "institution": "de-wuerzburg",
    "url": "https://www.uni-wuerzburg.de/karriere/",
-   "checked": "2026-12-18T16:33:48+00:00",
+   "checked": "2026-12-18T16:48:54+00:00",
    "ok": true,
    "listed": 2,
    "kept": 0,
@@ -1599,7 +2007,7 @@
   {
    "institution": "de-augsburg",
    "url": "https://www.uni-augsburg.de/en/jobs-und-karriere/stellenangebote/",
-   "checked": "2026-12-18T16:33:49+00:00",
+   "checked": "2026-12-18T16:48:55+00:00",
    "ok": true,
    "listed": 13,
    "kept": 1,
@@ -1608,7 +2016,7 @@
   {
    "institution": "de-tubs",
    "url": "https://www.tu-braunschweig.de/stellenangebote",
-   "checked": "2026-12-18T16:33:49+00:00",
+   "checked": "2026-12-18T16:48:56+00:00",
    "ok": true,
    "listed": 6,
    "kept": 0,
@@ -1617,7 +2025,7 @@
   {
    "institution": "de-tuda",
    "url": "https://www.tu-darmstadt.de/universitaet/karriere_an_der_tu/stellenangebote/index.de.jsp",
-   "checked": "2026-12-18T16:33:49+00:00",
+   "checked": "2026-12-18T16:48:57+00:00",
    "ok": true,
    "listed": 4,
    "kept": 0,
@@ -1626,7 +2034,7 @@
   {
    "institution": "de-bremen",
    "url": "https://www.uni-bremen.de/universitaet/die-uni-als-arbeitgeber/offene-stellen",
-   "checked": "2026-12-18T16:33:49+00:00",
+   "checked": "2026-12-18T16:48:57+00:00",
    "ok": true,
    "listed": 0,
    "kept": 0,
@@ -1635,16 +2043,16 @@
   {
    "institution": "de-trier",
    "url": "https://www.uni-trier.de/universitaet/verwaltung/abteilung-iii-personal/jobs",
-   "checked": "2026-12-18T16:33:50+00:00",
+   "checked": "2026-12-18T16:48:57+00:00",
    "ok": true,
    "listed": 34,
-   "kept": 2,
-   "details_fetched": 4
+   "kept": 1,
+   "details_fetched": 0
   },
   {
    "institution": "de-osnabrueck",
    "url": "https://www.uni-osnabrueck.de/universitaet/stellenangebote",
-   "checked": "2026-12-18T16:33:50+00:00",
+   "checked": "2026-12-18T16:48:57+00:00",
    "ok": true,
    "listed": 6,
    "kept": 0,
@@ -1653,14 +2061,14 @@
   {
    "institution": "de-jena",
    "url": "https://www.uni-jena.de/122166/stellenangebote",
-   "checked": "2026-12-18T16:33:51+00:00",
+   "checked": "2026-12-18T16:48:57+00:00",
    "ok": false,
    "error": "ConnectionError: HTTPSConnectionPool(host='www.uni-jena.de', port=443): Max retries exceeded with url: /122166/stellenangebote (Caused by NewConnectionError(\"HTTPSConnection(host='www.uni-jena.de', po"
   },
   {
    "institution": "de-halle",
    "url": "https://www.uni-halle.de/karriere/",
-   "checked": "2026-12-18T16:33:52+00:00",
+   "checked": "2026-12-18T16:48:57+00:00",
    "ok": true,
    "listed": 2,
    "kept": 0,
@@ -1669,7 +2077,7 @@
   {
    "institution": "de-frankfurt",
    "url": "https://www.uni-frankfurt.de/47549099/Stellenangebote",
-   "checked": "2026-12-18T16:33:52+00:00",
+   "checked": "2026-12-18T16:48:57+00:00",
    "ok": true,
    "listed": 4,
    "kept": 0,
@@ -1678,7 +2086,7 @@
   {
    "institution": "de-mainz",
    "url": "https://stellenboerse.uni-mainz.de/",
-   "checked": "2026-12-18T16:33:52+00:00",
+   "checked": "2026-12-18T16:48:57+00:00",
    "ok": true,
    "listed": 0,
    "kept": 0,
@@ -1687,7 +2095,7 @@
   {
    "institution": "de-tuebingen",
    "url": "https://uni-tuebingen.de/universitaet/stellenangebote/",
-   "checked": "2026-12-18T16:33:53+00:00",
+   "checked": "2026-12-18T16:48:57+00:00",
    "ok": true,
    "listed": 10,
    "kept": 0,
@@ -1696,7 +2104,7 @@
   {
    "institution": "de-fau",
    "url": "https://www.jobs.fau.de/en/jobs",
-   "checked": "2026-12-18T16:33:53+00:00",
+   "checked": "2026-12-18T16:48:57+00:00",
    "ok": true,
    "listed": 0,
    "kept": 0,
@@ -1705,7 +2113,7 @@
   {
    "institution": "de-marburg",
    "url": "https://www.uni-marburg.de/de/universitaet/profil/universitaetskultur/karriere/stellenangebote/wissenschaftliche-stellen",
-   "checked": "2026-12-18T16:33:54+00:00",
+   "checked": "2026-12-18T16:48:57+00:00",
    "ok": true,
    "listed": 1,
    "kept": 0,
@@ -1714,7 +2122,7 @@
   {
    "institution": "de-giessen",
    "url": "https://www.uni-giessen.de/de/ueber-uns/karriere/stellenmarkt",
-   "checked": "2026-12-18T16:33:54+00:00",
+   "checked": "2026-12-18T16:48:58+00:00",
    "ok": true,
    "listed": 26,
    "kept": 0,
@@ -1723,7 +2131,7 @@
   {
    "institution": "de-siegen",
    "url": "https://www.uni-siegen.de/stellenangebote/",
-   "checked": "2026-12-18T16:33:55+00:00",
+   "checked": "2026-12-18T16:48:58+00:00",
    "ok": true,
    "listed": 1,
    "kept": 0,
@@ -1732,7 +2140,7 @@
   {
    "institution": "de-wuppertal",
    "url": "https://stellenausschreibungen.uni-wuppertal.de",
-   "checked": "2026-12-18T16:33:55+00:00",
+   "checked": "2026-12-18T16:48:59+00:00",
    "ok": true,
    "listed": 0,
    "kept": 0,
@@ -1741,14 +2149,16 @@
   {
    "institution": "de-oldenburg",
    "url": "https://uol.de/jobs",
-   "checked": "2026-12-18T16:33:56+00:00",
-   "ok": false,
-   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+   "checked": "2026-12-18T16:49:00+00:00",
+   "ok": true,
+   "listed": 49,
+   "kept": 2,
+   "details_fetched": 0
   },
   {
    "institution": "de-leuphana",
    "url": "https://www.leuphana.de/universitaet/jobs-und-karriere.html",
-   "checked": "2026-12-18T16:33:56+00:00",
+   "checked": "2026-12-18T16:49:00+00:00",
    "ok": true,
    "listed": 1,
    "kept": 0,
@@ -1757,7 +2167,7 @@
   {
    "institution": "de-hnee",
    "url": "https://www.hnee.de/hochschule/arbeiten-an-der-hnee/stellenausschreibungen",
-   "checked": "2026-12-18T16:33:56+00:00",
+   "checked": "2026-12-18T16:49:00+00:00",
    "ok": true,
    "listed": 6,
    "kept": 0,
@@ -1766,7 +2176,7 @@
   {
    "institution": "de-ioer",
    "url": "https://www.ioer.de/karriere/stellenangebote",
-   "checked": "2026-12-18T16:33:57+00:00",
+   "checked": "2026-12-18T16:49:01+00:00",
    "ok": true,
    "listed": 4,
    "kept": 0,
@@ -1775,7 +2185,7 @@
   {
    "institution": "de-ils",
    "url": "https://www.ils-forschung.de/das-ils/arbeiten-im-ils/",
-   "checked": "2026-12-18T16:33:58+00:00",
+   "checked": "2026-12-18T16:49:02+00:00",
    "ok": true,
    "listed": 6,
    "kept": 0,
@@ -1784,7 +2194,7 @@
   {
    "institution": "de-irs",
    "url": "https://join.com/companies/leibniz-irs",
-   "checked": "2026-12-18T16:33:58+00:00",
+   "checked": "2026-12-18T16:49:02+00:00",
    "ok": true,
    "listed": 0,
    "kept": 0,
@@ -1793,7 +2203,7 @@
   {
    "institution": "de-arl",
    "url": "https://www.arl-net.de/de/content/job-boerse",
-   "checked": "2026-12-18T16:33:58+00:00",
+   "checked": "2026-12-18T16:49:04+00:00",
    "ok": true,
    "listed": 10,
    "kept": 3,
@@ -1802,7 +2212,7 @@
   {
    "institution": "de-ifl",
    "url": "https://leibniz-ifl.de/karriere/arbeiten-am-ifl",
-   "checked": "2026-12-18T16:33:59+00:00",
+   "checked": "2026-12-18T16:49:04+00:00",
    "ok": true,
    "listed": 5,
    "kept": 0,
@@ -1811,7 +2221,7 @@
   {
    "institution": "de-ufz",
    "url": "https://www.ufz.de/index.php?en=34276",
-   "checked": "2026-12-18T16:33:59+00:00",
+   "checked": "2026-12-18T16:49:04+00:00",
    "ok": true,
    "listed": 3,
    "kept": 0,
@@ -1820,7 +2230,7 @@
   {
    "institution": "de-pik",
    "url": "https://www.pik-potsdam.de/en/people/career/jobs",
-   "checked": "2026-12-18T16:34:00+00:00",
+   "checked": "2026-12-18T16:49:05+00:00",
    "ok": true,
    "listed": 4,
    "kept": 0,
@@ -1829,7 +2239,7 @@
   {
    "institution": "de-wupperinst",
    "url": "https://wupperinst.org/das-institut/karriere/",
-   "checked": "2026-12-18T16:34:00+00:00",
+   "checked": "2026-12-18T16:49:05+00:00",
    "ok": true,
    "listed": 1,
    "kept": 0,
@@ -1838,7 +2248,7 @@
   {
    "institution": "de-difu",
    "url": "https://difu.de/institut/arbeiten-am-difu/stellenangebote-am-difu",
-   "checked": "2026-12-18T16:34:01+00:00",
+   "checked": "2026-12-18T16:49:06+00:00",
    "ok": true,
    "listed": 4,
    "kept": 0,
@@ -1847,7 +2257,7 @@
   {
    "institution": "de-bbsr",
    "url": "https://www.bbsr.bund.de/BBSR/DE/ueber-uns/karriere/stellenangebote/_node.html",
-   "checked": "2026-12-18T16:34:01+00:00",
+   "checked": "2026-12-18T16:49:06+00:00",
    "ok": true,
    "listed": 1,
    "kept": 0,
@@ -1856,7 +2266,7 @@
   {
    "institution": "de-gfz",
    "url": "https://www.gfz.de/karriere/stellenangebote",
-   "checked": "2026-12-18T16:34:01+00:00",
+   "checked": "2026-12-18T16:49:07+00:00",
    "ok": true,
    "listed": 7,
    "kept": 0,
@@ -1865,7 +2275,7 @@
   {
    "institution": "de-ioew",
    "url": "https://www.ioew.de/jobs",
-   "checked": "2026-12-18T16:34:02+00:00",
+   "checked": "2026-12-18T16:49:08+00:00",
    "ok": true,
    "listed": 23,
    "kept": 0,
@@ -1874,7 +2284,7 @@
   {
    "institution": "de-hereon",
    "url": "https://hereon.de/career/vacancies/index.php.en",
-   "checked": "2026-12-18T16:34:02+00:00",
+   "checked": "2026-12-18T16:49:08+00:00",
    "ok": true,
    "listed": 6,
    "kept": 0,
@@ -1883,7 +2293,7 @@
   {
    "institution": "de-bamberg",
    "url": "https://www.uni-bamberg.de/abt-personal/stellenausschreibung/",
-   "checked": "2026-12-18T16:34:02+00:00",
+   "checked": "2026-12-18T16:49:10+00:00",
    "ok": true,
    "listed": 1,
    "kept": 0,
@@ -1892,7 +2302,7 @@
   {
    "institution": "de-bielefeld",
    "url": "https://www.uni-bielefeld.de/uni/karriere/",
-   "checked": "2026-12-18T16:34:03+00:00",
+   "checked": "2026-12-18T16:49:10+00:00",
    "ok": true,
    "listed": 4,
    "kept": 0,
@@ -1901,7 +2311,7 @@
   {
    "institution": "de-chemnitz",
    "url": "https://www.tu-chemnitz.de/tu/stellen.html",
-   "checked": "2026-12-18T16:34:03+00:00",
+   "checked": "2026-12-18T16:49:10+00:00",
    "ok": true,
    "listed": 15,
    "kept": 0,
@@ -1910,7 +2320,7 @@
   {
    "institution": "de-clausthal",
    "url": "https://www.tu-clausthal.de/universitaet/karriere-ausbildung/stellenangebote",
-   "checked": "2026-12-18T16:34:05+00:00",
+   "checked": "2026-12-18T16:49:11+00:00",
    "ok": true,
    "listed": 0,
    "kept": 0,
@@ -1919,7 +2329,7 @@
   {
    "institution": "de-hhu",
    "url": "https://www.hhu.de/stellenangebote",
-   "checked": "2026-12-18T16:34:05+00:00",
+   "checked": "2026-12-18T16:49:11+00:00",
    "ok": true,
    "listed": 6,
    "kept": 0,
@@ -1928,7 +2338,7 @@
   {
    "institution": "de-erfurt",
    "url": "https://www.uni-erfurt.de/universitaet/arbeiten-an-der-universitaet/stellenausschreibungen",
-   "checked": "2026-12-18T16:34:05+00:00",
+   "checked": "2026-12-18T16:49:12+00:00",
    "ok": true,
    "listed": 4,
    "kept": 0,
@@ -1937,7 +2347,7 @@
   {
    "institution": "de-hildesheim",
    "url": "https://www.uni-hildesheim.de/stellenangebote/",
-   "checked": "2026-12-18T16:34:05+00:00",
+   "checked": "2026-12-18T16:49:12+00:00",
    "ok": true,
    "listed": 5,
    "kept": 0,
@@ -1946,7 +2356,7 @@
   {
    "institution": "de-hohenheim",
    "url": "https://www.uni-hohenheim.de/stellenangebote",
-   "checked": "2026-12-18T16:34:05+00:00",
+   "checked": "2026-12-18T16:49:13+00:00",
    "ok": true,
    "listed": 8,
    "kept": 0,
@@ -1955,7 +2365,7 @@
   {
    "institution": "de-ilmenau",
    "url": "https://www.tu-ilmenau.de/universitaet/karriere/wissenschaftliche-karriere",
-   "checked": "2026-12-18T16:34:05+00:00",
+   "checked": "2026-12-18T16:49:13+00:00",
    "ok": true,
    "listed": 4,
    "kept": 0,
@@ -1964,7 +2374,7 @@
   {
    "institution": "de-luebeck",
    "url": "https://www.uni-luebeck.de/universitaet/stellenangebote.html",
-   "checked": "2026-12-18T16:34:05+00:00",
+   "checked": "2026-12-18T16:49:13+00:00",
    "ok": true,
    "listed": 0,
    "kept": 0,
@@ -1973,7 +2383,7 @@
   {
    "institution": "de-magdeburg",
    "url": "https://www.ovgu.de/Stellenausschreibungen_OVGU.html",
-   "checked": "2026-12-18T16:34:05+00:00",
+   "checked": "2026-12-18T16:49:14+00:00",
    "ok": true,
    "listed": 12,
    "kept": 0,
@@ -1982,7 +2392,7 @@
   {
    "institution": "de-passau",
    "url": "https://www.uni-passau.de/universitaet/stellenangebote",
-   "checked": "2026-12-18T16:34:05+00:00",
+   "checked": "2026-12-18T16:49:15+00:00",
    "ok": true,
    "listed": 36,
    "kept": 0,
@@ -1991,7 +2401,7 @@
   {
    "institution": "de-regensburg",
    "url": "https://www.uni-regensburg.de/universitaet/jobs-und-karriere/stellenangebote",
-   "checked": "2026-12-18T16:34:05+00:00",
+   "checked": "2026-12-18T16:49:16+00:00",
    "ok": true,
    "listed": 10,
    "kept": 0,
@@ -2000,7 +2410,7 @@
   {
    "institution": "de-saarland",
    "url": "https://www.uni-saarland.de/studium/nach/stellen.html",
-   "checked": "2026-12-18T16:34:05+00:00",
+   "checked": "2026-12-18T16:49:18+00:00",
    "ok": true,
    "listed": 5,
    "kept": 0,
@@ -2009,7 +2419,7 @@
   {
    "institution": "de-ulm",
    "url": "https://www.uni-ulm.de/karriere/",
-   "checked": "2026-12-18T16:34:05+00:00",
+   "checked": "2026-12-18T16:49:18+00:00",
    "ok": true,
    "listed": 6,
    "kept": 0,
@@ -2018,7 +2428,7 @@
   {
    "institution": "de-vechta",
    "url": "https://karriere.uni-vechta.de/",
-   "checked": "2026-12-18T16:34:05+00:00",
+   "checked": "2026-12-18T16:49:19+00:00",
    "ok": true,
    "listed": 6,
    "kept": 0,
@@ -2027,16 +2437,16 @@
   {
    "institution": "de-koblenz",
    "url": "https://www.uni-koblenz.de/de/karriere",
-   "checked": "2026-12-18T16:34:06+00:00",
+   "checked": "2026-12-18T16:49:20+00:00",
    "ok": true,
    "listed": 5,
-   "kept": 0,
+   "kept": 1,
    "details_fetched": 0
   },
   {
    "institution": "de-tuhh",
    "url": "https://www.tuhh.de/tuhh/tu-hamburg/arbeiten-an-der-tu-hamburg/stellenausschreibungen",
-   "checked": "2026-12-18T16:34:06+00:00",
+   "checked": "2026-12-18T16:49:20+00:00",
    "ok": true,
    "listed": 12,
    "kept": 0,
@@ -2045,7 +2455,7 @@
   {
    "institution": "de-hsu",
    "url": "https://www.hsu-hh.de/karriere/",
-   "checked": "2026-12-18T16:34:08+00:00",
+   "checked": "2026-12-18T16:49:21+00:00",
    "ok": true,
    "listed": 0,
    "kept": 0,
@@ -2054,7 +2464,7 @@
   {
    "institution": "de-unibw",
    "url": "https://www.unibw.de/stellenausschreibungen/stellenausschreibungen",
-   "checked": "2026-12-18T16:34:08+00:00",
+   "checked": "2026-12-18T16:49:22+00:00",
    "ok": true,
    "listed": 2,
    "kept": 0,
@@ -2063,16 +2473,16 @@
   {
    "institution": "de-freiberg",
    "url": "https://tu-freiberg.de/Stellenangebote/wissenschaftliche-mitarbeiter",
-   "checked": "2026-12-18T16:34:08+00:00",
+   "checked": "2026-12-18T16:49:23+00:00",
    "ok": true,
    "listed": 3,
    "kept": 1,
-   "details_fetched": 1
+   "details_fetched": 0
   },
   {
    "institution": "de-ku",
    "url": "https://www.ku.de/die-ku/stellenangebote",
-   "checked": "2026-12-18T16:34:08+00:00",
+   "checked": "2026-12-18T16:49:23+00:00",
    "ok": true,
    "listed": 12,
    "kept": 0,
@@ -2081,7 +2491,7 @@
   {
    "institution": "de-hertie",
    "url": "https://www.hertie-school.org/en/jobs",
-   "checked": "2026-12-18T16:34:08+00:00",
+   "checked": "2026-12-18T16:49:24+00:00",
    "ok": true,
    "listed": 1,
    "kept": 0,
@@ -2090,7 +2500,7 @@
   {
    "institution": "de-htw",
    "url": "https://www.htw-berlin.de/karriere/jobs/",
-   "checked": "2026-12-18T16:34:08+00:00",
+   "checked": "2026-12-18T16:49:24+00:00",
    "ok": true,
    "listed": 6,
    "kept": 0,
@@ -2099,7 +2509,7 @@
   {
    "institution": "de-bht",
    "url": "https://www.bht-berlin.de/jobs",
-   "checked": "2026-12-18T16:34:08+00:00",
+   "checked": "2026-12-18T16:49:24+00:00",
    "ok": true,
    "listed": 10,
    "kept": 0,
@@ -2108,7 +2518,7 @@
   {
    "institution": "de-anhalt",
    "url": "https://www.hs-anhalt.de/hochschule-anhalt/aktuelles/stellenangebote.html",
-   "checked": "2026-12-18T16:34:08+00:00",
+   "checked": "2026-12-18T16:49:24+00:00",
    "ok": true,
    "listed": 4,
    "kept": 0,
@@ -2117,7 +2527,7 @@
   {
    "institution": "de-fherfurt",
    "url": "https://www.fh-erfurt.de/karriere/stellenangebote",
-   "checked": "2026-12-18T16:34:08+00:00",
+   "checked": "2026-12-18T16:49:24+00:00",
    "ok": true,
    "listed": 2,
    "kept": 1,
@@ -2126,7 +2536,7 @@
   {
    "institution": "de-hawhh",
    "url": "https://www.haw-hamburg.de/hochschule/stellenangebote/",
-   "checked": "2026-12-18T16:34:08+00:00",
+   "checked": "2026-12-18T16:49:24+00:00",
    "ok": true,
    "listed": 4,
    "kept": 0,
@@ -2135,16 +2545,16 @@
   {
    "institution": "de-thkoeln",
    "url": "https://www.th-koeln.de/hochschule/stellenangebote_90041.php",
-   "checked": "2026-12-18T16:34:09+00:00",
+   "checked": "2026-12-18T16:49:26+00:00",
    "ok": true,
    "listed": 7,
    "kept": 0,
-   "details_fetched": 5
+   "details_fetched": 0
   },
   {
    "institution": "de-hsbo",
    "url": "https://www.hochschule-bochum.de/die-bo/informationen/stellen/",
-   "checked": "2026-12-18T16:34:09+00:00",
+   "checked": "2026-12-18T16:49:26+00:00",
    "ok": true,
    "listed": 19,
    "kept": 0,
@@ -2153,7 +2563,7 @@
   {
    "institution": "de-hsos",
    "url": "https://www.hs-osnabrueck.de/stellenangebote/",
-   "checked": "2026-12-18T16:34:09+00:00",
+   "checked": "2026-12-18T16:49:27+00:00",
    "ok": true,
    "listed": 12,
    "kept": 0,
@@ -2162,7 +2572,7 @@
   {
    "institution": "de-geisenheim",
    "url": "https://www.hs-geisenheim.de/hochschule/stellenausschreibungen/job-portal",
-   "checked": "2026-12-18T16:34:10+00:00",
+   "checked": "2026-12-18T16:49:27+00:00",
    "ok": true,
    "listed": 4,
    "kept": 0,
@@ -2171,7 +2581,7 @@
   {
    "institution": "de-hka",
    "url": "https://www.h-ka.de/stellenangebote",
-   "checked": "2026-12-18T16:34:10+00:00",
+   "checked": "2026-12-18T16:49:29+00:00",
    "ok": true,
    "listed": 20,
    "kept": 0,
@@ -2180,7 +2590,7 @@
   {
    "institution": "de-hsrm",
    "url": "https://www.hs-rm.de/de/hochschule/karriere/stellenangebote",
-   "checked": "2026-12-18T16:34:10+00:00",
+   "checked": "2026-12-18T16:49:30+00:00",
    "ok": true,
    "listed": 3,
    "kept": 0,
@@ -2189,7 +2599,7 @@
   {
    "institution": "de-htwk",
    "url": "https://www.htwk-leipzig.de/hochschule/stellenangebote",
-   "checked": "2026-12-18T16:34:11+00:00",
+   "checked": "2026-12-18T16:49:31+00:00",
    "ok": true,
    "listed": 0,
    "kept": 0,
@@ -2198,7 +2608,7 @@
   {
    "institution": "de-hsco",
    "url": "https://www.hs-coburg.de/karriere/stellenangebote/",
-   "checked": "2026-12-18T16:34:11+00:00",
+   "checked": "2026-12-18T16:49:32+00:00",
    "ok": true,
    "listed": 7,
    "kept": 0,
@@ -2207,7 +2617,7 @@
   {
    "institution": "pro-ajbcn",
    "url": "https://seuelectronica.ajuntament.barcelona.cat/processosselectius/ca",
-   "checked": "2026-12-18T16:34:11+00:00",
+   "checked": "2026-12-18T16:49:33+00:00",
    "ok": true,
    "listed": 2,
    "kept": 0,
@@ -2216,16 +2626,16 @@
   {
    "institution": "pro-cido",
    "url": "https://cido.diba.cat/oposicions",
-   "checked": "2026-12-18T16:34:11+00:00",
+   "checked": "2026-12-18T16:49:33+00:00",
    "ok": true,
    "listed": 68,
    "kept": 0,
-   "details_fetched": 1
+   "details_fetched": 0
   },
   {
    "institution": "pro-cidob",
    "url": "https://www.cidob.org/sobre-cidob/ofertas-trabajo",
-   "checked": "2026-12-18T16:34:11+00:00",
+   "checked": "2026-12-18T16:49:34+00:00",
    "ok": true,
    "listed": 0,
    "kept": 0,
@@ -2234,16 +2644,16 @@
   {
    "institution": "pro-isglobal",
    "url": "https://jobs.isglobal.org/",
-   "checked": "2026-12-18T16:34:11+00:00",
+   "checked": "2026-12-18T16:49:34+00:00",
    "ok": true,
    "listed": 9,
-   "kept": 1,
+   "kept": 0,
    "details_fetched": 0
   },
   {
    "institution": "pro-fbiodiv",
    "url": "https://fundacion-biodiversidad.es/ofertas-de-empleo/",
-   "checked": "2026-12-18T16:34:11+00:00",
+   "checked": "2026-12-18T16:49:34+00:00",
    "ok": true,
    "listed": 20,
    "kept": 0,
@@ -2252,14 +2662,14 @@
   {
    "institution": "pro-tragsa",
    "url": "https://www.tragsa.es/es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Paginas/ofertas-especificas.aspx",
-   "checked": "2026-12-18T16:34:12+00:00",
+   "checked": "2026-12-18T16:49:34+00:00",
    "ok": false,
    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.tragsa.es', port=443): Max retries exceeded with url: /es/equipo-humano/unete-a-nuestro-equipo/ofertas-empleo-temporal/Paginas/ofertas-especificas.aspx (C"
   },
   {
    "institution": "pro-ineco",
    "url": "https://www.ineco.com/ineco/talento/oportunidades-profesionales",
-   "checked": "2026-12-18T16:34:12+00:00",
+   "checked": "2026-12-18T16:49:35+00:00",
    "ok": true,
    "listed": 2,
    "kept": 0,
@@ -2268,7 +2678,7 @@
   {
    "institution": "pro-ineco",
    "url": "https://www.ineco.com/ineco/talento/ofertas-de-empleo-publico",
-   "checked": "2026-12-18T16:34:12+00:00",
+   "checked": "2026-12-18T16:49:35+00:00",
    "ok": true,
    "listed": 29,
    "kept": 0,
@@ -2277,7 +2687,7 @@
   {
    "institution": "pro-provivienda",
    "url": "https://empleo.provivienda.org/jobs",
-   "checked": "2026-12-18T16:34:13+00:00",
+   "checked": "2026-12-18T16:49:36+00:00",
    "ok": true,
    "listed": 11,
    "kept": 1,
@@ -2286,7 +2696,7 @@
   {
    "institution": "pro-asf",
    "url": "https://asfes.org/tag/oferta-laboral/",
-   "checked": "2026-12-18T16:34:13+00:00",
+   "checked": "2026-12-18T16:49:36+00:00",
    "ok": true,
    "listed": 18,
    "kept": 0,
@@ -2295,7 +2705,7 @@
   {
    "institution": "pro-ecodes",
    "url": "https://ecodes.org/trabaja-en-ecodes",
-   "checked": "2026-12-18T16:34:13+00:00",
+   "checked": "2026-12-18T16:49:37+00:00",
    "ok": true,
    "listed": 9,
    "kept": 0,
@@ -2304,16 +2714,16 @@
   {
    "institution": "pro-hacesfalta",
    "url": "https://www.hacesfalta.org/oportunidades/remuneradas/",
-   "checked": "2026-12-18T16:34:13+00:00",
+   "checked": "2026-12-18T16:49:38+00:00",
    "ok": true,
    "listed": 39,
    "kept": 0,
-   "details_fetched": 4
+   "details_fetched": 0
   },
   {
    "institution": "pl-baza",
    "url": "rss:https://bazaogloszen.nauka.gov.pl/?feed=job_feed&posts_per_page=60&search_keywords=gospodarka+przestrzenna",
-   "checked": "2026-12-18T16:34:13+00:00",
+   "checked": "2026-12-18T16:49:39+00:00",
    "ok": true,
    "listed": 9,
    "kept": 0,
@@ -2322,7 +2732,7 @@
   {
    "institution": "pl-baza",
    "url": "rss:https://bazaogloszen.nauka.gov.pl/?feed=job_feed&posts_per_page=60&search_keywords=geografia",
-   "checked": "2026-12-18T16:34:14+00:00",
+   "checked": "2026-12-18T16:49:39+00:00",
    "ok": true,
    "listed": 8,
    "kept": 0,
@@ -2331,7 +2741,7 @@
   {
    "institution": "pl-baza",
    "url": "rss:https://bazaogloszen.nauka.gov.pl/?feed=job_feed&posts_per_page=60&search_keywords=urbanistyka",
-   "checked": "2026-12-18T16:34:14+00:00",
+   "checked": "2026-12-18T16:49:40+00:00",
    "ok": true,
    "listed": 21,
    "kept": 2,
@@ -2340,7 +2750,7 @@
   {
    "institution": "pl-baza",
    "url": "rss:https://bazaogloszen.nauka.gov.pl/?feed=job_feed&posts_per_page=60&search_keywords=architektura",
-   "checked": "2026-12-18T16:34:14+00:00",
+   "checked": "2026-12-18T16:49:41+00:00",
    "ok": true,
    "listed": 54,
    "kept": 2,
@@ -2349,7 +2759,7 @@
   {
    "institution": "pl-baza",
    "url": "rss:https://bazaogloszen.nauka.gov.pl/?feed=job_feed&posts_per_page=60&search_keywords=krajobraz",
-   "checked": "2026-12-18T16:34:14+00:00",
+   "checked": "2026-12-18T16:49:42+00:00",
    "ok": true,
    "listed": 0,
    "kept": 0,
@@ -2358,7 +2768,7 @@
   {
    "institution": "pl-baza",
    "url": "rss:https://bazaogloszen.nauka.gov.pl/?feed=job_feed&posts_per_page=60&search_keywords=planowanie+przestrzenne",
-   "checked": "2026-12-18T16:34:14+00:00",
+   "checked": "2026-12-18T16:49:43+00:00",
    "ok": true,
    "listed": 2,
    "kept": 0,
@@ -2367,7 +2777,7 @@
   {
    "institution": "pl-baza",
    "url": "rss:https://bazaogloszen.nauka.gov.pl/?feed=job_feed&posts_per_page=60&search_keywords=GIS",
-   "checked": "2026-12-18T16:34:14+00:00",
+   "checked": "2026-12-18T16:49:43+00:00",
    "ok": true,
    "listed": 42,
    "kept": 1,
@@ -2376,7 +2786,7 @@
   {
    "institution": "pl-baza",
    "url": "rss:https://bazaogloszen.nauka.gov.pl/?feed=job_feed&posts_per_page=60&search_keywords=teledetekcja",
-   "checked": "2026-12-18T16:34:15+00:00",
+   "checked": "2026-12-18T16:49:43+00:00",
    "ok": true,
    "listed": 4,
    "kept": 1,
@@ -2385,7 +2795,7 @@
   {
    "institution": "pl-baza",
    "url": "rss:https://bazaogloszen.nauka.gov.pl/?feed=job_feed&posts_per_page=60&search_keywords=rewitalizacja",
-   "checked": "2026-12-18T16:34:16+00:00",
+   "checked": "2026-12-18T16:49:43+00:00",
    "ok": true,
    "listed": 1,
    "kept": 1,
@@ -2394,7 +2804,7 @@
   {
    "institution": "pl-baza",
    "url": "rss:https://bazaogloszen.nauka.gov.pl/?feed=job_feed&posts_per_page=60&search_keywords=mieszkalnictwo",
-   "checked": "2026-12-18T16:34:16+00:00",
+   "checked": "2026-12-18T16:49:45+00:00",
    "ok": true,
    "listed": 1,
    "kept": 0,
@@ -2403,7 +2813,7 @@
   {
    "institution": "pl-baza",
    "url": "rss:https://bazaogloszen.nauka.gov.pl/?feed=job_feed&posts_per_page=60&search_keywords=klimatu",
-   "checked": "2026-12-18T16:34:16+00:00",
+   "checked": "2026-12-18T16:49:46+00:00",
    "ok": true,
    "listed": 2,
    "kept": 0,
@@ -2412,7 +2822,7 @@
   {
    "institution": "pl-baza",
    "url": "rss:https://bazaogloszen.nauka.gov.pl/?feed=job_feed&posts_per_page=60&search_keywords=urban",
-   "checked": "2026-12-18T16:34:16+00:00",
+   "checked": "2026-12-18T16:49:46+00:00",
    "ok": true,
    "listed": 2,
    "kept": 0,
@@ -2421,7 +2831,7 @@
   {
    "institution": "pl-baza",
    "url": "rss:https://bazaogloszen.nauka.gov.pl/?feed=job_feed&posts_per_page=60&search_keywords=geography",
-   "checked": "2026-12-18T16:34:17+00:00",
+   "checked": "2026-12-18T16:49:46+00:00",
    "ok": true,
    "listed": 4,
    "kept": 0,
@@ -2430,7 +2840,7 @@
   {
    "institution": "pl-baza",
    "url": "rss:https://bazaogloszen.nauka.gov.pl/?feed=job_feed&posts_per_page=60&search_keywords=landscape",
-   "checked": "2026-12-18T16:34:17+00:00",
+   "checked": "2026-12-18T16:49:47+00:00",
    "ok": true,
    "listed": 0,
    "kept": 0,
@@ -2439,7 +2849,7 @@
   {
    "institution": "pl-baza",
    "url": "rss:https://bazaogloszen.nauka.gov.pl/?feed=job_feed&posts_per_page=60&search_keywords=post-doc",
-   "checked": "2026-12-18T16:34:18+00:00",
+   "checked": "2026-12-18T16:49:47+00:00",
    "ok": true,
    "listed": 60,
    "kept": 0,
@@ -2448,7 +2858,7 @@
   {
    "institution": "cz-cuni-natur",
    "url": "https://natur.cuni.cz/en/employees/postdocs",
-   "checked": "2026-12-18T16:34:20+00:00",
+   "checked": "2026-12-18T16:49:47+00:00",
    "ok": true,
    "listed": 18,
    "kept": 0,
@@ -2457,7 +2867,7 @@
   {
    "institution": "cz-muni",
    "url": "https://www.muni.cz/en/about-us/careers/find-the-right-job-for-you",
-   "checked": "2026-12-18T16:34:23+00:00",
+   "checked": "2026-12-18T16:49:47+00:00",
    "ok": true,
    "listed": 24,
    "kept": 0,
@@ -2466,16 +2876,16 @@
   {
    "institution": "cz-cvut",
    "url": "https://eud.is.cvut.cz/pub/deska/36000002/ifis/",
-   "checked": "2026-12-18T16:34:24+00:00",
+   "checked": "2026-12-18T16:49:48+00:00",
    "ok": true,
    "listed": 7,
-   "kept": 1,
-   "details_fetched": 1
+   "kept": 2,
+   "details_fetched": 0
   },
   {
    "institution": "cz-cvut-fa",
    "url": "https://www.fa.cvut.cz/cs/fakulta/vyberova-rizeni",
-   "checked": "2026-12-18T16:34:24+00:00",
+   "checked": "2026-12-18T16:49:49+00:00",
    "ok": true,
    "listed": 3,
    "kept": 0,
@@ -2484,7 +2894,7 @@
   {
    "institution": "cz-vut",
    "url": "https://www.vut.cz/uredni-deska",
-   "checked": "2026-12-18T16:34:24+00:00",
+   "checked": "2026-12-18T16:49:50+00:00",
    "ok": true,
    "listed": 0,
    "kept": 0,
@@ -2493,16 +2903,16 @@
   {
    "institution": "cz-czu",
    "url": "https://www.czu.cz/cs/r-16895-kariera-na-czu",
-   "checked": "2026-12-18T16:34:25+00:00",
+   "checked": "2026-12-18T16:49:50+00:00",
    "ok": true,
    "listed": 7,
    "kept": 0,
-   "details_fetched": 1
+   "details_fetched": 0
   },
   {
    "institution": "cz-upol",
    "url": "https://www.upol.cz/univerzita/uredni-deska/",
-   "checked": "2026-12-18T16:34:26+00:00",
+   "checked": "2026-12-18T16:49:50+00:00",
    "ok": true,
    "listed": 33,
    "kept": 0,
@@ -2511,7 +2921,7 @@
   {
    "institution": "cz-vsb",
    "url": "https://www.vsb.cz/cs/univerzita/uredni-deska/",
-   "checked": "2026-12-18T16:34:26+00:00",
+   "checked": "2026-12-18T16:49:51+00:00",
    "ok": true,
    "listed": 16,
    "kept": 0,
@@ -2520,7 +2930,7 @@
   {
    "institution": "cz-mendelu",
    "url": "https://mendelu.cz/o-univerzite/uredni-deska/",
-   "checked": "2026-12-18T16:34:27+00:00",
+   "checked": "2026-12-18T16:49:52+00:00",
    "ok": true,
    "listed": 0,
    "kept": 0,
@@ -2529,7 +2939,7 @@
   {
    "institution": "cz-tul",
    "url": "https://www.tul.cz/univerzita/uredni-deska/kariera/",
-   "checked": "2026-12-18T16:34:29+00:00",
+   "checked": "2026-12-18T16:49:52+00:00",
    "ok": true,
    "listed": 9,
    "kept": 0,
@@ -2538,7 +2948,7 @@
   {
    "institution": "cz-soc",
    "url": "https://www.soc.cas.cz/en/news/tenders",
-   "checked": "2026-12-18T16:34:29+00:00",
+   "checked": "2026-12-18T16:49:52+00:00",
    "ok": true,
    "listed": 13,
    "kept": 0,
@@ -2547,7 +2957,7 @@
   {
    "institution": "ro-unibuc",
    "url": "https://unibuc.ro/despre-ub/cariere/",
-   "checked": "2026-12-18T16:34:30+00:00",
+   "checked": "2026-12-18T16:49:53+00:00",
    "ok": true,
    "listed": 9,
    "kept": 0,
@@ -2556,7 +2966,7 @@
   {
    "institution": "ro-unibuc",
    "url": "https://unibuc.ro/cercetare/oportunitati-pentru-cercetatori/",
-   "checked": "2026-12-18T16:34:30+00:00",
+   "checked": "2026-12-18T16:49:54+00:00",
    "ok": true,
    "listed": 18,
    "kept": 0,
@@ -2565,7 +2975,7 @@
   {
    "institution": "ro-unibuc-geo",
    "url": "https://geo.unibuc.ro/anunturi/",
-   "checked": "2026-12-18T16:34:31+00:00",
+   "checked": "2026-12-18T16:49:54+00:00",
    "ok": true,
    "listed": 0,
    "kept": 0,
@@ -2574,7 +2984,7 @@
   {
    "institution": "ro-uauim",
    "url": "https://www.uauim.ro/anunturi/",
-   "checked": "2026-12-18T16:34:32+00:00",
+   "checked": "2026-12-18T16:49:55+00:00",
    "ok": true,
    "listed": 352,
    "kept": 0,
@@ -2583,7 +2993,7 @@
   {
    "institution": "ro-ubb",
    "url": "https://www.ubbcluj.ro/ro/infoubb/posturi_vacante/posturi_proiecte",
-   "checked": "2026-12-18T16:34:32+00:00",
+   "checked": "2026-12-18T16:49:55+00:00",
    "ok": true,
    "listed": 9,
    "kept": 0,
@@ -2592,7 +3002,7 @@
   {
    "institution": "ro-uaic",
    "url": "https://www.uaic.ro/studii/studii-postdoctorale/",
-   "checked": "2026-12-18T16:34:32+00:00",
+   "checked": "2026-12-18T16:49:56+00:00",
    "ok": true,
    "listed": 8,
    "kept": 0,
@@ -2601,7 +3011,7 @@
   {
    "institution": "ro-uvt",
    "url": "http://cariere.uvt.ro/posturi-vacante/",
-   "checked": "2026-12-18T16:34:32+00:00",
+   "checked": "2026-12-18T16:49:56+00:00",
    "ok": true,
    "listed": 236,
    "kept": 0,
@@ -2610,7 +3020,7 @@
   {
    "institution": "ro-uvt",
    "url": "https://uvt.ro/cercetare/cercetare-si-inovare/anunturi-si-resurse-pentru-cercetatorii-din-uvt/",
-   "checked": "2026-12-18T16:34:33+00:00",
+   "checked": "2026-12-18T16:49:56+00:00",
    "ok": true,
    "listed": 1,
    "kept": 0,
@@ -2619,7 +3029,7 @@
   {
    "institution": "ro-upb",
    "url": "https://posturivacante.upb.ro/",
-   "checked": "2026-12-18T16:34:34+00:00",
+   "checked": "2026-12-18T16:49:56+00:00",
    "ok": true,
    "listed": 25,
    "kept": 0,
@@ -2628,7 +3038,7 @@
   {
    "institution": "ro-usamv",
    "url": "https://usamv.ro/posturi-didactice-vacante/",
-   "checked": "2026-12-18T16:34:34+00:00",
+   "checked": "2026-12-18T16:49:58+00:00",
    "ok": true,
    "listed": 46,
    "kept": 0,
@@ -2637,7 +3047,7 @@
   {
    "institution": "ro-usamv",
    "url": "https://usamv.ro/resurse-umane/",
-   "checked": "2026-12-18T16:34:34+00:00",
+   "checked": "2026-12-18T16:50:00+00:00",
    "ok": true,
    "listed": 8,
    "kept": 0,
@@ -2646,7 +3056,7 @@
   {
    "institution": "ro-uoradea",
    "url": "https://www.uoradea.ro/despre-noi/informatii-de-interes-public/concursuri-pe-posturi/",
-   "checked": "2026-12-18T16:34:34+00:00",
+   "checked": "2026-12-18T16:50:01+00:00",
    "ok": true,
    "listed": 28,
    "kept": 0,
@@ -2655,7 +3065,7 @@
   {
    "institution": "ro-usv",
    "url": "https://usv.ro/resurse/angajari/posturi-didactice/",
-   "checked": "2026-12-18T16:34:36+00:00",
+   "checked": "2026-12-18T16:50:01+00:00",
    "ok": true,
    "listed": 3,
    "kept": 0,
@@ -2664,7 +3074,7 @@
   {
    "institution": "ro-tuiasi",
    "url": "https://www.tuiasi.ro/concursuri-si-promovari/",
-   "checked": "2026-12-18T16:34:37+00:00",
+   "checked": "2026-12-18T16:50:02+00:00",
    "ok": true,
    "listed": 30,
    "kept": 0,
@@ -2673,7 +3083,7 @@
   {
    "institution": "ro-urbanincerc",
    "url": "https://incd.ro/anunturi-compartimentul-management-si-resurse-umane/",
-   "checked": "2026-12-18T16:34:38+00:00",
+   "checked": "2026-12-18T16:50:03+00:00",
    "ok": true,
    "listed": 78,
    "kept": 0,
@@ -2682,7 +3092,7 @@
   {
    "institution": "tr-metu-crp",
    "url": "https://crp.metu.edu.tr/en/tum-duyurular",
-   "checked": "2026-12-18T16:34:38+00:00",
+   "checked": "2026-12-18T16:50:03+00:00",
    "ok": true,
    "listed": 15,
    "kept": 0,
@@ -2691,7 +3101,7 @@
   {
    "institution": "tr-itu",
    "url": "https://www.itu.edu.tr/duyurular",
-   "checked": "2026-12-18T16:34:38+00:00",
+   "checked": "2026-12-18T16:50:03+00:00",
    "ok": true,
    "listed": 107,
    "kept": 0,
@@ -2700,7 +3110,7 @@
   {
    "institution": "tr-msgsu",
    "url": "https://msgsu.edu.tr/tum-duyurular/",
-   "checked": "2026-12-18T16:34:39+00:00",
+   "checked": "2026-12-18T16:50:03+00:00",
    "ok": true,
    "listed": 5,
    "kept": 0,
@@ -2709,7 +3119,7 @@
   {
    "institution": "tr-gazi",
    "url": "https://personel.gazi.edu.tr/",
-   "checked": "2026-12-18T16:34:39+00:00",
+   "checked": "2026-12-18T16:50:04+00:00",
    "ok": true,
    "listed": 32,
    "kept": 0,
@@ -2718,14 +3128,14 @@
   {
    "institution": "tr-deu",
    "url": "https://www.deu.edu.tr/duyurular/",
-   "checked": "2026-12-18T16:34:39+00:00",
+   "checked": "2026-12-18T16:50:04+00:00",
    "ok": false,
    "error": "disallowed by robots.txt"
   },
   {
    "institution": "tr-iyte",
    "url": "https://iyte.edu.tr/duyuru",
-   "checked": "2026-12-18T16:34:39+00:00",
+   "checked": "2026-12-18T16:50:04+00:00",
    "ok": true,
    "listed": 9,
    "kept": 0,
@@ -2734,7 +3144,7 @@
   {
    "institution": "tr-istanbul",
    "url": "https://www.istanbul.edu.tr/tr/duyurular/",
-   "checked": "2026-12-18T16:34:40+00:00",
+   "checked": "2026-12-18T16:50:04+00:00",
    "ok": true,
    "listed": 3,
    "kept": 0,
@@ -2743,7 +3153,7 @@
   {
    "institution": "tr-bogazici",
    "url": "https://personel.bogazici.edu.tr/",
-   "checked": "2026-12-18T16:34:40+00:00",
+   "checked": "2026-12-18T16:50:04+00:00",
    "ok": true,
    "listed": 9,
    "kept": 0,
@@ -2752,7 +3162,7 @@
   {
    "institution": "tr-ktu",
    "url": "https://www.ktu.edu.tr/personel",
-   "checked": "2026-12-18T16:34:41+00:00",
+   "checked": "2026-12-18T16:50:05+00:00",
    "ok": true,
    "listed": 0,
    "kept": 0,
