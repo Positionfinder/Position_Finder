@@ -1,15 +1,6 @@
 {
- "generated": "2026-12-18",
+ "generated": "2026-12-19",
  "items": {
-  "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1407/": {
-   "tasks": [
-    "Working as an Assistant/Addict in the Department of Geoinformatics and Environmental Teledetection.",
-    "Our Requirements",
-    "a doctorate in science and natural sciences in the discipline of Earth science and the environment or related,",
-    "scientific achievements in geoinformation, environmental remote sensing and GeoAI, including the use of artificial intelligence (AI) and machine learning (ML) methods for spatial and remote sensing data analysis"
-   ],
-   "email": "wnozigp@umk.pl"
-  },
   "https://www.arl-net.de/de/content/job-boerse/wissenschaftlicher-mitarbeiterin-urban-data-analyst-hcu-hamburg": {
    "tasks": [
     "Conception, development and coding of innovative urban technologies based on AI and geodata methods in an interdisciplinary team",
@@ -25,6 +16,15 @@
    ],
    "email": "HCU-bewerbung@vw.hcu-hamburg.de"
   },
+  "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1407/": {
+   "tasks": [
+    "Working as an Assistant/Addict in the Department of Geoinformatics and Environmental Teledetection.",
+    "Our Requirements",
+    "a doctorate in science and natural sciences in the discipline of Earth science and the environment or related,",
+    "scientific achievements in geoinformation, environmental remote sensing and GeoAI, including the use of artificial intelligence (AI) and machine learning (ML) methods for spatial and remote sensing data analysis"
+   ],
+   "email": "wnozigp@umk.pl"
+  },
   "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1526/": {
    "tasks": [
     "The Faculty of Architecture is looking for a candidate for the position of research and teaching assistant in the Department of Architectural and Constructive Design, in the field of scientific discipline, architecture and urban planning. A person with...",
@@ -34,23 +34,19 @@
    ],
    "email": "praca.w1@pwr.edu.pl"
   },
-  "https://www.arl-net.de/de/content/job-boerse/wissenschaftlicher-mitarbeiterin-mwd-e-13-tv-l-100-stadt-und-regionalforschung": {
-   "contact": "Prof. Dr. Alexander Follmann",
-   "email": "governance@uni-trier.de"
-  },
-  "https://www.fh-erfurt.de/stellenangebote/wissenschaftliche-r-mitarbeiter-in-im-forschungsprojekt-dritte-orte-isp-job-id-27-2026-bite-7322042723d0": {
-   "apply_url": "https://jobs.fh-erfurt.de/de/jobposting/7322042723d0d4167827f72ffcef883d160478030/apply"
-  },
-  "https://www.uni-trier.de/fileadmin/organisation/ABT3/Stellen_WissMitarbeiter/a58_26_WissMA_FB_VI_Geographie.pdf": {
-   "contact": "Prof. Dr. Alexander Follmann",
-   "email": "governance@uni-trier.de"
-  },
   "https://www.bc3research.org/en/job_offer/postdoctoral-researcher-for-afri-can-project/": {
    "tasks": [
     "The Postdoctoral Researcher will play a key supporting role to the coordination and technical supervision of the project, working under the supervision of the Principal Investigator Prof. Unai Pascual and Ferdinando Vill…"
    ],
    "contact": "Prof. Unai Pascual",
    "email": "unai.pascual@bc3research.org"
+  },
+  "https://www.arl-net.de/de/content/job-boerse/wissenschaftlicher-mitarbeiterin-mwd-e-13-tv-l-100-stadt-und-regionalforschung": {
+   "contact": "Prof. Dr. Alexander Follmann",
+   "email": "governance@uni-trier.de"
+  },
+  "https://www.fh-erfurt.de/stellenangebote/wissenschaftliche-r-mitarbeiter-in-im-forschungsprojekt-dritte-orte-isp-job-id-27-2026-bite-7322042723d0": {
+   "apply_url": "https://jobs.fh-erfurt.de/de/jobposting/7322042723d0d4167827f72ffcef883d160478030/apply"
   },
   "https://jobs.uni-jena.de/jobposting/1fea34cfb26373b5eba73bdf1ecab17f29e061be0": {
    "tasks": [
@@ -68,6 +64,10 @@
    "contact": "Prof. Dr. Alexander Brenning",
    "email": "alexander.brenning@uni-jena.de",
    "apply_url": "https://jobs.uni-jena.de/en/jobposting/1fea34cfb26373b5eba73bdf1ecab17f29e061be0/apply"
+  },
+  "https://www.uni-trier.de/fileadmin/organisation/ABT3/Stellen_WissMitarbeiter/a58_26_WissMA_FB_VI_Geographie.pdf": {
+   "contact": "Prof. Dr. Alexander Follmann",
+   "email": "governance@uni-trier.de"
   },
   "https://www.uni-augsburg.de/en/jobs-und-karriere/stellenangebote/2026/12/09/scientific-researcher-mfd-faculty-of-applied-computer-science/": {
    "contact": "Dr. Andreas Benz",
