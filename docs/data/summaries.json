@@ -1,6 +1,19 @@
 {
- "generated": "2026-12-19",
+ "generated": "2026-12-20",
  "items": {
+  "https://www.uni-augsburg.de/en/jobs-und-karriere/stellenangebote/2026/12/09/scientific-researcher-mfd-faculty-of-applied-computer-science/": {
+   "contact": "Dr. Andreas Benz",
+   "email": "schmidt@geo.uni-augsburg.de"
+  },
+  "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1526/": {
+   "tasks": [
+    "The Faculty of Architecture is looking for a candidate for the position of research and teaching assistant in the Department of Architectural and Constructive Design, in the field of scientific discipline, architecture and urban planning. A person with...",
+    "Period of employment and remuneration: 2 years (fixed-term employment contract with possibility of extension. Employment in accordance with the provisions of the Labour Code, the Law on Higher Education and Science, OJ of 2023, item 742 ...",
+    "Our Requirements",
+    "The competition is open to candidates who meet the conditions laid down in the Act of 20 July 2018. – Law on Higher Education and Science (Journal of Laws of 2023, item 742 as amended) and the Statute of the Technical University of Wrocław..."
+   ],
+   "email": "praca.w1@pwr.edu.pl"
+  },
   "https://www.arl-net.de/de/content/job-boerse/wissenschaftlicher-mitarbeiterin-urban-data-analyst-hcu-hamburg": {
    "tasks": [
     "Conception, development and coding of innovative urban technologies based on AI and geodata methods in an interdisciplinary team",
@@ -16,23 +29,9 @@
    ],
    "email": "HCU-bewerbung@vw.hcu-hamburg.de"
   },
-  "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1407/": {
-   "tasks": [
-    "Working as an Assistant/Addict in the Department of Geoinformatics and Environmental Teledetection.",
-    "Our Requirements",
-    "a doctorate in science and natural sciences in the discipline of Earth science and the environment or related,",
-    "scientific achievements in geoinformation, environmental remote sensing and GeoAI, including the use of artificial intelligence (AI) and machine learning (ML) methods for spatial and remote sensing data analysis"
-   ],
-   "email": "wnozigp@umk.pl"
-  },
-  "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1526/": {
-   "tasks": [
-    "The Faculty of Architecture is looking for a candidate for the position of research and teaching assistant in the Department of Architectural and Constructive Design, in the field of scientific discipline, architecture and urban planning. A person with...",
-    "Period of employment and remuneration: 2 years (fixed-term employment contract with possibility of extension. Employment in accordance with the provisions of the Labour Code, the Law on Higher Education and Science, OJ of 2023, item 742 ...",
-    "Our Requirements",
-    "The competition is open to candidates who meet the conditions laid down in the Act of 20 July 2018. – Law on Higher Education and Science (Journal of Laws of 2023, item 742 as amended) and the Statute of the Technical University of Wrocław..."
-   ],
-   "email": "praca.w1@pwr.edu.pl"
+  "https://www.uni-trier.de/fileadmin/organisation/ABT3/Stellen_WissMitarbeiter/a58_26_WissMA_FB_VI_Geographie.pdf": {
+   "contact": "Prof. Dr. Alexander Follmann",
+   "email": "governance@uni-trier.de"
   },
   "https://www.bc3research.org/en/job_offer/postdoctoral-researcher-for-afri-can-project/": {
    "tasks": [
@@ -65,13 +64,14 @@
    "email": "alexander.brenning@uni-jena.de",
    "apply_url": "https://jobs.uni-jena.de/en/jobposting/1fea34cfb26373b5eba73bdf1ecab17f29e061be0/apply"
   },
-  "https://www.uni-trier.de/fileadmin/organisation/ABT3/Stellen_WissMitarbeiter/a58_26_WissMA_FB_VI_Geographie.pdf": {
-   "contact": "Prof. Dr. Alexander Follmann",
-   "email": "governance@uni-trier.de"
-  },
-  "https://www.uni-augsburg.de/en/jobs-und-karriere/stellenangebote/2026/12/09/scientific-researcher-mfd-faculty-of-applied-computer-science/": {
-   "contact": "Dr. Andreas Benz",
-   "email": "schmidt@geo.uni-augsburg.de"
+  "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1407/": {
+   "tasks": [
+    "Working as an Assistant/Addict in the Department of Geoinformatics and Environmental Teledetection.",
+    "Our Requirements",
+    "a doctorate in science and natural sciences in the discipline of Earth science and the environment or related,",
+    "scientific achievements in geoinformation, environmental remote sensing and GeoAI, including the use of artificial intelligence (AI) and machine learning (ML) methods for spatial and remote sensing data analysis"
+   ],
+   "email": "wnozigp@umk.pl"
   }
  }
 }
