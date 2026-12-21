@@ -59,6 +59,10 @@ switches to all positions.
    institution's homepage and writes candidate job pages to `data/discovery.json`, to help find
    pages worth adding to the registry.
 
+## Languages
+
+The website is in Farsi by default, with a button in the header to switch to English (the choice is remembered in the browser; `?lang=en` also works). All interface texts are in `docs/i18n.js` as `key: [Farsi, English]`; the page switches to right-to-left in Farsi. Job titles, institutions and task summaries stay in English. Farsi search words (for example سیل, مسکن, بارسلونا) are turned into the English words used in the listings.
+
 ## Good manners
 
 The collector identifies itself as `PositionFinderBot` with a link to this repository, respects every

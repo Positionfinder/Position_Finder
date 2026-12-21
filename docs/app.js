@@ -1,6 +1,10 @@
 (() => {
   const $ = (s) => document.querySelector(s);
-  const COUNTRY = { ES: "Spain", DE: "Germany", PL: "Poland", CZ: "Czech Republic", RO: "Romania", TR: "Turkey" };
+  const I = window.PF_I18N, t = I.t;
+  const COUNTRY_CODES = ["ES", "DE", "PL", "CZ", "RO", "TR"];
+  const cname = (c) => (COUNTRY_CODES.includes(c) ? I.country(c) : c);
+  const tn = (id) => I.topicName(id, TOPICS[id] && TOPICS[id].name);   // topic name in the interface language
+  const fn = (id) => I.fieldName(id, FIELDS[id] && FIELDS[id].name);   // field name in the interface language
   const state = { field: "all", country: "all", level: "all", source: "all", topics: new Set(), q: "", region: "", sort: "new", matchf: "all", calls: false };
   let DATA = { items: [] };
   let SUM = {};
@@ -24,8 +28,9 @@
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const today = new Date(); today.setHours(0, 0, 0, 0);
   const daysTo = (iso) => Math.round((new Date(iso + "T00:00:00") - today) / 86400000);
-  const fmt = (iso) => new Date(iso + "T00:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
-  const STAGE = { R1: "PhD & master's", R2: "Postdoc / recognised researcher", R3: "Established researcher", R4: "Leading researcher" };
+  const fmt = (iso) => I.fmtDate(iso);
+  const daysLeft = (d) => (d === 0 ? t("d_today") : d === 1 ? t("d_1") : t("d_n", { n: d }));
+  let openUrl = null;       // position shown in the detail panel (re-drawn when the language changes)
   const SHOW_COUNTRIES = new Set(["ES", "DE"]); // the site covers Spain and Germany for now
   // Only the employer's own page is ever linked: never LinkedIn, EURAXESS or other aggregators.
   const AGG = /linkedin\.com|euraxess|facultyradar|indeed\.|glassdoor/i;
@@ -45,7 +50,7 @@
     if (/\bR1\b|ph\.?\s?d\.? (student|candidate)|doctorand|doktorand|predoc/i.test(t)) return "R1";
     return "R2";
   }
-  const levelLabel = (it) => it.kind === "call" ? "Fellowship call, all fields" : it.level === "professional" ? "Professional" : (s => s ? `${s} · ${STAGE[s]}` : "Researcher")(stageOf(it));
+  const levelLabel = (it) => it.kind === "call" ? t("lvl_call") : it.level === "professional" ? t("lvl_pro") : (s => s ? `${s} · ${t("stage_" + s)}` : t("lvl_res"))(stageOf(it));
   const CC = (c) => c || "ES";
 
   // ---------- topic detection (same patterns as the collector, collector/match.py) ----------
@@ -83,7 +88,7 @@
     }
     let pct = Math.min(100, Math.round((100 * raw) / 8));
     if (!core) pct = Math.min(pct, 55);
-    it._hit = hit.sort((a, b) => b[1] - a[1]).map(([id]) => TOPICS[id].name);
+    it._hit = hit.sort((a, b) => b[1] - a[1]).map(([id]) => id);
     return (it._score = pct);
   }
   const resetScores = () => DATA.items.forEach((i) => { delete i._score; delete i._hit; });
@@ -118,36 +123,36 @@
       if (!window.mammoth) await loadScript("https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.6.0/mammoth.browser.min.js");
       return (await window.mammoth.extractRawText({ arrayBuffer: await f.arrayBuffer() })).value;
     }
-    if (n.endsWith(".doc")) throw new Error("Old .doc files can't be read. Save it as PDF or .docx, or paste the text.");
+    if (n.endsWith(".doc")) throw new Error("doc");
     return await f.text();
   }
   async function useText(text, name) {
-    if (!text || text.trim().length < 80) { cvMsg("Couldn't find enough text in that file. Try another format or paste the text."); return; }
+    if (!text || text.trim().length < 80) { cvMsg(t("cv_err_text")); return; }
     const p = profileFrom(text, name);
-    if (Object.keys(p.w).length < 2) { cvMsg("Your CV mentions very few of the research topics we track (urban planning, geography, GIS, landscape, climate adaptation, housing and related fields), so matching wouldn't be meaningful."); return; }
+    if (Object.keys(p.w).length < 2) { cvMsg(t("cv_err_topics")); return; }
     CV = p; save(CVKEY, CV); resetScores();
     state.sort = "match"; state.matchf = "all"; syncControls();
     drawCV(); render();
     document.getElementById("results").scrollIntoView({ behavior: "smooth" });
   }
   function cvMsg(t) { $("#cvState").innerHTML = `<p class="cvmsg">${esc(t)}</p>` + cvUploadButton(); }
-  const cvUploadButton = () => `<button type="button" class="btn wide" data-cv-upload>Upload CV</button><p class="cvsmall">PDF, Word (.docx) or text. Read in your browser only; never uploaded.</p>`;
+  const cvUploadButton = () => `<button type="button" class="btn wide" data-cv-upload>${esc(t("cv_upload"))}</button><p class="cvsmall">${esc(t("cv_small"))}</p>`;
 
-  const WLABEL = { 3: "Main", 2: "Related", 1: "Minor" };
+  const WLABEL = (w) => t("w" + w);
   function drawCV() {
     const has = !!CV;
-    $("#cvCtaText").textContent = has ? "Update my CV" : "Match positions to my CV";
+    $("#cvCtaText").textContent = has ? t("cv_cta_update") : t("cv_cta");
     $("#statStrongWrap").hidden = !has;
     $("#matchf").disabled = !has;
     if (!has) {
-      $("#cvState").innerHTML = `<p class="cvsmall">Add your CV to see how well each position fits your research. The list is then ranked by your match.</p>` + cvUploadButton();
+      $("#cvState").innerHTML = `<p class="cvsmall">${esc(t("cv_empty"))}</p>` + cvUploadButton();
       return;
     }
     const ws = Object.entries(CV.w).sort((a, b) => b[1] - a[1]);
-    $("#cvState").innerHTML = `<p class="cvfile"><b>${esc(CV.name || "Your CV")}</b> · ${esc(fmt(CV.date))}</p>
-      <p class="cvsmall">Topics found in your CV. Click a topic to change its weight; “Minor” → removed.</p>
-      <div class="cvtopics">${ws.map(([id, w]) => `<button type="button" class="cvt w${w}" data-tid="${id}" title="Weight: ${WLABEL[w]}. Click to change."><span>${esc(TOPICS[id] ? TOPICS[id].name : id)}</span><em>${WLABEL[w]}</em></button>`).join("")}</div>
-      <div class="cvact"><button type="button" class="ghost" data-cv-upload>Replace CV</button><button type="button" class="ghost" id="cvRemove">Remove CV</button></div>`;
+    $("#cvState").innerHTML = `<p class="cvfile"><b dir="auto">${esc(CV.name === "Pasted text" ? t("cv_pasted") : CV.name || t("cv_yours"))}</b> · ${esc(fmt(CV.date))}</p>
+      <p class="cvsmall">${esc(t("cv_help"))}</p>
+      <div class="cvtopics">${ws.map(([id, w]) => `<button type="button" class="cvt w${w}" data-tid="${id}" title="${esc(t("w_title", { w: WLABEL(w) }))}"><span>${esc(TOPICS[id] ? tn(id) : id)}</span><em>${esc(WLABEL(w))}</em></button>`).join("")}</div>
+      <div class="cvact"><button type="button" class="ghost" data-cv-upload>${esc(t("cv_replace"))}</button><button type="button" class="ghost" id="cvRemove">${esc(t("cv_remove"))}</button></div>`;
     const n = DATA.items.filter((i) => i.kind !== "call" && inScope(i) && (scoreFor(i) ?? 0) >= STRONG).length;
     $("#statStrong").textContent = n;
   }
@@ -193,10 +198,10 @@
   }
 
   function matchBox(it) {
-    if (it.kind === "call") return `<div class="fit none"><span>Open to all fields</span></div>`;
-    if (!CV) return `<button type="button" class="fit none add" data-cv-upload><span>Add your CV<br>to see your match</span></button>`;
+    if (it.kind === "call") return `<div class="fit none"><span>${esc(t("fit_all"))}</span></div>`;
+    if (!CV) return `<button type="button" class="fit none add" data-cv-upload><span>${t("fit_add")}</span></button>`;
     const v = scoreFor(it); const cls = v >= STRONG ? "hi" : v >= 40 ? "mid" : "lo";
-    return `<div class="fit ${cls}" title="${it._hit.length ? "Matches your CV: " + esc(it._hit.join(", ")) : "Few topics from your CV"}"><span class="fl">Your match</span><b class="mono">${v}%</b><span class="bar"><i style="--w:${v}%"></i></span></div>`;
+    return `<div class="fit ${cls}" title="${it._hit.length ? esc(t("fit_hit", { list: it._hit.map(tn).join(lang() === "fa" ? "، " : ", ") })) : esc(t("fit_few"))}"><span class="fl">${esc(t("fit_label"))}</span><b class="mono">${v}%</b><span class="bar"><i style="--w:${v}%"></i></span></div>`;
   }
 
   // Titles the translator hasn't handled yet: replace the most common German/Spanish job-title words.
@@ -216,25 +221,25 @@
     const en = enTitle(it);
     const orig = "";
     const isNew = it.first_seen && daysTo(it.first_seen) >= -7;
-    let dl = '<div class="dl">Deadline<strong>Not stated</strong></div>';
+    let dl = `<div class="dl">${esc(t("dl"))}<strong>${esc(t("dl_none"))}</strong></div>`;
     if (it.deadline) {
       const d = daysTo(it.deadline);
-      const left = d >= 0 && d <= 45 ? `<span class="left">${d === 0 ? "Closes today" : d === 1 ? "1 day left" : d + " days left"}</span>` : "";
-      dl = `<div class="dl${d <= 7 ? " soon" : ""}"${it.deadline_estimated ? ' title="Estimated from the call text. Check the announcement."' : ""}>Deadline<strong>${it.deadline_estimated ? "≈ " : ""}${fmt(it.deadline)}</strong>${left}</div>`;
+      const left = d >= 0 && d <= 45 ? `<span class="left">${esc(daysLeft(d))}</span>` : "";
+      dl = `<div class="dl${d <= 7 ? " soon" : ""}"${it.deadline_estimated ? ` title="${esc(t("dl_est"))}"` : ""}>${esc(t("dl"))}<strong>${it.deadline_estimated ? "≈ " : ""}${esc(fmt(it.deadline))}</strong>${left}</div>`;
     }
     const loc = [it.city, it.region].filter(Boolean).filter((v, i, a) => a.indexOf(v) === i).join(", ");
-    const sub = [...new Set([levelLabel(it), ...fieldsOf(it).map((f) => FIELDS[f].name), ...(it.topics || []).slice(0, 2)])].map(esc).join(" · ");
+    const sub = [...new Set([levelLabel(it), ...fieldsOf(it).map(fn), ...(it.topics || []).slice(0, 2).map((n) => (NAME2ID[n] ? tn(NAME2ID[n]) : n))])].map(esc).join(" · ");
     return `<article class="job">
       <div class="job-main">
-        <h3><a href="${esc(applyUrl(it))}" data-open="${esc(it.url)}">${esc(en)}</a>${isNew ? '<span class="new">New</span>' : ""}</h3>${orig}
-        <p class="meta">${esc(it.institution)}${loc ? " · " + esc(loc) : ""}<span class="cc" title="${esc(COUNTRY[CC(it.country)])}">${esc(CC(it.country))}</span></p>
+        <h3 dir="ltr" class="ltr"><a href="${esc(applyUrl(it))}" data-open="${esc(it.url)}">${esc(en)}</a>${isNew ? `<span class="new">${esc(t("new"))}</span>` : ""}</h3>${orig}
+        <p class="meta ltr">${esc(it.institution)}${loc ? " · " + esc(loc) : ""}<span class="cc" title="${esc(cname(CC(it.country)))}">${esc(CC(it.country))}</span></p>
         <p class="sub">${sub}</p>
         ${it.note ? `<p class="note">${esc(it.note)}</p>` : ""}
       </div>
       ${matchBox(it)}
       ${dl}
       <div class="actions">
-        <button type="button" class="btn" data-open="${esc(it.url)}">View posting</button>
+        <button type="button" class="btn" data-open="${esc(it.url)}">${esc(t("view"))}</button>
       </div>
     </article>`;
   }
@@ -258,45 +263,47 @@
     });
     pins.innerHTML = Object.entries(PTS).map(([c, [x, y]]) => {
       const v = n[c] || 0, r = v > 99 ? 17 : v > 9 ? 14 : 12;
-      return `<g class="pin${v ? "" : " zero"}" data-c="${c}" role="button" tabindex="0" aria-label="${COUNTRY[c]}: ${v} positions"><circle cx="${x}" cy="${y}" r="${r}"/><text x="${x}" y="${y}">${v}</text><title>${COUNTRY[c]}: ${v} open positions</title></g>`;
+      return `<g class="pin${v ? "" : " zero"}" data-c="${c}" role="button" tabindex="0" aria-label="${esc(t("pin_aria", { country: cname(c), n: v }))}"><circle cx="${x}" cy="${y}" r="${r}"/><text x="${x}" y="${y}">${v}</text><title>${esc(t("pin_title", { country: cname(c), n: v }))}</title></g>`;
     }).join("");
   }
 
   // Detail panel: summary of the position (tasks, requirements, contact, deadline, place, application link).
   function openDetail(url) {
     const it = DATA.items.find((i) => i.url === url); if (!it) return;
+    openUrl = url;
     const s = it.summary || SUM[url] || {};
     const en = enTitle(it);
-    const place = [it.city, it.region, COUNTRY[CC(it.country)]].filter(Boolean).filter((v, i, a) => a.indexOf(v) === i).join(", ");
-    let dl = "Not stated in the listing";
-    if (it.deadline) { const d = daysTo(it.deadline); dl = `<span class="${d <= 7 ? "soon" : ""}">${it.deadline_estimated ? "≈ " : ""}${fmt(it.deadline)}${d >= 0 ? ` (${d === 0 ? "closes today" : d === 1 ? "1 day left" : d + " days left"})` : ""}</span>`; }
-    const list = (xs) => `<ul>${xs.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>`;
-    const contact = [s.contact ? esc(s.contact) : "", s.email ? `<a href="mailto:${esc(s.email)}">${esc(s.email)}</a>` : ""].filter(Boolean).join(" · ");
+    const place = [it.city, it.region, cname(CC(it.country))].filter(Boolean).filter((v, i, a) => a.indexOf(v) === i).map((x) => `<bdi>${esc(x)}</bdi>`).join(lang() === "fa" ? "، " : ", ");
+    let dl = esc(t("d_dl_none"));
+    if (it.deadline) { const d = daysTo(it.deadline); dl = `<span class="${d <= 7 ? "soon" : ""}">${it.deadline_estimated ? "≈ " : ""}${esc(fmt(it.deadline))}${d >= 0 ? ` (${esc(daysLeft(d))})` : ""}</span>`; }
+    const list = (xs) => `<ul dir="ltr" class="ltr">${xs.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>`;
+    const contact = [s.contact ? esc(s.contact) : "", s.email ? `<a href="mailto:${esc(s.email)}">${esc(s.email)}</a>` : ""].filter(Boolean).join(" · ")
+    const contactHtml = contact ? `<bdi>${contact}</bdi>` : "";
     const v = scoreFor(it);
-    const fit = v === null ? (it.kind === "call" ? "" : `<button type="button" class="linkish" data-cv-upload>Add your CV to see it</button>`)
-      : `<b class="mono">${v}%</b>${it._hit.length ? `<span class="muted"> · matches your ${esc(it._hit.slice(0, 4).join(", "))}</span>` : ""}`;
+    const fit = v === null ? (it.kind === "call" ? "" : `<button type="button" class="linkish" data-cv-upload>${esc(t("d_add_cv"))}</button>`)
+      : `<b class="mono">${v}%</b>${it._hit.length ? `<span class="muted"> · ${esc(t("d_hit", { list: it._hit.slice(0, 4).map(tn).join(lang() === "fa" ? "، " : ", ") }))}</span>` : ""}`;
     const has = (s.tasks && s.tasks.length) || (s.requirements && s.requirements.length);
     const apply = applyUrl(it);
     $("#dBody").innerHTML = `
-      <div class="d-top"><span class="d-kind">${esc(levelLabel(it))} · official employer page</span><button type="button" class="d-close" aria-label="Close">×</button></div>
-      <h2 id="dTitle">${esc(en)}</h2>
+      <div class="d-top"><span class="d-kind">${esc(t("d_kind", { level: levelLabel(it) }))}</span><button type="button" class="d-close" aria-label="${esc(t("d_close"))}">×</button></div>
+      <h2 id="dTitle" dir="ltr" class="ltr">${esc(en)}</h2>
       <dl class="d-facts">
-        <dt>Institution</dt><dd>${esc(it.institution)}</dd>
-        <dt>City</dt><dd>${esc(it.city || "–")}</dd>
-        <dt>Location</dt><dd>${esc(place)}</dd>
-        <dt>Deadline</dt><dd>${dl}</dd>
-        <dt>Contact</dt><dd>${contact || '<span class="muted">See the announcement</span>'}</dd>
-        ${fit ? `<dt>Your match</dt><dd>${fit}</dd>` : ""}
+        <dt>${esc(t("d_inst"))}</dt><dd><bdi>${esc(it.institution)}</bdi></dd>
+        <dt>${esc(t("d_city"))}</dt><dd><bdi>${esc(it.city || "–")}</bdi></dd>
+        <dt>${esc(t("d_loc"))}</dt><dd>${place}</dd>
+        <dt>${esc(t("d_deadline"))}</dt><dd>${dl}</dd>
+        <dt>${esc(t("d_contact"))}</dt><dd>${contactHtml || `<span class="muted">${esc(t("d_see"))}</span>`}</dd>
+        ${fit ? `<dt>${esc(t("d_match"))}</dt><dd>${fit}</dd>` : ""}
       </dl>
-      ${s.tasks && s.tasks.length ? `<section class="d-sec"><h3>Main tasks</h3>${list(s.tasks)}</section>` : ""}
-      ${s.requirements && s.requirements.length ? `<section class="d-sec"><h3>Main requirements</h3>${list(s.requirements)}</section>` : ""}
-      ${has ? "" : '<p class="d-none">No summary of the tasks and requirements yet. Open the announcement for the full details.</p>'}
-      ${it.note ? `<p class="d-note">${esc(it.note)}</p>` : ""}
+      ${s.tasks && s.tasks.length ? `<section class="d-sec"><h3>${esc(t("d_tasks"))}</h3>${list(s.tasks)}</section>` : ""}
+      ${s.requirements && s.requirements.length ? `<section class="d-sec"><h3>${esc(t("d_reqs"))}</h3>${list(s.requirements)}</section>` : ""}
+      ${has ? "" : `<p class="d-none">${esc(t("d_nosum"))}</p>`}
+      ${it.note ? `<p class="d-note" dir="ltr">${esc(it.note)}</p>` : ""}
       <div class="d-cta">
-        <a class="btn" href="${esc(apply)}" target="_blank" rel="noopener">Apply on the official page</a>
+        <a class="btn" href="${esc(apply)}" target="_blank" rel="noopener">${esc(t("d_apply"))}</a>
       </div>
-      ${has ? '<p class="d-auto">Summary made from the announcement. Check the official text before applying.</p>' : ""}`;
-    const dlg = $("#detail"); dlg.showModal();
+      ${has ? `<p class="d-auto">${esc(t("d_auto"))}</p>` : ""}`;
+    const dlg = $("#detail"); if (!dlg.open) dlg.showModal();
     dlg.querySelector(".d-close").focus();
   }
 
@@ -309,53 +316,64 @@
     };
     items.sort(by[CV ? state.sort : state.sort === "match" ? "new" : state.sort] || by.new);
     $("#rows").innerHTML = items.length ? items.map(card).join("")
-      : `<div class="empty"><strong>No positions match these filters</strong>Choose another field, clear a topic, set “Match with your CV” to “Any match”, or check back tomorrow.</div>`;
+      : `<div class="empty"><strong>${esc(t("empty_t"))}</strong>${esc(t("empty_b"))}</div>`;
     const total = DATA.items.filter((i) => i.kind !== "call" && inScope(i)).length;
     drawMap();
-    $("#summary").innerHTML = `Showing <b>${items.length}</b> of ${total} open positions${CV ? " · ranked by your CV" : ""}`;
+    document.querySelectorAll("#topics .tgroup").forEach((g) => { g.hidden = state.field !== "all" && g.dataset.f !== state.field; });
+    $("#summary").innerHTML = t("summary", { n: items.length, total, rank: CV ? t("summary_rank") : "" });
   }
 
   function syncControls() {
-    $("#sort").innerHTML = (CV ? [`<option value="match">Best match for my CV</option>`] : []).concat(
-      [`<option value="new">Newest first</option>`, `<option value="deadline">Deadline soonest</option>`]).join("");
+    $("#sort").innerHTML = (CV ? [`<option value="match">${esc(t("sort_match"))}</option>`] : []).concat(
+      [`<option value="new">${esc(t("sort_new"))}</option>`, `<option value="deadline">${esc(t("sort_deadline"))}</option>`]).join("");
     if (!CV && state.sort === "match") state.sort = "new";
     $("#sort").value = state.sort;
-    $("#matchf").innerHTML = CV ? `<option value="all">Any match</option><option value="40">40% or more</option><option value="60">Strong match (60%+)</option>`
-      : `<option value="all">Add your CV first</option>`;
+    $("#matchf").innerHTML = CV ? `<option value="all">${esc(t("match_all"))}</option><option value="40">${esc(t("match_40"))}</option><option value="60">${esc(t("match_60"))}</option>`
+      : `<option value="all">${esc(t("match_first"))}</option>`;
     $("#matchf").value = CV ? state.matchf : "all";
   }
 
   function seg(id, key) {
-    document.querySelectorAll(`#${id} button`).forEach((b) => b.addEventListener("click", () => {
+    $("#" + id).addEventListener("click", (e) => {
+      const b = e.target.closest("button"); if (!b) return;
       document.querySelectorAll(`#${id} button`).forEach((x) => x.classList.remove("on"));
       b.classList.add("on"); state[key] = b.dataset.v; render();
-    }));
+    });
+  }
+  const lang = () => I.lang;
+
+  // Filter controls that depend on the language or on the data (fields, regions, topic chips).
+  function buildFilters(inUse) {
+    const groups = {};
+    DATA.items.forEach((i) => { if (i.region) (groups[CC(i.country)] ||= new Set()).add(i.region); });
+    const sel = $("#region"), cur = state.region;
+    sel.innerHTML = `<option value="">${esc(t("all_regions"))}</option>` + Object.keys(groups).sort().reverse().map((c) =>
+      `<optgroup label="${esc(cname(c))}">${[...groups[c]].sort().map((r) => `<option>${esc(r)}</option>`).join("")}</optgroup>`).join("");
+    sel.value = cur;
+    $("#field").innerHTML = `<button data-v="all"${state.field === "all" ? ' class="on"' : ""}>${esc(t("all"))}</button>` +
+      Object.keys(FIELDS).map((f) => `<button data-v="${f}"${state.field === f ? ' class="on"' : ""}>${esc(fn(f))}</button>`).join("");
+    $("#topics").innerHTML = Object.entries(FIELDS).map(([f, x]) => {
+      const ids = x.topics.filter((id) => TOPICS[id] && inUse.has(id));
+      return ids.length ? `<div class="tgroup" data-f="${f}"${state.field !== "all" && state.field !== f ? " hidden" : ""}><span class="tg">${esc(fn(f))}</span>${ids.map((id) =>
+        `<button class="chip${state.topics.has(id) ? " on" : ""}" data-t="${id}">${esc(tn(id))}</button>`).join("")}</div>` : "";
+    }).join("");
   }
 
   function setup() {
-    const groups = {};
-    DATA.items.forEach((i) => { if (i.region) (groups[CC(i.country)] ||= new Set()).add(i.region); });
-    $("#region").insertAdjacentHTML("beforeend", Object.keys(groups).sort().reverse().map((c) =>
-      `<optgroup label="${COUNTRY[c]}">${[...groups[c]].sort().map((r) => `<option>${esc(r)}</option>`).join("")}</optgroup>`).join(""));
-    // Fields and their topics (only topics that occur in today's positions)
+    // Fields, regions and topics (only topics that occur in today's positions)
     const inUse = new Set(DATA.items.filter(inScope).flatMap((i) => Object.keys(strengthOf(i)).filter((id) => strengthOf(i)[id] >= 1)));
-    $("#field").innerHTML = `<button data-v="all" class="on">All</button>` +
-      Object.entries(FIELDS).map(([f, x]) => `<button data-v="${f}">${esc(x.name)}</button>`).join("");
-    $("#topics").innerHTML = Object.entries(FIELDS).map(([f, x]) => {
-      const ids = x.topics.filter((id) => TOPICS[id] && inUse.has(id));
-      return ids.length ? `<div class="tgroup" data-f="${f}"><span class="tg">${esc(x.name)}</span>${ids.map((id) =>
-        `<button class="chip" data-t="${id}">${esc(TOPICS[id].name)}</button>`).join("")}</div>` : "";
-    }).join("");
+    buildFilters(inUse);
+    I.onChange(() => {
+      buildFilters(inUse); syncControls(); drawCV(); render();
+      if ($("#detail").open && openUrl) openDetail(openUrl);
+    });
     $("#topics").addEventListener("click", (e) => {
       const b = e.target.closest(".chip"); if (!b) return;
       const t = b.dataset.t; state.topics.has(t) ? state.topics.delete(t) : state.topics.add(t);
       b.classList.toggle("on"); render();
     });
-    $("#field").addEventListener("click", () => {
-      document.querySelectorAll("#topics .tgroup").forEach((g) => { g.hidden = state.field !== "all" && g.dataset.f !== state.field; });
-    });
     seg("field", "field"); seg("country", "country"); seg("level", "level"); seg("source", "source");
-    $("#q").addEventListener("input", (e) => { state.q = e.target.value.trim().toLowerCase(); render(); });
+    $("#q").addEventListener("input", (e) => { state.q = I.expandQuery(e.target.value); render(); });
     $("#region").addEventListener("change", (e) => { state.region = e.target.value; render(); });
     $("#sort").addEventListener("change", (e) => { state.sort = e.target.value; render(); });
     $("#matchf").addEventListener("change", (e) => { state.matchf = e.target.value; render(); });
@@ -367,6 +385,7 @@
     });
     const dlg = $("#detail");
     dlg.addEventListener("click", (e) => { if (e.target === dlg || e.target.closest(".d-close")) dlg.close(); });
+    dlg.addEventListener("close", () => { openUrl = null; });
 
     // CV: any [data-cv-upload] button opens the file picker
     document.addEventListener("click", (e) => {
@@ -381,8 +400,8 @@
     });
     $("#cvFile").addEventListener("change", async (e) => {
       const f = e.target.files[0]; e.target.value = ""; if (!f) return;
-      $("#cvState").innerHTML = `<p class="cvmsg">Reading ${esc(f.name)}…</p>`;
-      try { await useText(await readFile(f), f.name); } catch (err) { cvMsg(err && err.message && /\.doc/.test(err.message) ? err.message : "Couldn't read that file. Try PDF, .docx or plain text, or paste the text."); }
+      $("#cvState").innerHTML = `<p class="cvmsg">${esc(t("cv_reading", { name: f.name }))}</p>`;
+      try { await useText(await readFile(f), f.name); } catch (err) { cvMsg(err && err.message === "doc" ? t("cv_err_doc") : t("cv_err_read")); }
     });
     $("#cvTextGo").addEventListener("click", () => useText($("#cvText").value, "Pasted text"));
 
@@ -430,5 +449,5 @@
       DATA = { ...d, items: [...d.items, ...extra].filter((i) => SHOW_COUNTRIES.has(CC(i.country)) && applyUrl(i)) };
       setup(); render();
     })
-    .catch(() => { $("#summary").textContent = "Couldn't load positions. Please try again later."; });
+    .catch(() => { $("#summary").textContent = t("load_err"); });
 })();
