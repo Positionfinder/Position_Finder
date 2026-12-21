@@ -894,5 +894,71 @@
 "lang": "ca",
 "tasks_en": [],
 "requirements_en": []
+},
+"https://cido.diba.cat/oposicions/20753918/1-placa-de-tecnic-mitja-arquitecte-tecnic-ajuntament-de-manlleu": {
+"tasks": [],
+"requirements": [],
+"contact": "",
+"email": "",
+"apply_url": "",
+"fetched": "2026-12-21",
+"status": "ok",
+"lang": "es",
+"tasks_en": [],
+"requirements_en": []
+},
+"https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1609/": {
+"tasks": [
+"Katedra Urbanistyki i Gospodarki Przestrzennej na Wydziale Architektury Politechniki Wrocławskiej poszukuje kandydatki lub kandydata na stanowisko adiunkta w grupie pracowników badawczo-dydaktycznych. Osobie zatrudnionej…",
+"Okres zatrudnienia i wynagrodzenie: 2 lata (umowa o pracę na czas określony z możliwością przedłużenia. Zatrudnienie zgodne z przepisami Kodeksu Pracy, Ustawą Prawo o Szkolnictwie Wyższym i Nauce, Dz.U. z 2023, poz. 742 …",
+"Planowany termin zatrudnienia: marzec 2027"
+],
+"requirements": [],
+"contact": "",
+"email": "praca.w1@pwr.edu.pl",
+"apply_url": "",
+"fetched": "2026-12-21",
+"status": "ok",
+"lang": "pl",
+"tasks_en": [
+"Chair of Urban Studies and Spatial Economy at the Faculty of Architecture of Wroclaw University of Technology is looking for a candidate or candidate for the position of assistant in a group of research and educational staff. Person employed...",
+"Period of employment and remuneration: 2 years (fixed-term employment contract with possibility of extension. Employment in accordance with the provisions of the Labour Code, the Law on Higher Education and Science, OJ of 2023, item 742 ...",
+"Date of employment planned: March 2027"
+],
+"requirements_en": []
+},
+"https://uni-freiburg.de/stellenangebot/00005345": {
+"tasks": [],
+"requirements": [],
+"contact": "Dr. Dimitry Wintermantel",
+"email": "dimitry.wintermantel@mail.nature.uni-freiburg.de",
+"apply_url": "https://intranet.uni-freiburg.de/path/app/?rq_AppGuid=20CFB93D80203FD9A12398FEA7BED5EBD381C987&rq_TargetPageGuid=09DD9ACF06A6B2FD8DBCD2D44D3AD7171A7411C9&qs_STRID=F08BB045437332C8194764A885BE061BAD624228&qs_StellenGUID=F08BB045437332C8194764A885BE061BAD624228",
+"fetched": "2026-12-21",
+"status": "ok",
+"lang": "en",
+"tasks_en": [],
+"requirements_en": []
+},
+"https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1611/": {
+"tasks": [
+"Rekrutacja na stanowisko adiunkta/adiunktki w grupie pracowników/pracowniczek badawczo-dydaktycznych w dyscyplinie ekonomia i finanse, geografia społeczno-ekonomiczna i gospodarka przestrzenna.",
+"Nasze wymagania",
+"stopień naukowy doktora w dyscyplinie geografia społeczno-ekonomiczna i gospodarka przestrzenna,",
+"gotowość do reprezentowania dziedziny nauk społecznych w dyscyplinach: geografia społeczno-ekonomiczna i gospodarka przestrzenna oraz ekonomia i finanse,"
+],
+"requirements": [],
+"contact": "",
+"email": "weronika.mikolajczyk@uni.lodz.pl",
+"apply_url": "",
+"fetched": "2026-12-21",
+"status": "ok",
+"lang": "pl",
+"tasks_en": [
+"Recruitment to the position of assistant/addict in the group of employees/R&D workers in the discipline of economics and finance, socio-economic geography and spatial economy.",
+"Our Requirements",
+"the degree of doctor in socio-economic geography and spatial economy discipline,",
+"readiness to represent social sciences in disciplines: socio-economic geography and spatial economy and economics and finance;"
+],
+"requirements_en": []
 }
 }
