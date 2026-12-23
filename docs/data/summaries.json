@@ -1,48 +1,13 @@
 {
- "generated": "2026-12-22",
+ "generated": "2026-12-23",
  "items": {
-  "https://empleo.provivienda.org/jobs/tecnico-a-de-inclusion-en-area-de-vivienda-aviles-ref-tciv-intvi-av-ee70616c-bac0-449c-bcad-b1e9a2b63879": {
-   "requirements": [
-    "Career and development opportunities.",
-    "Participation in social innovation, digital transformation and agility."
-   ]
+  "https://uni-freiburg.de/stellenangebot/00005345": {
+   "contact": "Dr. Dimitry Wintermantel",
+   "email": "dimitry.wintermantel@mail.nature.uni-freiburg.de",
+   "apply_url": "https://intranet.uni-freiburg.de/path/app/?rq_AppGuid=20CFB93D80203FD9A12398FEA7BED5EBD381C987&rq_TargetPageGuid=09DD9ACF06A6B2FD8DBCD2D44D3AD7171A7411C9&qs_STRID=F08BB045437332C8194764A885BE061BAD624228&qs_StellenGUID=F08BB045437332C8194764A885BE061BAD624228"
   },
-  "https://www.arl-net.de/de/content/job-boerse/wissenschaftlicher-mitarbeiterin-urban-data-analyst-hcu-hamburg": {
-   "tasks": [
-    "Conception, development and coding of innovative urban technologies based on AI and geodata methods in an interdisciplinary team",
-    "exploration of diverse topics of urban and land development; Continuation of research and development for the algorithmic determination of urban densification potentials",
-    "Creative collaboration with a practical partner: Idea development and testing of prototypes with specialists:",
-    "Researching the state of science and technology on the use of AI and other innovative methods in the urban environment; Reflection of project results in scientific formats"
-   ],
-   "requirements": [
-    "Requirements",
-    "University degree (master or equivalent) in the field of environment (urban/spatial planning), geography, architecture, real estate, geoinformatics or a comparable field of study",
-    "Proven knowledge of GIS software or IT solutions/programming languages commonly used in the context of digital urban research",
-    "Interested in working with urban data in a scientific environment and in a wide range of application fields"
-   ],
-   "email": "HCU-bewerbung@vw.hcu-hamburg.de"
-  },
-  "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1407/": {
-   "tasks": [
-    "Working as an Assistant/Addict in the Department of Geoinformatics and Environmental Teledetection.",
-    "Our Requirements",
-    "a doctorate in science and natural sciences in the discipline of Earth science and the environment or related,",
-    "scientific achievements in geoinformation, environmental remote sensing and GeoAI, including the use of artificial intelligence (AI) and machine learning (ML) methods for spatial and remote sensing data analysis"
-   ],
-   "email": "wnozigp@umk.pl"
-  },
-  "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1611/": {
-   "tasks": [
-    "Recruitment to the position of assistant/addict in the group of employees/R&D workers in the discipline of economics and finance, socio-economic geography and spatial economy.",
-    "Our Requirements",
-    "the degree of doctor in socio-economic geography and spatial economy discipline,",
-    "readiness to represent social sciences in disciplines: socio-economic geography and spatial economy and economics and finance;"
-   ],
-   "email": "weronika.mikolajczyk@uni.lodz.pl"
-  },
-  "https://www.uni-trier.de/fileadmin/organisation/ABT3/Stellen_WissMitarbeiter/a58_26_WissMA_FB_VI_Geographie.pdf": {
-   "contact": "Prof. Dr. Alexander Follmann",
-   "email": "governance@uni-trier.de"
+  "https://www.fh-erfurt.de/stellenangebote/wissenschaftliche-r-mitarbeiter-in-im-forschungsprojekt-dritte-orte-isp-job-id-27-2026-bite-7322042723d0": {
+   "apply_url": "https://jobs.fh-erfurt.de/de/jobposting/7322042723d0d4167827f72ffcef883d160478030/apply"
   },
   "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1526/": {
    "tasks": [
@@ -53,16 +18,28 @@
    ],
    "email": "praca.w1@pwr.edu.pl"
   },
-  "https://www.fh-erfurt.de/stellenangebote/wissenschaftliche-r-mitarbeiter-in-im-forschungsprojekt-dritte-orte-isp-job-id-27-2026-bite-7322042723d0": {
-   "apply_url": "https://jobs.fh-erfurt.de/de/jobposting/7322042723d0d4167827f72ffcef883d160478030/apply"
+  "https://empleo.provivienda.org/jobs/tecnico-a-de-inclusion-en-area-de-vivienda-aviles-ref-tciv-intvi-av-ee70616c-bac0-449c-bcad-b1e9a2b63879": {
+   "requirements": [
+    "Career and development opportunities.",
+    "Participation in social innovation, digital transformation and agility."
+   ]
   },
-  "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1609/": {
+  "https://uni-freiburg.de/stellenangebot/00005348": {
    "tasks": [
-    "Chair of Urban Studies and Spatial Economy at the Faculty of Architecture of Wroclaw University of Technology is looking for a candidate or candidate for the position of assistant in a group of research and educational staff. Person employed...",
-    "Period of employment and remuneration: 2 years (fixed-term employment contract with possibility of extension. Employment in accordance with the provisions of the Labour Code, the Law on Higher Education and Science, OJ of 2023, item 742 ...",
-    "Date of employment planned: March 2027"
+    "Linked to our research projects, investigate processes of SCS, particularly connecting compounding land and atmospheric conditions that may modify associated risks and impacts",
+    "Develop and apply innovative methods to analyze processes across scales using various data sets (e.g., dual-pol radar, reanalyses, NWP data, ground-based observational datasets including unconventional data such as crowd…",
+    "Prepare and present work progress and results through scientific meetings and conferences and publications in peer-reviewed journals",
+    "Contribute to the group's joint research activities including preparation of research proposals and field studies, and to the supervision of graduate students"
    ],
-   "email": "praca.w1@pwr.edu.pl"
+   "requirements": [
+    "PhD in climatology, atmospheric sciences, physical geography, environmental statistics, or a related field",
+    "Proven research experience in analysis of weather and climate extremes and/or climate impacts, experience with severe convective storms is a plus",
+    "Advanced knowledge of statistical and ML methods and/or weather and climate models and their application",
+    "Strong Python skills and experience with large datasets"
+   ],
+   "contact": "Prof. Dr. Katharina Schröer",
+   "email": "katharina.schroeer@geographie.uni-freiburg.de",
+   "apply_url": "https://intranet.uni-freiburg.de/path/app/?rq_AppGuid=20CFB93D80203FD9A12398FEA7BED5EBD381C987&rq_TargetPageGuid=09DD9ACF06A6B2FD8DBCD2D44D3AD7171A7411C9&qs_STRID=130A8AF66ECBF5BA53A7E8A8FCA170779634E515&qs_StellenGUID=130A8AF66ECBF5BA53A7E8A8FCA170779634E515"
   },
   "https://jobs.uni-jena.de/jobposting/1fea34cfb26373b5eba73bdf1ecab17f29e061be0": {
    "tasks": [
@@ -81,18 +58,68 @@
    "email": "alexander.brenning@uni-jena.de",
    "apply_url": "https://jobs.uni-jena.de/en/jobposting/1fea34cfb26373b5eba73bdf1ecab17f29e061be0/apply"
   },
-  "https://uni-freiburg.de/stellenangebot/00005345": {
-   "contact": "Dr. Dimitry Wintermantel",
-   "email": "dimitry.wintermantel@mail.nature.uni-freiburg.de",
-   "apply_url": "https://intranet.uni-freiburg.de/path/app/?rq_AppGuid=20CFB93D80203FD9A12398FEA7BED5EBD381C987&rq_TargetPageGuid=09DD9ACF06A6B2FD8DBCD2D44D3AD7171A7411C9&qs_STRID=F08BB045437332C8194764A885BE061BAD624228&qs_StellenGUID=F08BB045437332C8194764A885BE061BAD624228"
+  "https://www.arl-net.de/de/content/job-boerse/wissenschaftlicher-mitarbeiterin-urban-data-analyst-hcu-hamburg": {
+   "tasks": [
+    "Conception, development and coding of innovative urban technologies based on AI and geodata methods in an interdisciplinary team",
+    "exploration of diverse topics of urban and land development; Continuation of research and development for the algorithmic determination of urban densification potentials",
+    "Creative collaboration with a practical partner: Idea development and testing of prototypes with specialists:",
+    "Researching the state of science and technology on the use of AI and other innovative methods in the urban environment; Reflection of project results in scientific formats"
+   ],
+   "requirements": [
+    "Requirements",
+    "University degree (master or equivalent) in the field of environment (urban/spatial planning), geography, architecture, real estate, geoinformatics or a comparable field of study",
+    "Proven knowledge of GIS software or IT solutions/programming languages commonly used in the context of digital urban research",
+    "Interested in working with urban data in a scientific environment and in a wide range of application fields"
+   ],
+   "email": "HCU-bewerbung@vw.hcu-hamburg.de"
+  },
+  "https://www.arl-net.de/de/content/job-boerse/wissenschaftlicher-mitarbeiterin-mwd-e-13-tv-l-100-stadt-und-regionalforschung": {
+   "contact": "Prof. Dr. Alexander Follmann",
+   "email": "governance@uni-trier.de"
+  },
+  "https://www.uni-trier.de/fileadmin/organisation/ABT3/Stellen_WissMitarbeiter/a58_26_WissMA_FB_VI_Geographie.pdf": {
+   "contact": "Prof. Dr. Alexander Follmann",
+   "email": "governance@uni-trier.de"
+  },
+  "https://www.hacesfalta.org/oportunidades/remuneradas/detalle/tecnicoa-de-inclusion-en-area-de-vivienda-aviles-ref-tciv-intvi-av/281248": {
+   "requirements": [
+    "mainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstre@@",
+    "mainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstremainstre@@"
+   ]
+  },
+  "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1407/": {
+   "tasks": [
+    "Working as an Assistant/Addict in the Department of Geoinformatics and Environmental Teledetection.",
+    "Our Requirements",
+    "a doctorate in science and natural sciences in the discipline of Earth science and the environment or related,",
+    "scientific achievements in geoinformation, environmental remote sensing and GeoAI, including the use of artificial intelligence (AI) and machine learning (ML) methods for spatial and remote sensing data analysis"
+   ],
+   "email": "wnozigp@umk.pl"
+  },
+  "https://www.uni-hannover.de/jobs/id/8929": {
+   "email": "vonminden@arch.uni-hannover.de",
+   "apply_url": "https://www.uni-hannover.de/de/datenschutzhinweis-bewerbungen/"
+  },
+  "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1611/": {
+   "tasks": [
+    "Recruitment to the position of assistant/addict in the group of employees/R&D workers in the discipline of economics and finance, socio-economic geography and spatial economy.",
+    "Our Requirements",
+    "the degree of doctor in socio-economic geography and spatial economy discipline,",
+    "readiness to represent social sciences in disciplines: socio-economic geography and spatial economy and economics and finance;"
+   ],
+   "email": "weronika.mikolajczyk@uni.lodz.pl"
   },
   "https://www.uni-augsburg.de/en/jobs-und-karriere/stellenangebote/2026/12/09/scientific-researcher-mfd-faculty-of-applied-computer-science/": {
    "contact": "Dr. Andreas Benz",
    "email": "schmidt@geo.uni-augsburg.de"
   },
-  "https://www.arl-net.de/de/content/job-boerse/wissenschaftlicher-mitarbeiterin-mwd-e-13-tv-l-100-stadt-und-regionalforschung": {
-   "contact": "Prof. Dr. Alexander Follmann",
-   "email": "governance@uni-trier.de"
+  "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1609/": {
+   "tasks": [
+    "Chair of Urban Studies and Spatial Economy at the Faculty of Architecture of Wroclaw University of Technology is looking for a candidate or candidate for the position of assistant in a group of research and educational staff. Person employed...",
+    "Period of employment and remuneration: 2 years (fixed-term employment contract with possibility of extension. Employment in accordance with the provisions of the Labour Code, the Law on Higher Education and Science, OJ of 2023, item 742 ...",
+    "Date of employment planned: March 2027"
+   ],
+   "email": "praca.w1@pwr.edu.pl"
   }
  }
 }
