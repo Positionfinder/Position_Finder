@@ -1040,5 +1040,37 @@
 "lang": "de",
 "tasks_en": [],
 "requirements_en": []
+},
+"https://stellenticket.tu-berlin.de/en/job-offers/209624?namespace=science": {
+"tasks": [
+"Forschungsarbeiten:",
+"wissenschaftliche Arbeit im Rahmen der Forschungsschwerpunkte des Fachgebietes,",
+"Mitarbeit bei der Vorbereitung und Durchführung von Drittmittelprojekten, hier im DFG-geförderten Projekt: \"PIT – Planning Imaginaries in Transformation / Imaginaries der Planung in der Transformation\",",
+"Vortrags- und Publikationstätigkeit zum Forschungsgegenstand,"
+],
+"requirements": [
+"Master/ universitäres Diplom/ gleichwertig",
+"Stadt- & Regionalplanung",
+"Sprachkenntnisse",
+"(sehr gute Kenntnisse)"
+],
+"contact": "Prof. Ludger Gailing Kontakt-E-Mail",
+"email": "Ludger.Gailing@b-tu.de",
+"apply_url": "https://stellenangebote.b-tu.de/de/jobposting/51cd0ca6c8c84f3ab68f978b1d207d047b1d02d90/apply",
+"fetched": "2026-12-24",
+"status": "ok",
+"lang": "de",
+"tasks_en": [
+"Research work:",
+"scientific work within the research priorities of the field,",
+"Participation in the preparation and implementation of third-party funded projects, here in the DFG-funded project: \"PIT – Planning Imaginaries in Transformation / Imaginaries of Planning in Transformation\",",
+"lecture and publication on the research subject,"
+],
+"requirements_en": [
+"Master/university diploma/equivalent",
+"Urban & Regional Planning",
+"Language skills",
+"(very good knowledge)"
+]
 }
 }
