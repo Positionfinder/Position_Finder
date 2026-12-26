@@ -1,30 +1,24 @@
 {
- "generated": "2026-12-25",
+ "generated": "2026-12-26",
  "items": {
-  "https://stellenticket.tu-berlin.de/en/job-offers/209624?namespace=science": {
-   "tasks": [
-    "Research work:",
-    "scientific work within the research priorities of the field,",
-    "Participation in the preparation and implementation of third-party funded projects, here in the DFG-funded project: \"PIT – Planning Imaginaries in Transformation / Imaginaries of Planning in Transformation\",",
-    "lecture and publication on the research subject,"
-   ],
-   "requirements": [
-    "Master/university diploma/equivalent",
-    "Urban & Regional Planning",
-    "Language skills",
-    "(very good knowledge)"
-   ],
-   "contact": "Prof. Ludger Gailing Kontakt-E-Mail",
-   "email": "Ludger.Gailing@b-tu.de",
-   "apply_url": "https://stellenangebote.b-tu.de/de/jobposting/51cd0ca6c8c84f3ab68f978b1d207d047b1d02d90/apply"
-  },
   "https://empleo.provivienda.org/jobs/tecnico-a-de-inclusion-en-area-de-vivienda-aviles-ref-tciv-intvi-av-ee70616c-bac0-449c-bcad-b1e9a2b63879": {
    "requirements": [
     "Career and development opportunities.",
     "Participation in social innovation, digital transformation and agility."
    ]
   },
-  "https://www.uni-trier.de/fileadmin/organisation/ABT3/Stellen_WissMitarbeiter/a58_26_WissMA_FB_VI_Geographie.pdf": {
+  "https://www.fh-erfurt.de/stellenangebote/wissenschaftliche-r-mitarbeiter-in-im-forschungsprojekt-dritte-orte-isp-job-id-27-2026-bite-7322042723d0": {
+   "apply_url": "https://jobs.fh-erfurt.de/de/jobposting/7322042723d0d4167827f72ffcef883d160478030/apply"
+  },
+  "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1609/": {
+   "tasks": [
+    "Chair of Urban Studies and Spatial Economy at the Faculty of Architecture of Wroclaw University of Technology is looking for a candidate or candidate for the position of assistant in a group of research and educational staff. Person employed...",
+    "Period of employment and remuneration: 2 years (fixed-term employment contract with possibility of extension. Employment in accordance with the provisions of the Labour Code, the Law on Higher Education and Science, OJ of 2023, item 742 ...",
+    "Date of employment planned: March 2027"
+   ],
+   "email": "praca.w1@pwr.edu.pl"
+  },
+  "https://www.arl-net.de/de/content/job-boerse/wissenschaftlicher-mitarbeiterin-mwd-e-13-tv-l-100-stadt-und-regionalforschung": {
    "contact": "Prof. Dr. Alexander Follmann",
    "email": "governance@uni-trier.de"
   },
@@ -37,9 +31,18 @@
    ],
    "email": "wnozigp@umk.pl"
   },
-  "https://www.uni-hannover.de/jobs/id/8929": {
-   "email": "vonminden@arch.uni-hannover.de",
-   "apply_url": "https://www.uni-hannover.de/de/datenschutzhinweis-bewerbungen/"
+  "https://www.uni-augsburg.de/en/jobs-und-karriere/stellenangebote/2026/12/09/scientific-researcher-mfd-faculty-of-applied-computer-science/": {
+   "contact": "Dr. Andreas Benz",
+   "email": "schmidt@geo.uni-augsburg.de"
+  },
+  "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1526/": {
+   "tasks": [
+    "The Faculty of Architecture is looking for a candidate for the position of research and teaching assistant in the Department of Architectural and Constructive Design, in the field of scientific discipline, architecture and urban planning. A person with...",
+    "Period of employment and remuneration: 2 years (fixed-term employment contract with possibility of extension. Employment in accordance with the provisions of the Labour Code, the Law on Higher Education and Science, OJ of 2023, item 742 ...",
+    "Our Requirements",
+    "The competition is open to candidates who meet the conditions laid down in the Act of 20 July 2018. – Law on Higher Education and Science (Journal of Laws of 2023, item 742 as amended) and the Statute of the Technical University of Wrocław..."
+   ],
+   "email": "praca.w1@pwr.edu.pl"
   },
   "https://www.arl-net.de/de/content/job-boerse/wissenschaftlicher-mitarbeiterin-urban-data-analyst-hcu-hamburg": {
    "tasks": [
@@ -55,18 +58,6 @@
     "Interested in working with urban data in a scientific environment and in a wide range of application fields"
    ],
    "email": "HCU-bewerbung@vw.hcu-hamburg.de"
-  },
-  "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1526/": {
-   "tasks": [
-    "The Faculty of Architecture is looking for a candidate for the position of research and teaching assistant in the Department of Architectural and Constructive Design, in the field of scientific discipline, architecture and urban planning. A person with...",
-    "Period of employment and remuneration: 2 years (fixed-term employment contract with possibility of extension. Employment in accordance with the provisions of the Labour Code, the Law on Higher Education and Science, OJ of 2023, item 742 ...",
-    "Our Requirements",
-    "The competition is open to candidates who meet the conditions laid down in the Act of 20 July 2018. – Law on Higher Education and Science (Journal of Laws of 2023, item 742 as amended) and the Statute of the Technical University of Wrocław..."
-   ],
-   "email": "praca.w1@pwr.edu.pl"
-  },
-  "https://www.fh-erfurt.de/stellenangebote/wissenschaftliche-r-mitarbeiter-in-im-forschungsprojekt-dritte-orte-isp-job-id-27-2026-bite-7322042723d0": {
-   "apply_url": "https://jobs.fh-erfurt.de/de/jobposting/7322042723d0d4167827f72ffcef883d160478030/apply"
   },
   "https://jobs.uni-jena.de/jobposting/1fea34cfb26373b5eba73bdf1ecab17f29e061be0": {
    "tasks": [
@@ -85,6 +76,14 @@
    "email": "alexander.brenning@uni-jena.de",
    "apply_url": "https://jobs.uni-jena.de/en/jobposting/1fea34cfb26373b5eba73bdf1ecab17f29e061be0/apply"
   },
+  "https://www.uni-hannover.de/jobs/id/8929": {
+   "email": "vonminden@arch.uni-hannover.de",
+   "apply_url": "https://www.uni-hannover.de/de/datenschutzhinweis-bewerbungen/"
+  },
+  "https://www.uni-trier.de/fileadmin/organisation/ABT3/Stellen_WissMitarbeiter/a58_26_WissMA_FB_VI_Geographie.pdf": {
+   "contact": "Prof. Dr. Alexander Follmann",
+   "email": "governance@uni-trier.de"
+  },
   "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1611/": {
    "tasks": [
     "Recruitment to the position of assistant/addict in the group of employees/R&D workers in the discipline of economics and finance, socio-economic geography and spatial economy.",
@@ -93,22 +92,6 @@
     "readiness to represent social sciences in disciplines: socio-economic geography and spatial economy and economics and finance;"
    ],
    "email": "weronika.mikolajczyk@uni.lodz.pl"
-  },
-  "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1609/": {
-   "tasks": [
-    "Chair of Urban Studies and Spatial Economy at the Faculty of Architecture of Wroclaw University of Technology is looking for a candidate or candidate for the position of assistant in a group of research and educational staff. Person employed...",
-    "Period of employment and remuneration: 2 years (fixed-term employment contract with possibility of extension. Employment in accordance with the provisions of the Labour Code, the Law on Higher Education and Science, OJ of 2023, item 742 ...",
-    "Date of employment planned: March 2027"
-   ],
-   "email": "praca.w1@pwr.edu.pl"
-  },
-  "https://www.uni-augsburg.de/en/jobs-und-karriere/stellenangebote/2026/12/09/scientific-researcher-mfd-faculty-of-applied-computer-science/": {
-   "contact": "Dr. Andreas Benz",
-   "email": "schmidt@geo.uni-augsburg.de"
-  },
-  "https://www.arl-net.de/de/content/job-boerse/wissenschaftlicher-mitarbeiterin-mwd-e-13-tv-l-100-stadt-und-regionalforschung": {
-   "contact": "Prof. Dr. Alexander Follmann",
-   "email": "governance@uni-trier.de"
   }
  }
 }
