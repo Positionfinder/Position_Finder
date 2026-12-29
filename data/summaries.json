@@ -1072,5 +1072,41 @@
 "Language skills",
 "(very good knowledge)"
 ]
+},
+"https://cido.diba.cat/seguir-entrada/OPOSICIO/20231222O37": {
+"tasks": [],
+"requirements": [],
+"contact": "",
+"email": "",
+"apply_url": "",
+"fetched": "2026-12-29",
+"status": "ok",
+"lang": "ca",
+"tasks_en": [],
+"requirements_en": []
+},
+"https://cido.diba.cat/oposicions/16596820/1-placa-de-tecnic-superior-arquitecte-consell-comarcal-del-priorat": {
+"tasks": [],
+"requirements": [],
+"contact": "",
+"email": "",
+"apply_url": "",
+"fetched": "2026-12-29",
+"status": "ok",
+"lang": "es",
+"tasks_en": [],
+"requirements_en": []
+},
+"https://cido.diba.cat/oposicions/18040660/1-placa-darquitecte-tecnic-al-departament-de-projectes-i-control-dobres-municipals-ajuntament-de-badalona": {
+"tasks": [],
+"requirements": [],
+"contact": "",
+"email": "",
+"apply_url": "",
+"fetched": "2026-12-29",
+"status": "ok",
+"lang": "ca",
+"tasks_en": [],
+"requirements_en": []
 }
 }
