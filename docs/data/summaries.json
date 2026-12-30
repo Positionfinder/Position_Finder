@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "items": {
   "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1526/": {
    "tasks": [
@@ -10,6 +10,10 @@
    ],
    "email": "praca.w1@pwr.edu.pl"
   },
+  "https://www.uni-trier.de/fileadmin/organisation/ABT3/Stellen_WissMitarbeiter/a58_26_WissMA_FB_VI_Geographie.pdf": {
+   "contact": "Prof. Dr. Alexander Follmann",
+   "email": "governance@uni-trier.de"
+  },
   "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1609/": {
    "tasks": [
     "Chair of Urban Studies and Spatial Economy at the Faculty of Architecture of Wroclaw University of Technology is looking for a candidate or candidate for the position of assistant in a group of research and educational staff. Person employed...",
@@ -18,30 +22,15 @@
    ],
    "email": "praca.w1@pwr.edu.pl"
   },
-  "https://www.uni-trier.de/fileadmin/organisation/ABT3/Stellen_WissMitarbeiter/a58_26_WissMA_FB_VI_Geographie.pdf": {
-   "contact": "Prof. Dr. Alexander Follmann",
-   "email": "governance@uni-trier.de"
-  },
-  "https://www.uni-hannover.de/jobs/id/8929": {
-   "email": "vonminden@arch.uni-hannover.de",
-   "apply_url": "https://www.uni-hannover.de/de/datenschutzhinweis-bewerbungen/"
-  },
-  "https://www.arl-net.de/de/content/job-boerse/wissenschaftlicher-mitarbeiterin-mwd-e-13-tv-l-100-stadt-und-regionalforschung": {
-   "contact": "Prof. Dr. Alexander Follmann",
-   "email": "governance@uni-trier.de"
-  },
   "https://www.uni-augsburg.de/en/jobs-und-karriere/stellenangebote/2026/12/09/scientific-researcher-mfd-faculty-of-applied-computer-science/": {
    "contact": "Dr. Andreas Benz",
    "email": "schmidt@geo.uni-augsburg.de"
   },
-  "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1611/": {
-   "tasks": [
-    "Recruitment to the position of assistant/addict in the group of employees/R&D workers in the discipline of economics and finance, socio-economic geography and spatial economy.",
-    "Our Requirements",
-    "the degree of doctor in socio-economic geography and spatial economy discipline,",
-    "readiness to represent social sciences in disciplines: socio-economic geography and spatial economy and economics and finance;"
-   ],
-   "email": "weronika.mikolajczyk@uni.lodz.pl"
+  "https://empleo.provivienda.org/jobs/tecnico-a-de-inclusion-en-vivienda-mallorca-ref-tiv-ent-mll-e137257c-73b7-4488-9b23-49a6e7b61589": {
+   "requirements": [
+    "Career and development opportunities.",
+    "Participation in social innovation, digital transformation and agility."
+   ]
   },
   "https://www.arl-net.de/de/content/job-boerse/wissenschaftlicher-mitarbeiterin-urban-data-analyst-hcu-hamburg": {
    "tasks": [
@@ -58,6 +47,18 @@
    ],
    "email": "HCU-bewerbung@vw.hcu-hamburg.de"
   },
+  "https://www.fh-erfurt.de/stellenangebote/wissenschaftliche-r-mitarbeiter-in-im-forschungsprojekt-dritte-orte-isp-job-id-27-2026-bite-7322042723d0": {
+   "apply_url": "https://jobs.fh-erfurt.de/de/jobposting/7322042723d0d4167827f72ffcef883d160478030/apply"
+  },
+  "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1611/": {
+   "tasks": [
+    "Recruitment to the position of assistant/addict in the group of employees/R&D workers in the discipline of economics and finance, socio-economic geography and spatial economy.",
+    "Our Requirements",
+    "the degree of doctor in socio-economic geography and spatial economy discipline,",
+    "readiness to represent social sciences in disciplines: socio-economic geography and spatial economy and economics and finance;"
+   ],
+   "email": "weronika.mikolajczyk@uni.lodz.pl"
+  },
   "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1407/": {
    "tasks": [
     "Working as an Assistant/Addict in the Department of Geoinformatics and Environmental Teledetection.",
@@ -67,8 +68,13 @@
    ],
    "email": "wnozigp@umk.pl"
   },
-  "https://www.fh-erfurt.de/stellenangebote/wissenschaftliche-r-mitarbeiter-in-im-forschungsprojekt-dritte-orte-isp-job-id-27-2026-bite-7322042723d0": {
-   "apply_url": "https://jobs.fh-erfurt.de/de/jobposting/7322042723d0d4167827f72ffcef883d160478030/apply"
+  "https://www.arl-net.de/de/content/job-boerse/wissenschaftlicher-mitarbeiterin-mwd-e-13-tv-l-100-stadt-und-regionalforschung": {
+   "contact": "Prof. Dr. Alexander Follmann",
+   "email": "governance@uni-trier.de"
+  },
+  "https://www.uni-hannover.de/jobs/id/8929": {
+   "email": "vonminden@arch.uni-hannover.de",
+   "apply_url": "https://www.uni-hannover.de/de/datenschutzhinweis-bewerbungen/"
   }
  }
 }

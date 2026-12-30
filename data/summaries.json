@@ -1108,5 +1108,23 @@
 "lang": "ca",
 "tasks_en": [],
 "requirements_en": []
+},
+"https://empleo.provivienda.org/jobs/tecnico-a-de-inclusion-en-vivienda-mallorca-ref-tiv-ent-mll-e137257c-73b7-4488-9b23-49a6e7b61589": {
+"tasks": [],
+"requirements": [
+"Oportunidades de carrera y desarrollo profesional.",
+"Participación en procesos de innovación social, transformación digital y agilidad."
+],
+"contact": "",
+"email": "",
+"apply_url": "",
+"fetched": "2026-12-30",
+"status": "ok",
+"lang": "es",
+"tasks_en": [],
+"requirements_en": [
+"Career and development opportunities.",
+"Participation in social innovation, digital transformation and agility."
+]
 }
 }
