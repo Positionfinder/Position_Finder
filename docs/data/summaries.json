@@ -1,6 +1,44 @@
 {
- "generated": "2027-01-01",
+ "generated": "2027-01-02",
  "items": {
+  "https://www.arl-net.de/de/content/job-boerse/wissenschaftlicher-mitarbeiterin-mwd-e-13-tv-l-100-stadt-und-regionalforschung": {
+   "contact": "Prof. Dr. Alexander Follmann",
+   "email": "governance@uni-trier.de"
+  },
+  "https://empleo.provivienda.org/jobs/tecnico-a-de-inclusion-en-vivienda-mallorca-ref-tiv-ent-mll-e137257c-73b7-4488-9b23-49a6e7b61589": {
+   "requirements": [
+    "Career and development opportunities.",
+    "Participation in social innovation, digital transformation and agility."
+   ]
+  },
+  "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1609/": {
+   "tasks": [
+    "Chair of Urban Studies and Spatial Economy at the Faculty of Architecture of Wroclaw University of Technology is looking for a candidate or candidate for the position of assistant in a group of research and educational staff. Person employed...",
+    "Period of employment and remuneration: 2 years (fixed-term employment contract with possibility of extension. Employment in accordance with the provisions of the Labour Code, the Law on Higher Education and Science, OJ of 2023, item 742 ...",
+    "Date of employment planned: March 2027"
+   ],
+   "email": "praca.w1@pwr.edu.pl"
+  },
+  "https://www.uni-hannover.de/jobs/id/8929": {
+   "email": "vonminden@arch.uni-hannover.de",
+   "apply_url": "https://www.uni-hannover.de/de/datenschutzhinweis-bewerbungen/"
+  },
+  "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1526/": {
+   "tasks": [
+    "The Faculty of Architecture is looking for a candidate for the position of research and teaching assistant in the Department of Architectural and Constructive Design, in the field of scientific discipline, architecture and urban planning. A person with...",
+    "Period of employment and remuneration: 2 years (fixed-term employment contract with possibility of extension. Employment in accordance with the provisions of the Labour Code, the Law on Higher Education and Science, OJ of 2023, item 742 ...",
+    "Our Requirements",
+    "The competition is open to candidates who meet the conditions laid down in the Act of 20 July 2018. – Law on Higher Education and Science (Journal of Laws of 2023, item 742 as amended) and the Statute of the Technical University of Wrocław..."
+   ],
+   "email": "praca.w1@pwr.edu.pl"
+  },
+  "https://www.uni-trier.de/fileadmin/organisation/ABT3/Stellen_WissMitarbeiter/a58_26_WissMA_FB_VI_Geographie.pdf": {
+   "contact": "Prof. Dr. Alexander Follmann",
+   "email": "governance@uni-trier.de"
+  },
+  "https://www.fh-erfurt.de/stellenangebote/wissenschaftliche-r-mitarbeiter-in-im-forschungsprojekt-dritte-orte-isp-job-id-27-2026-bite-7322042723d0": {
+   "apply_url": "https://jobs.fh-erfurt.de/de/jobposting/7322042723d0d4167827f72ffcef883d160478030/apply"
+  },
   "https://www.arl-net.de/de/content/job-boerse/wissenschaftlicher-mitarbeiterin-urban-data-analyst-hcu-hamburg": {
    "tasks": [
     "Conception, development and coding of innovative urban technologies based on AI and geodata methods in an interdisciplinary team",
@@ -16,37 +54,6 @@
    ],
    "email": "HCU-bewerbung@vw.hcu-hamburg.de"
   },
-  "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1407/": {
-   "tasks": [
-    "Working as an Assistant/Addict in the Department of Geoinformatics and Environmental Teledetection.",
-    "Our Requirements",
-    "a doctorate in science and natural sciences in the discipline of Earth science and the environment or related,",
-    "scientific achievements in geoinformation, environmental remote sensing and GeoAI, including the use of artificial intelligence (AI) and machine learning (ML) methods for spatial and remote sensing data analysis"
-   ],
-   "email": "wnozigp@umk.pl"
-  },
-  "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1526/": {
-   "tasks": [
-    "The Faculty of Architecture is looking for a candidate for the position of research and teaching assistant in the Department of Architectural and Constructive Design, in the field of scientific discipline, architecture and urban planning. A person with...",
-    "Period of employment and remuneration: 2 years (fixed-term employment contract with possibility of extension. Employment in accordance with the provisions of the Labour Code, the Law on Higher Education and Science, OJ of 2023, item 742 ...",
-    "Our Requirements",
-    "The competition is open to candidates who meet the conditions laid down in the Act of 20 July 2018. – Law on Higher Education and Science (Journal of Laws of 2023, item 742 as amended) and the Statute of the Technical University of Wrocław..."
-   ],
-   "email": "praca.w1@pwr.edu.pl"
-  },
-  "https://www.uni-augsburg.de/en/jobs-und-karriere/stellenangebote/2026/12/09/scientific-researcher-mfd-faculty-of-applied-computer-science/": {
-   "contact": "Dr. Andreas Benz",
-   "email": "schmidt@geo.uni-augsburg.de"
-  },
-  "https://www.fh-erfurt.de/stellenangebote/wissenschaftliche-r-mitarbeiter-in-im-forschungsprojekt-dritte-orte-isp-job-id-27-2026-bite-7322042723d0": {
-   "apply_url": "https://jobs.fh-erfurt.de/de/jobposting/7322042723d0d4167827f72ffcef883d160478030/apply"
-  },
-  "https://empleo.provivienda.org/jobs/tecnico-a-de-inclusion-en-vivienda-mallorca-ref-tiv-ent-mll-e137257c-73b7-4488-9b23-49a6e7b61589": {
-   "requirements": [
-    "Career and development opportunities.",
-    "Participation in social innovation, digital transformation and agility."
-   ]
-  },
   "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1611/": {
    "tasks": [
     "Recruitment to the position of assistant/addict in the group of employees/R&D workers in the discipline of economics and finance, socio-economic geography and spatial economy.",
@@ -56,42 +63,18 @@
    ],
    "email": "weronika.mikolajczyk@uni.lodz.pl"
   },
-  "https://www.uni-hannover.de/jobs/id/8929": {
-   "email": "vonminden@arch.uni-hannover.de",
-   "apply_url": "https://www.uni-hannover.de/de/datenschutzhinweis-bewerbungen/"
+  "https://www.uni-augsburg.de/en/jobs-und-karriere/stellenangebote/2026/12/09/scientific-researcher-mfd-faculty-of-applied-computer-science/": {
+   "contact": "Dr. Andreas Benz",
+   "email": "schmidt@geo.uni-augsburg.de"
   },
-  "https://www.uni-trier.de/fileadmin/organisation/ABT3/Stellen_WissMitarbeiter/a58_26_WissMA_FB_VI_Geographie.pdf": {
-   "contact": "Prof. Dr. Alexander Follmann",
-   "email": "governance@uni-trier.de"
-  },
-  "https://www.arl-net.de/de/content/job-boerse/wissenschaftlicher-mitarbeiterin-mwd-e-13-tv-l-100-stadt-und-regionalforschung": {
-   "contact": "Prof. Dr. Alexander Follmann",
-   "email": "governance@uni-trier.de"
-  },
-  "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1609/": {
+  "https://bazaogloszen.nauka.gov.pl/oferta/adiunkt-lub-adiunktka-1407/": {
    "tasks": [
-    "Chair of Urban Studies and Spatial Economy at the Faculty of Architecture of Wroclaw University of Technology is looking for a candidate or candidate for the position of assistant in a group of research and educational staff. Person employed...",
-    "Period of employment and remuneration: 2 years (fixed-term employment contract with possibility of extension. Employment in accordance with the provisions of the Labour Code, the Law on Higher Education and Science, OJ of 2023, item 742 ...",
-    "Date of employment planned: March 2027"
+    "Working as an Assistant/Addict in the Department of Geoinformatics and Environmental Teledetection.",
+    "Our Requirements",
+    "a doctorate in science and natural sciences in the discipline of Earth science and the environment or related,",
+    "scientific achievements in geoinformation, environmental remote sensing and GeoAI, including the use of artificial intelligence (AI) and machine learning (ML) methods for spatial and remote sensing data analysis"
    ],
-   "email": "praca.w1@pwr.edu.pl"
-  },
-  "https://jobs.uni-jena.de/jobposting/1fea34cfb26373b5eba73bdf1ecab17f29e061be0": {
-   "tasks": [
-    "Conduct innovative research in spatial machine learning, geostatistics or Geo-AI, including hybrid and process-informed modelling, with applications to environmental change, Earth surface processes, or natural hazards an…",
-    "Develop and evaluate methods for spatial and spatio-temporal environmental modelling, and publish your findings in international scientific journals and at conferences.",
-    "Collaborate with researchers in geoinformatics, AI and Earth system science within the ELLIS Unit Jena and GENAI-X.",
-    "As a postdoctoral researcher, develop an independent research profile, contribute to the supervision of students, and pursue external research funding to develop your own research initiatives."
-   ],
-   "requirements": [
-    "You hold a PhD (or have submitted your doctoral dissertation) in geoinformatics, geography, environmental science, computer science, geostatistics or a related discipline, and have a relevant publication record. For doct…",
-    "You are excited about tackling pressing environmental challenges by developing and applying innovative methods in spatial machine learning, geostatistics or Geo-AI. You bring a strong methodological background, with adva…",
-    "You communicate effectively in English, enjoy exchanging ideas across disciplines and are motivated to take ownership of your research and shape new scientific directions.",
-    "Experience in university teaching, Geo-AI or geostatistics is welcome, as are German language skills and a willingness to develop them further."
-   ],
-   "contact": "Prof. Dr. Alexander Brenning",
-   "email": "alexander.brenning@uni-jena.de",
-   "apply_url": "https://jobs.uni-jena.de/en/jobposting/1fea34cfb26373b5eba73bdf1ecab17f29e061be0/apply"
+   "email": "wnozigp@umk.pl"
   }
  }
 }
